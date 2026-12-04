@@ -1,0 +1,159 @@
+"""Split keypoint sequences into individual sign repetitions.
+
+Usage:
+    python -m src.segment --input keypoints/raw/ --output keypoints/segments/
+
+Rule (thresholds in src/config.py):
+  1. A frame is *active* if a hand is present AND that hand's wrist is above
+     (smaller y than) the same-side pose elbow.
+  2. Median-filter the mask (MEDIAN_FRAMES_AT_30FPS, scaled by fps).
+  3. Find active runs, merge runs separated by < MERGE_GAP_S, drop runs < MIN_SEGMENT_S.
+  4. Pad each run by PAD_S on both sides (clamped to the clip).
+  Dictionary clips keep only the longest segment; recordings keep all of them.
+
+Output: keypoints/segments/<label>_<signer>_<rep:02d>.npz (raw keys + start_frame,
+end_frame; end is exclusive) and keypoints/segments/index.csv.
+"""
+from __future__ import annotations
+
+import argparse
+import sys
+import warnings
+from pathlib import Path
+
+import numpy as np
+from scipy.ndimage import median_filter
+
+from . import config as C
+from .utils import load_npz, odd, parse_source
+
+PER_FRAME_KEYS = ("kp", "left_present", "right_present", "pose_present", "pose_vis")
+
+
+# ---------------------------------------------------------------- core logic (pure numpy)
+def active_mask(kp: np.ndarray, left_present: np.ndarray, right_present: np.ndarray,
+                margin: float = C.ACTIVE_MARGIN) -> np.ndarray:
+    """Per-frame bool: any present hand whose wrist is above the same-side elbow."""
+    with np.errstate(invalid="ignore"):
+        l_up = kp[:, C.LHAND_WRIST, 1] < kp[:, C.POSE_L_ELBOW, 1] - margin
+        r_up = kp[:, C.RHAND_WRIST, 1] < kp[:, C.POSE_R_ELBOW, 1] - margin
+    # comparisons with NaN are False, so a missing elbow/hand never counts as active
+    return (np.asarray(left_present, bool) & l_up) | (np.asarray(right_present, bool) & r_up)
+
+
+def smooth_mask(mask: np.ndarray, fps: float) -> np.ndarray:
+    k = odd(C.MEDIAN_FRAMES_AT_30FPS * fps / 30.0)
+    if k <= 1:
+        return mask.astype(bool)
+    return median_filter(mask.astype(np.uint8), size=k, mode="nearest").astype(bool)
+
+
+def runs(mask: np.ndarray) -> list[tuple[int, int]]:
+    """[start, end) index pairs of True runs."""
+    m = np.concatenate([[False], np.asarray(mask, bool), [False]])
+    d = np.diff(m.astype(np.int8))
+    starts, ends = np.flatnonzero(d == 1), np.flatnonzero(d == -1)
+    return list(zip(starts.tolist(), ends.tolist()))
+
+
+def merge_runs(rs: list[tuple[int, int]], max_gap: int) -> list[tuple[int, int]]:
+    out: list[list[int]] = []
+    for s, e in rs:
+        if out and s - out[-1][1] < max_gap:
+            out[-1][1] = e
+        else:
+            out.append([s, e])
+    return [tuple(r) for r in out]
+
+
+def find_segments(kp: np.ndarray, left_present: np.ndarray, right_present: np.ndarray, fps: float,
+                  keep: str = "all") -> tuple[list[tuple[int, int]], np.ndarray, np.ndarray]:
+    """Return (segments, raw_mask, smoothed_mask). Segments are padded [start, end).
+
+    keep: "all" (recordings) or "longest" (dictionary clips).
+    """
+    T = len(kp)
+    raw = active_mask(kp, left_present, right_present)
+    sm = smooth_mask(raw, fps)
+    rs = merge_runs(runs(sm), max_gap=int(round(C.MERGE_GAP_S * fps)))
+    min_len = int(round(C.MIN_SEGMENT_S * fps))
+    rs = [(s, e) for s, e in rs if e - s >= min_len]
+    if keep == "longest" and rs:
+        rs = [max(rs, key=lambda r: r[1] - r[0])]
+    pad = int(round(C.PAD_S * fps))
+    segs = [(max(0, s - pad), min(T, e + pad)) for s, e in rs]
+    return segs, raw, sm
+
+
+def segments_for_npz(d: dict, kind: str) -> tuple[list[tuple[int, int]], np.ndarray, np.ndarray]:
+    return find_segments(d["kp"], d["left_present"], d["right_present"], float(d["fps"]),
+                         keep="longest" if kind == "dictionary" else "all")
+
+
+# ---------------------------------------------------------------- CLI
+def main(argv: list[str] | None = None) -> int:
+    import pandas as pd
+
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument("--input", default=str(C.RAW_DIR), help="folder of raw .npz files (recursive)")
+    ap.add_argument("--output", default=str(C.SEGMENTS_DIR), help="output folder for segment .npz + index.csv")
+    args = ap.parse_args(argv)
+
+    in_root, out_root = Path(args.input), Path(args.output)
+    files = sorted(p for p in in_root.rglob("*.npz") if not p.name.endswith(".tmp.npz"))
+    if not files:
+        print(f"no .npz files under {in_root}", file=sys.stderr)
+        return 1
+
+    out_root.mkdir(parents=True, exist_ok=True)
+    for old in out_root.glob("*.npz"):  # output folder is fully regenerated
+        old.unlink()
+
+    rows = []
+    for f in files:
+        d = load_npz(f)
+        src_path = d.get("source") or f.relative_to(in_root).as_posix()
+        try:
+            info = parse_source(src_path)
+        except ValueError:
+            info = parse_source(f.relative_to(in_root))  # fall back to mirrored path
+        fps = float(d["fps"])
+        segs, _, _ = segments_for_npz(d, info.kind)
+
+        if info.kind == "dictionary" and not segs:
+            warnings.warn(f"{f.name}: no active segment found; keeping the whole clip")
+            segs = [(0, len(d["kp"]))]
+        if info.kind == "recorded":
+            lo, hi = C.EXPECTED_REPS
+            if not lo <= len(segs) <= hi:
+                warnings.warn(f"{src_path}: found {len(segs)} segments (expected {lo}-{hi}); "
+                              f"check the preview and tune thresholds in src/config.py")
+
+        for i, (s, e) in enumerate(segs):
+            rep = info.variant if info.kind == "dictionary" else i + 1
+            name = f"{info.label}_{info.signer}_{rep:02d}.npz"
+            out = {k: d[k][s:e] for k in PER_FRAME_KEYS if k in d}
+            out.update(
+                fps=np.float32(fps), source=np.str_(src_path),
+                start_frame=np.int32(s), end_frame=np.int32(e),
+            )
+            for k in ("width", "height"):
+                if k in d:
+                    out[k] = np.int32(d[k])
+            np.savez_compressed(out_root / name, **out)
+            rows.append(dict(file=name, label=info.label, signer=info.signer, rep=rep, source=src_path,
+                             start=s, end=e, n_frames=e - s, duration_s=round((e - s) / fps, 3)))
+        print(f"{src_path}: {len(segs)} segment(s)")
+
+    df = pd.DataFrame(rows, columns=["file", "label", "signer", "rep", "source", "start", "end",
+                                     "n_frames", "duration_s"])
+    df = df.sort_values(["label", "signer", "rep"]).reset_index(drop=True)
+    df.to_csv(out_root / "index.csv", index=False)
+    print(f"\n{len(df)} segments -> {out_root / 'index.csv'}")
+    if len(df):
+        print(df.groupby(["label", "signer"]).size().unstack(fill_value=0).to_string())
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())
