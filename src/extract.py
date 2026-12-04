@@ -1,7 +1,7 @@
 """Extract MediaPipe Holistic keypoints from videos.
 
 Usage:
-    python -m src.extract --input data/ --output keypoints/raw/ [--force]
+    python -m src.extract --input data/ --output keypoints/raw/ [--force] [--complexity 0|1|2]
 
 One .npz per video, mirroring the input folder layout, e.g.
     data/recorded/earth/yes.mp4 -> keypoints/raw/recorded/earth/yes.npz
@@ -15,11 +15,13 @@ Keys:
     fps           float
     width, height int                upright frame size (needed for aspect-correct normalization)
     source        str                video path relative to the repo root
+    model_complexity, extract_seconds   which pose model ran, and how long it took
 """
 from __future__ import annotations
 
 import argparse
 import sys
+import time
 import warnings
 from pathlib import Path
 
@@ -38,7 +40,8 @@ def _landmarks_to_array(lms, n: int) -> np.ndarray:
     return out
 
 
-def extract_video(path: str | Path, rotate: int | None = None, show_progress: bool = True) -> dict:
+def extract_video(path: str | Path, rotate: int | None = None, show_progress: bool = True,
+                  complexity: int = C.HOLISTIC_MODEL_COMPLEXITY) -> dict:
     """Run Holistic on every frame of ``path`` and return the arrays (not saved)."""
     import cv2
     import mediapipe as mp
@@ -49,9 +52,10 @@ def extract_video(path: str | Path, rotate: int | None = None, show_progress: bo
 
     kps, lp, rp, pp, vis = [], [], [], [], []
     width = height = 0
+    t_start = time.perf_counter()
     with mp.solutions.holistic.Holistic(
         static_image_mode=False,
-        model_complexity=C.HOLISTIC_MODEL_COMPLEXITY,
+        model_complexity=complexity,
         smooth_landmarks=True,
         enable_segmentation=False,
         refine_face_landmarks=False,
@@ -92,6 +96,8 @@ def extract_video(path: str | Path, rotate: int | None = None, show_progress: bo
         "height": np.int32(height),
         "source": np.str_(rel_to_root(path)),
         "rotation": np.int32(info.rotation),
+        "model_complexity": np.int32(complexity),
+        "extract_seconds": np.float32(time.perf_counter() - t_start),
     }
 
 
@@ -107,6 +113,8 @@ def main(argv: list[str] | None = None) -> int:
     ap.add_argument("--input", default=str(C.DATA_DIR), help="video file or folder (searched recursively)")
     ap.add_argument("--output", default=str(C.RAW_DIR), help="output folder for .npz files")
     ap.add_argument("--force", action="store_true", help="re-process videos that already have an .npz")
+    ap.add_argument("--complexity", type=int, choices=[0, 1, 2], default=C.HOLISTIC_MODEL_COMPLEXITY,
+                    help="MediaPipe pose model: 0 = lite, 1 = full (default), 2 = heavy")
     ap.add_argument("--rotate", type=int, choices=[0, 90, 180, 270], default=None,
                     help="force a clockwise rotation instead of using the video's metadata")
     args = ap.parse_args(argv)
@@ -128,7 +136,7 @@ def main(argv: list[str] | None = None) -> int:
     failures = 0
     for v, out in tqdm(todo, desc="videos", unit="vid"):
         try:
-            data = extract_video(v, rotate=args.rotate)
+            data = extract_video(v, rotate=args.rotate, complexity=args.complexity)
         except Exception as e:  # keep going on a bad file
             failures += 1
             tqdm.write(f"FAILED {v}: {e}")

@@ -76,6 +76,42 @@ def choose_weight(Ds: dict[float, np.ndarray], df: pd.DataFrame, test_person: st
     return w, best
 
 
+def run_evaluation(df: pd.DataFrame, data: list[dict], window: float | None = C.DTW_WINDOW_RATIO
+                   ) -> tuple[pd.DataFrame, pd.DataFrame, pd.DataFrame]:
+    """Run every setup for both feature variants. Returns (summary, predictions, weight sweep)."""
+    from sklearn.metrics import f1_score
+
+    labels = df.label.values
+    grid = sorted(set([0.0] + list(C.HAND_SHAPE_WEIGHT_GRID)))
+    Ds = {w: distance_matrix([sequence_features(d, w) for d in data], window) for w in grid}
+
+    rows, preds, sweep = [], [], []
+    for setup, direction, test_person, q, tmpl in build_setups(df):
+        w_sel, _ = choose_weight(Ds, df, test_person)
+        for variant, w in (("body", 0.0), ("body+handshape", w_sel)):
+            pred, nn, dist = nearest_neighbour(Ds[w], q, tmpl, labels)
+            true = labels[q]
+            rows.append(dict(variant=variant, setup=setup, direction=direction, handshape_weight=w,
+                             n_test=len(q), n_templates=len(tmpl),
+                             accuracy=round(float((pred == true).mean()), 4),
+                             macro_f1=round(float(f1_score(true, pred, labels=C.LABELS, average="macro",
+                                                           zero_division=0)), 4)))
+            preds += [dict(variant=variant, setup=setup, direction=direction, file=df.file.values[i],
+                           true=t, pred=p, nearest=df.file.values[n], distance=round(float(d), 5))
+                      for i, t, p, n, d in zip(q, labels[q], pred, nn, dist)]
+        for w in grid:
+            pred, _, _ = nearest_neighbour(Ds[w], q, tmpl, labels)
+            sweep.append(dict(setup=setup, direction=direction, handshape_weight=w,
+                              accuracy=round(float((pred == labels[q]).mean()), 4)))
+    return pd.DataFrame(rows), pd.DataFrame(preds), pd.DataFrame(sweep)
+
+
+def pooled_accuracy(pred_df: pd.DataFrame) -> pd.DataFrame:
+    """Accuracy per setup x variant, both directions pooled."""
+    return (pred_df.assign(correct=pred_df.true == pred_df.pred)
+            .groupby(["setup", "variant"], sort=False).correct.mean().unstack())
+
+
 def plot_confusion(cm: np.ndarray, labels: list[str], title: str, path: Path) -> None:
     import matplotlib
     matplotlib.use("Agg")
@@ -102,7 +138,7 @@ def plot_confusion(cm: np.ndarray, labels: list[str], title: str, path: Path) ->
 
 
 def main(argv: list[str] | None = None) -> int:
-    from sklearn.metrics import confusion_matrix, f1_score
+    from sklearn.metrics import confusion_matrix
 
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--index", default=str(C.SEGMENTS_DIR / "index.csv"))
@@ -114,44 +150,15 @@ def main(argv: list[str] | None = None) -> int:
     out = Path(args.output)
 
     df, data = load_segments(args.index)
-    labels = df.label.values
-    grid = sorted(set([0.0] + list(C.HAND_SHAPE_WEIGHT_GRID)))
     t0 = time.time()
-    Ds = {}
-    for w in grid:
-        seqs = [sequence_features(d, w) for d in data]
-        Ds[w] = distance_matrix(seqs, window)
-    print(f"{len(data)} sequences; DTW matrices for weights {grid} in {time.time() - t0:.1f}s "
-          f"(window={window})")
-
-    setups = build_setups(df)
-    rows, preds, sweep = [], [], []
-    for setup, direction, test_person, q, tmpl in setups:
-        w_sel, sel_acc = choose_weight(Ds, df, test_person)
-        for variant, w in (("body", 0.0), ("body+handshape", w_sel)):
-            pred, nn, dist = nearest_neighbour(Ds[w], q, tmpl, labels)
-            true = labels[q]
-            rows.append(dict(variant=variant, setup=setup, direction=direction, handshape_weight=w,
-                             n_test=len(q), n_templates=len(tmpl),
-                             accuracy=round(float((pred == true).mean()), 4),
-                             macro_f1=round(float(f1_score(true, pred, labels=C.LABELS, average="macro",
-                                                           zero_division=0)), 4)))
-            preds += [dict(variant=variant, setup=setup, direction=direction, file=df.file.values[i],
-                           true=t, pred=p, nearest=df.file.values[n], distance=round(float(d), 5))
-                      for i, t, p, n, d in zip(q, labels[q], pred, nn, dist)]
-        for w in grid:
-            pred, _, _ = nearest_neighbour(Ds[w], q, tmpl, labels)
-            sweep.append(dict(setup=setup, direction=direction, handshape_weight=w,
-                              accuracy=round(float((pred == labels[q]).mean()), 4)))
-
-    summary = pd.DataFrame(rows)
-    pred_df = pd.DataFrame(preds)
+    summary, pred_df, sweep = run_evaluation(df, data, window)
+    print(f"{len(data)} sequences evaluated in {time.time() - t0:.1f}s (window={window})")
     out.mkdir(parents=True, exist_ok=True)
     for old in out.glob("confusion_*.png"):
         old.unlink()
     summary.to_csv(out / "summary.csv", index=False)
     pred_df.to_csv(out / "predictions.csv", index=False)
-    pd.DataFrame(sweep).to_csv(out / "weight_sweep.csv", index=False)
+    sweep.to_csv(out / "weight_sweep.csv", index=False)
 
     for (variant, setup), g in pred_df.groupby(["variant", "setup"], sort=False):
         cm = confusion_matrix(g.true, g.pred, labels=C.LABELS)
@@ -159,8 +166,7 @@ def main(argv: list[str] | None = None) -> int:
         plot_confusion(cm, C.LABELS, f"DTW 1-NN, {variant}: {setup}  (acc {acc:.0%}, n={len(g)})",
                        out / f"confusion_{variant.replace('+', '_')}_{setup.replace('+', '_')}.png")
 
-    pooled = (pred_df.assign(correct=pred_df.true == pred_df.pred)
-              .groupby(["setup", "variant"], sort=False).correct.mean().unstack().round(3))
+    pooled = pooled_accuracy(pred_df).round(3)
     print("\nper direction:\n" + summary.to_string(index=False))
     print("\npooled accuracy per setup:\n" + pooled.to_string())
     print(f"\nwrote {out}")
