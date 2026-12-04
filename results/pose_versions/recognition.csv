@@ -1,0 +1,13 @@
+version,setup,body,body+handshape
+lite,cross_person,0.872,0.943
+lite,dict_only,0.73,0.865
+lite,person+dict,0.872,0.965
+lite,same_person,0.95,0.986
+full,cross_person,0.894,0.943
+full,dict_only,0.759,0.879
+full,person+dict,0.901,0.965
+full,same_person,0.936,0.979
+heavy,cross_person,0.872,0.979
+heavy,dict_only,0.78,0.872
+heavy,person+dict,0.879,0.979
+heavy,same_person,0.95,0.986

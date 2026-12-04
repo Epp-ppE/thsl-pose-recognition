@@ -1,0 +1,49 @@
+variant,setup,direction,handshape_weight,n_test,n_templates,accuracy,macro_f1,version
+body,cross_person,p2->earth,0.0,70,71,0.8714,0.8591,lite
+body+handshape,cross_person,p2->earth,1.5,70,71,0.9,0.9126,lite
+body,cross_person,earth->p2,0.0,71,70,0.8732,0.8704,lite
+body+handshape,cross_person,earth->p2,0.75,71,70,0.9859,0.9872,lite
+body,dict_only,dict->earth,0.0,70,7,0.7143,0.6669,lite
+body+handshape,dict_only,dict->earth,1.5,70,7,0.8714,0.8869,lite
+body,dict_only,dict->p2,0.0,71,7,0.7465,0.7549,lite
+body+handshape,dict_only,dict->p2,0.75,71,7,0.8592,0.8808,lite
+body,person+dict,others+dict->earth,0.0,70,78,0.8857,0.877,lite
+body+handshape,person+dict,others+dict->earth,1.5,70,78,0.9429,0.9512,lite
+body,person+dict,others+dict->p2,0.0,71,77,0.8592,0.8575,lite
+body+handshape,person+dict,others+dict->p2,0.75,71,77,0.9859,0.9872,lite
+body,same_person,earth leave-one-out,0.0,70,70,0.9286,0.9211,lite
+body+handshape,same_person,earth leave-one-out,1.5,70,70,1.0,1.0,lite
+body,same_person,p2 leave-one-out,0.0,71,71,0.9718,0.9754,lite
+body+handshape,same_person,p2 leave-one-out,0.75,71,71,0.9718,0.9754,lite
+body,cross_person,p2->earth,0.0,70,71,0.9,0.894,full
+body+handshape,cross_person,p2->earth,3.0,70,71,0.9,0.9134,full
+body,cross_person,earth->p2,0.0,71,70,0.8873,0.8957,full
+body+handshape,cross_person,earth->p2,0.5,71,70,0.9859,0.9878,full
+body,dict_only,dict->earth,0.0,70,7,0.7286,0.7432,full
+body+handshape,dict_only,dict->earth,3.0,70,7,0.8857,0.904,full
+body,dict_only,dict->p2,0.0,71,7,0.7887,0.81,full
+body+handshape,dict_only,dict->p2,0.5,71,7,0.8732,0.8933,full
+body,person+dict,others+dict->earth,0.0,70,78,0.9143,0.9103,full
+body+handshape,person+dict,others+dict->earth,3.0,70,78,0.9429,0.9518,full
+body,person+dict,others+dict->p2,0.0,71,77,0.8873,0.8957,full
+body+handshape,person+dict,others+dict->p2,0.5,71,77,0.9859,0.9878,full
+body,same_person,earth leave-one-out,0.0,70,70,0.9286,0.9211,full
+body+handshape,same_person,earth leave-one-out,3.0,70,70,0.9857,0.9833,full
+body,same_person,p2 leave-one-out,0.0,71,71,0.9437,0.9465,full
+body+handshape,same_person,p2 leave-one-out,0.5,71,71,0.9718,0.9754,full
+body,cross_person,p2->earth,0.0,70,71,0.8714,0.8625,heavy
+body+handshape,cross_person,p2->earth,1.0,70,71,0.9714,0.9754,heavy
+body,cross_person,earth->p2,0.0,71,70,0.8732,0.8828,heavy
+body+handshape,cross_person,earth->p2,0.5,71,70,0.9859,0.9878,heavy
+body,dict_only,dict->earth,0.0,70,7,0.8143,0.8494,heavy
+body+handshape,dict_only,dict->earth,1.0,70,7,0.9,0.9162,heavy
+body,dict_only,dict->p2,0.0,71,7,0.7465,0.7753,heavy
+body+handshape,dict_only,dict->p2,0.5,71,7,0.8451,0.8693,heavy
+body,person+dict,others+dict->earth,0.0,70,78,0.8857,0.8814,heavy
+body+handshape,person+dict,others+dict->earth,1.0,70,78,0.9714,0.9754,heavy
+body,person+dict,others+dict->p2,0.0,71,77,0.8732,0.8828,heavy
+body+handshape,person+dict,others+dict->p2,0.5,71,77,0.9859,0.9878,heavy
+body,same_person,earth leave-one-out,0.0,70,70,0.9286,0.9211,heavy
+body+handshape,same_person,earth leave-one-out,1.0,70,70,1.0,1.0,heavy
+body,same_person,p2 leave-one-out,0.0,71,71,0.9718,0.9754,heavy
+body+handshape,same_person,p2 leave-one-out,0.5,71,71,0.9718,0.9754,heavy

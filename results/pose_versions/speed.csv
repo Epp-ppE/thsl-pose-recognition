@@ -1,0 +1,4 @@
+version,model_complexity,frames_per_second
+lite,0,24.3
+full,1,18.7
+heavy,2,7.5
