@@ -110,6 +110,7 @@ def main(argv: list[str] | None = None) -> int:
         old.unlink()
 
     rows = []
+    rep_counter: dict[tuple[str, str], int] = {}  # recordings: number reps across variant files
     for f in files:
         d = load_npz(f)
         src_path = d.get("source") or f.relative_to(in_root).as_posix()
@@ -129,8 +130,12 @@ def main(argv: list[str] | None = None) -> int:
                 warnings.warn(f"{src_path}: found {len(segs)} segments (expected {lo}-{hi}); "
                               f"check the preview and tune thresholds in src/config.py")
 
-        for i, (s, e) in enumerate(segs):
-            rep = info.variant if info.kind == "dictionary" else i + 1
+        for s, e in segs:
+            if info.kind == "dictionary":
+                rep = info.variant
+            else:  # hello_1 gives reps 1..n, hello_2 continues from n+1
+                key = (info.label, info.signer)
+                rep = rep_counter[key] = rep_counter.get(key, 0) + 1
             name = f"{info.label}_{info.signer}_{rep:02d}.npz"
             out = {k: d[k][s:e] for k in PER_FRAME_KEYS if k in d}
             out.update(
@@ -141,11 +146,11 @@ def main(argv: list[str] | None = None) -> int:
                 if k in d:
                     out[k] = np.int32(d[k])
             np.savez_compressed(out_root / name, **out)
-            rows.append(dict(file=name, label=info.label, signer=info.signer, rep=rep, source=src_path,
-                             start=s, end=e, n_frames=e - s, duration_s=round((e - s) / fps, 3)))
+            rows.append(dict(file=name, label=info.label, signer=info.signer, rep=rep, variant=info.variant,
+                             source=src_path, start=s, end=e, n_frames=e - s, duration_s=round((e - s) / fps, 3)))
         print(f"{src_path}: {len(segs)} segment(s)")
 
-    df = pd.DataFrame(rows, columns=["file", "label", "signer", "rep", "source", "start", "end",
+    df = pd.DataFrame(rows, columns=["file", "label", "signer", "rep", "variant", "source", "start", "end",
                                      "n_frames", "duration_s"])
     df = df.sort_values(["label", "signer", "rep"]).reset_index(drop=True)
     df.to_csv(out_root / "index.csv", index=False)

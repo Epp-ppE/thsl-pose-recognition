@@ -80,3 +80,15 @@ def test_runs_and_merge_helpers():
     m = np.array([0, 1, 1, 0, 0, 1, 0, 1, 1, 1], bool)
     assert runs(m) == [(1, 3), (5, 6), (7, 10)]
     assert merge_runs(runs(m), max_gap=2) == [(1, 3), (5, 10)]
+
+
+def test_parse_source_variants():
+    from src.utils import parse_source
+    r = parse_source("data/dictionary/hello_2.mp4")
+    assert (r.kind, r.signer, r.label, r.variant) == ("dictionary", "dict", "hello", 2)
+    r = parse_source("data/recorded/p2/hello_2.MOV")
+    assert (r.kind, r.signer, r.label, r.variant) == ("recorded", "p2", "hello", 2)
+    assert parse_source("keypoints/raw/recorded/earth/thank.npz").label == "thank_you"
+    assert parse_source("data/recorded/earth/fine.mov").label == "im_fine"
+    with pytest.raises(ValueError):
+        parse_source("data/recorded/earth/goodbye.mp4")

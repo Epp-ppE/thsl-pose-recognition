@@ -121,9 +121,14 @@ def parse_source(path: str | Path) -> SourceInfo:
         if len(parts) < i + 3:  # need recorded/<signer>/<file>
             raise ValueError(f"recorded video must be at recorded/<signer>/<word>.<ext>: {p}")
         signer = p.parts[i + 1].lower()
-        if stem not in C.RECORDED_FILE_TO_LABEL:
-            raise ValueError(f"unknown recorded word '{p.name}' (expected one of {sorted(C.RECORDED_FILE_TO_LABEL)})")
-        return SourceInfo("recorded", signer, C.RECORDED_FILE_TO_LABEL[stem], 1)
+        word, variant = stem, 1
+        head, _, tail = stem.rpartition("_")
+        if stem not in C.RECORDED_FILE_TO_LABEL and tail.isdigit() and head in C.RECORDED_FILE_TO_LABEL:
+            word, variant = head, int(tail)  # e.g. hello_2 -> hello, variant 2
+        if word not in C.RECORDED_FILE_TO_LABEL:
+            raise ValueError(f"unknown recorded word '{p.name}' (expected one of {sorted(C.RECORDED_FILE_TO_LABEL)}, "
+                             f"optionally with a _1/_2 variant suffix)")
+        return SourceInfo("recorded", signer, C.RECORDED_FILE_TO_LABEL[word], variant)
 
     raise ValueError(f"path must be under a 'dictionary' or 'recorded' folder: {p}")
 
