@@ -42,6 +42,9 @@ src/extract.py              MediaPipe Holistic keypoint extraction
 src/segment.py              split recordings into repetitions
 src/preview.py              skeleton + active/idle + segment overlay video
 src/clips.py                cut the videos into one clip per repetition
+src/features.py             normalization + feature sequences
+src/dtw.py                  DTW distance + 1-nearest-neighbour
+src/evaluate.py             test setups, accuracy, confusion matrices -> results/dtw/
 src/utils.py                video I/O (rotation handling), path parsing
 notebooks/  results/  tests/
 ```
@@ -80,6 +83,9 @@ python -m src.preview --video data/recorded/earth/yes.mp4
 
 # 4. (optional) one short video per repetition in clips/<name>/, for viewing
 python -m src.clips
+
+# 5. DTW recognition + evaluation -> results/dtw/
+python -m src.evaluate
 ```
 
 Step 2 splits the keypoint data, not the video files; each segment records the frame range it
@@ -98,8 +104,49 @@ If a phone video comes out sideways, re-run extraction for it with `--force --ro
 
 ## Method
 
-TODO
+**Normalization** (`src/features.py`), per repetition:
+1. Convert to pixel proportions (x × width, y × height) so portrait frames aren't squashed.
+2. Fill missing hands: position from the pose wrist (tracked in every frame), shape
+   (fingers relative to the hand's wrist) interpolated across frames where the hand was lost.
+3. Center on the shoulder midpoint and divide by shoulder width: removes position in frame,
+   distance to camera and body size.
+4. Keep nose, shoulders, elbows, wrists and both hands (x, y) → 98 values per frame.
+5. Optional **handshape block**: each hand's points relative to its wrist, divided by hand size,
+   times a weight (+84 values). Without it, finger positions are tiny next to arm movement and
+   DTW mostly ignores handshape.
+6. Resample to 30 fps (dictionary clips are 50 fps).
+
+**Recognition** (`src/dtw.py`): multi-dimensional Dynamic Time Warping between two sequences
+(Sakoe-Chiba band 50% of the longer one), divided by the summed lengths; a repetition gets the
+label of its nearest template (1-NN).
+
+**Evaluation** (`src/evaluate.py`):
+- *cross_person*: templates from one person, test on the other, both directions (main result).
+- *dict_only*: the 7 dictionary clips as the only templates.
+- *person+dict*: other person + dictionary clips as templates.
+- *same_person*: leave-one-out within a person (optimistic upper bound).
+
+The handshape weight is picked from a grid by leave-one-out accuracy on the people **not** in
+the test set, so the test person never influences it. `weight_sweep.csv` lists every weight for
+reference only; picking its best row would be tuning on the test set.
 
 ## Results
 
-TODO
+DTW 1-NN accuracy (148 repetitions; chance = 16.7%):
+
+| test setup | body | body + handshape |
+|---|---|---|
+| cross_person (main) | 89.4% | **94.3%** |
+| dict_only | 75.9% | 87.9% |
+| person+dict | 90.1% | 96.5% |
+| same_person (upper bound) | 93.6% | 97.9% |
+
+- Handshape features fix the main error: "no" read as "yes" (both use similar arm motion).
+- With dictionary templates only, every "hello" version-2 repetition matched the dictionary's
+  "unwell": the dictionary signer raises the hand much higher (0.84 vs ~0.5 shoulder widths),
+  so one clip from a different signer doesn't capture how others sign.
+- Remaining cross-person errors are mostly "hello" → "thank_you".
+
+Details: `results/dtw/summary.csv`, `predictions.csv`, `confusion_*.png`.
+
+TODO: classifier comparison, MediaPipe lite/full/heavy comparison.
