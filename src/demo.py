@@ -35,7 +35,10 @@ from .utils import iter_frames, load_npz
 
 PANEL_W = 460
 VIDEO_H = 960
-PRE_S, POST_S = 0.4, 2.0          # context shown before / result held after each sign
+# Real video shown: up to PRE_S before each sign and AFTER_S after it, but never into the
+# previous/next repetition. The result is then held on a frozen, dimmed last frame for
+# HOLD_S, so the person never starts the next repetition while a result is on screen.
+PRE_S, AFTER_S, HOLD_S = 0.4, 0.3, 2.5
 CARD_S = 3.0                       # title and summary cards
 
 GREEN, RED, GREY, WHITE, ACCENT = (60, 200, 90), (230, 70, 60), (150, 150, 150), (240, 240, 240), (80, 170, 255)
@@ -183,10 +186,15 @@ def main(argv: list[str] | None = None) -> int:
         raw = load_npz(C.RAW_DIR / Path(source).relative_to("data").with_suffix(".npz"))
         src_fps = float(raw["fps"])
         s, e = int(df.start[i]), int(df.end[i])
-        a = max(0, s - int(PRE_S * src_fps))
-        b = min(len(raw["kp"]), e + int(POST_S * src_fps))
+        # neighbouring repetitions in the same video bound the context we may show
+        same = df[df.source == source]
+        prev_end = max([int(x) for x in same.end if x <= s], default=0)
+        next_start = min([int(x) for x in same.start if x >= e], default=len(raw["kp"]))
+        a = max(prev_end, s - int(PRE_S * src_fps))
+        b = min(next_start, e + int(AFTER_S * src_fps))
         rot = int(raw["rotation"]) if "rotation" in raw else None
         state.update(i=n)
+        last = None
         for t, frame in enumerate(iter_frames(C.ROOT / source, rot)):
             if t < a:
                 continue
@@ -197,17 +205,18 @@ def main(argv: list[str] | None = None) -> int:
             frame = cv2.resize(frame, (int(ww * scale) // 2 * 2, VIDEO_H), interpolation=cv2.INTER_AREA)
             video_w = frame.shape[1]
             draw_skeleton(frame, raw["kp"][t])
-            signing = s <= t < e
-            if signing:
+            last = frame.copy()
+            if s <= t < e:
                 cv2.rectangle(frame, (0, 0), (frame.shape[1] - 1, VIDEO_H - 1), (60, 60, 230), 8)
-            if t < e:
-                phase = "signing" if t >= s else "waiting"
-                write(frame, {**state, "phase": phase})
+                write(frame, {**state, "phase": "signing"})
             else:
-                if state["phase"] != "result" or state.get("cur") != n:
-                    state.update(done=state["done"] + 1, correct=state["correct"] + (r["pred"] == r["true"]),
-                                 phase="result", pred=r["pred"], true=r["true"], dist=r["dist"], cur=n)
-                write(frame, state)
+                write(frame, {**state, "phase": "waiting"})
+        # hold the result on the frozen (dimmed) last frame
+        state.update(done=state["done"] + 1, correct=state["correct"] + (r["pred"] == r["true"]),
+                     phase="result", pred=r["pred"], true=r["true"], dist=r["dist"])
+        frozen = (last * 0.55).astype(np.uint8)
+        for _ in range(int(HOLD_S * fps)):
+            write(frozen, state)
         state["phase"] = ""
 
     # title + summary cards (prepend title by writing a second file and concatenating frames)
