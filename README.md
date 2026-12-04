@@ -1,8 +1,7 @@
 # ThSL pose recognition
 
 CMKL course assignment: recognize 6 Thai Sign Language (ThSL) words from video using
-pose estimation (MediaPipe keypoints → normalization → DTW template matching, with a
-small classifier for comparison).
+pose estimation (MediaPipe keypoints → normalization → DTW nearest-neighbour matching).
 
 | label       | Thai     | English      |
 |-------------|----------|--------------|
@@ -20,7 +19,7 @@ small classifier for comparison).
   `hello_2.mp4`, `no.mp4`, `thank.mp4`, `unwell.mp4`, `yes.mp4` (`hello` has two variants).
   All credit for these videos goes to th-sl.com. **They are not redistributed in this repo**;
   download them yourself into `data/dictionary/`.
-- **Self-recorded clips**: two people × 6 words, one phone video (portrait) per word per person,
+- **Self-recorded clips**: two people × 6 words, one iPad video (portrait) per word per person,
   each with ~10 repetitions separated by pauses with hands down. Put them at
   `data/recorded/<name>/<word>.mp4`, one folder per person (e.g. `data/recorded/earth/yes.mp4`).
   Accepted word names: `fine`/`im_fine`, `hello`, `yes`, `no`, `unwell`, `thank`/`thank_you`
@@ -105,7 +104,7 @@ Recordings drop a repetition that is still in progress on the first or last fram
 by starting/stopping the camera). Dictionary clips keep only the longest segment. All
 thresholds live in `src/config.py`.
 
-If a phone video comes out sideways, re-run extraction for it with `--force --rotate 90`
+If a video comes out sideways, re-run extraction for it with `--force --rotate 90`
 (or `270`).
 
 ## Method
@@ -149,8 +148,8 @@ DTW 1-NN accuracy (148 repetitions; chance = 16.7%):
 
 - Handshape features fix the main error: "no" read as "yes" (both use similar arm motion).
 - With dictionary templates only, every "hello" version-2 repetition matched the dictionary's
-  "unwell": the dictionary signer raises the hand much higher (0.84 vs ~0.5 shoulder widths),
-  so one clip from a different signer doesn't capture how others sign.
+  "unwell": the person in the dictionary clip raises the hand much higher (0.84 vs ~0.5 shoulder
+  widths), so one clip from one person doesn't capture how others sign.
 - Remaining cross-person errors are mostly "hello" → "thank_you".
 
 Details: `results/dtw/summary.csv`, `predictions.csv`, `confusion_*.png`.
@@ -175,5 +174,3 @@ Same 148 repetitions (frame ranges fixed), only the keypoints differ
   within noise.
 - Heavy split two of P2's "hello" videos into 11 instead of 10, and is 2.5× slower.
 - Conclusion: the full model is a reasonable choice; heavy gives no clear benefit here.
-
-TODO: classifier comparison.
