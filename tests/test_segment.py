@@ -92,3 +92,25 @@ def test_parse_source_variants():
     assert parse_source("data/recorded/earth/fine.mov").label == "im_fine"
     with pytest.raises(ValueError):
         parse_source("data/recorded/earth/goodbye.mp4")
+
+
+def test_hand_dropout_mid_sign_does_not_split():
+    """Hand model loses the hand for 0.5 s mid-sign; pose wrist is still up -> one segment."""
+    T = int(6 * FPS)
+    kp, lp, rp = make_seq([(1.0, 4.0)], T)
+    kp[:, C.POSE_R_WRIST] = kp[:, C.RHAND_WRIST]          # pose wrist tracks the hand wrist
+    drop = slice(int(2.2 * FPS), int(2.7 * FPS))
+    rp[drop] = False
+    kp[drop, C.RHAND_SLICE] = np.nan
+    assert len(find_segments(kp, lp, rp, FPS)[0]) == 1
+    # without the fallback the dropout splits the repetition
+    from src import segment as S
+    raw = S.active_mask(kp, lp, rp, pose_fallback=False)
+    assert len(S.merge_runs(S.runs(S.smooth_mask(raw, FPS)), int(C.MERGE_GAP_S * FPS))) == 2
+
+
+def test_repetition_cut_off_by_end_of_video_is_dropped():
+    T = int(10 * FPS)
+    kp, lp, rp = make_seq([(1.0, 2.5), (4.0, 5.5), (9.4, 10.0)], T)  # last one still going at the end
+    assert len(find_segments(kp, lp, rp, FPS)[0]) == 2
+    assert len(find_segments(kp, lp, rp, FPS, keep="longest")[0]) == 1

@@ -4,8 +4,10 @@ Usage:
     python -m src.segment --input keypoints/raw/ --output keypoints/segments/
 
 Rule (thresholds in src/config.py):
-  1. A frame is *active* if a hand is present AND that hand's wrist is above
-     (smaller y than) the same-side pose elbow.
+  1. A frame is *active* if a wrist is above (smaller y than) the same-side pose
+     elbow. The hand model's wrist is used when the hand is detected, otherwise
+     the pose model's wrist (POSE_WRIST_FALLBACK), so hand-detection dropouts
+     mid-sign don't split a repetition.
   2. Median-filter the mask (MEDIAN_FRAMES_AT_30FPS, scaled by fps).
   3. Find active runs, merge runs separated by < MERGE_GAP_S, drop runs < MIN_SEGMENT_S.
   4. Pad each run by PAD_S on both sides (clamped to the clip).
@@ -32,13 +34,30 @@ PER_FRAME_KEYS = ("kp", "left_present", "right_present", "pose_present", "pose_v
 
 # ---------------------------------------------------------------- core logic (pure numpy)
 def active_mask(kp: np.ndarray, left_present: np.ndarray, right_present: np.ndarray,
-                margin: float = C.ACTIVE_MARGIN) -> np.ndarray:
-    """Per-frame bool: any present hand whose wrist is above the same-side elbow."""
+                margin: float = C.ACTIVE_MARGIN,
+                pose_fallback: bool = C.POSE_WRIST_FALLBACK) -> np.ndarray:
+    """Per-frame bool: a wrist is above the same-side elbow.
+
+    The hand model's wrist is used when that hand is detected. When it isn't and
+    ``pose_fallback`` is on, the pose model's wrist is used instead: the hand
+    model often drops out mid-sign (fast motion, hand in front of the face) while
+    the pose model keeps tracking, and treating a lost hand as "resting" would
+    cut one repetition in two.
+    """
+    lp, rp = np.asarray(left_present, bool), np.asarray(right_present, bool)
+    lw = kp[:, C.LHAND_WRIST, 1].copy()
+    rw = kp[:, C.RHAND_WRIST, 1].copy()
+    if pose_fallback:
+        lw[~lp] = kp[~lp, C.POSE_L_WRIST, 1]
+        rw[~rp] = kp[~rp, C.POSE_R_WRIST, 1]
+    else:
+        lw[~lp] = np.nan
+        rw[~rp] = np.nan
     with np.errstate(invalid="ignore"):
-        l_up = kp[:, C.LHAND_WRIST, 1] < kp[:, C.POSE_L_ELBOW, 1] - margin
-        r_up = kp[:, C.RHAND_WRIST, 1] < kp[:, C.POSE_R_ELBOW, 1] - margin
-    # comparisons with NaN are False, so a missing elbow/hand never counts as active
-    return (np.asarray(left_present, bool) & l_up) | (np.asarray(right_present, bool) & r_up)
+        # comparisons with NaN are False, so missing points never count as active
+        l_up = lw < kp[:, C.POSE_L_ELBOW, 1] - margin
+        r_up = rw < kp[:, C.POSE_R_ELBOW, 1] - margin
+    return l_up | r_up
 
 
 def smooth_mask(mask: np.ndarray, fps: float) -> np.ndarray:
@@ -78,6 +97,9 @@ def find_segments(kp: np.ndarray, left_present: np.ndarray, right_present: np.nd
     rs = merge_runs(runs(sm), max_gap=int(round(C.MERGE_GAP_S * fps)))
     min_len = int(round(C.MIN_SEGMENT_S * fps))
     rs = [(s, e) for s, e in rs if e - s >= min_len]
+    if keep == "all" and C.DROP_EDGE_TRUNCATED:
+        # still signing on the first/last frame -> the recording cut the repetition off
+        rs = [(s, e) for s, e in rs if s > 0 and e < T]
     if keep == "longest" and rs:
         rs = [max(rs, key=lambda r: r[1] - r[0])]
     pad = int(round(C.PAD_S * fps))

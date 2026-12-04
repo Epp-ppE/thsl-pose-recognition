@@ -105,10 +105,14 @@ DEFAULT_FPS = 30.0  # used if the container reports no fps
 # A frame is "active" if a hand is present AND its wrist is above the same-side
 # pose elbow (smaller y) by at least ACTIVE_MARGIN (normalized image units).
 ACTIVE_MARGIN = 0.0
+# When a hand isn't detected, judge it by the pose model's wrist instead of calling it idle.
+# (Hand detection drops out mid-sign, esp. near the face; pose tracking doesn't.)
+POSE_WRIST_FALLBACK = True
 MEDIAN_FRAMES_AT_30FPS = 5   # median filter width at 30 fps; scaled by fps, forced odd
 MERGE_GAP_S = 0.30           # merge active runs separated by less than this
 MIN_SEGMENT_S = 0.40         # drop runs shorter than this (after merging)
 PAD_S = 0.15                 # pad each kept segment on both sides (clamped)
+DROP_EDGE_TRUNCATED = True   # recordings: drop a run still active on the first/last frame (cut off)
 EXPECTED_REPS = (8, 12)      # warn if a recording yields a count outside this range
 
 # ---------------------------------------------------------------- preview
