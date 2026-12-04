@@ -1,0 +1,16 @@
+# Python 3.10-3.12. mediapipe 0.10.21 still ships the legacy Solutions API
+# (mp.solutions.holistic); newer releases are dropping it on some platforms.
+mediapipe==0.10.21
+# mediapipe 0.10.21 needs numpy < 2
+numpy>=1.24,<2
+# mediapipe already depends on opencv-contrib-python (a superset of opencv-python).
+# Installing opencv-python as well puts two copies of cv2 in one env, so we use the contrib build only.
+opencv-contrib-python>=4.8
+scipy
+pandas
+matplotlib
+scikit-learn
+tqdm
+Pillow>=10.1
+dtaidistance
+pytest

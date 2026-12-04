@@ -221,3 +221,26 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# ---- Project-specific ----
+# Videos are never committed (th-sl.com clips are not redistributed; recordings are personal)
+*.mp4
+*.MP4
+*.mov
+*.MOV
+*.avi
+*.AVI
+*.m4v
+
+# Raw data folder: keep only the directory skeleton
+data/**
+!data/**/
+!data/**/.gitkeep
+
+# QA overlay videos
+previews/
+
+# Environments / notebooks / OS
+.venv/
+.ipynb_checkpoints/
+.DS_Store
