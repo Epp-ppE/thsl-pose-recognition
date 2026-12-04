@@ -36,10 +36,12 @@ data/recorded/<name>/       own recordings, one folder per person (gitignored)
 keypoints/raw/              one .npz per video (mirrors data/ layout)
 keypoints/segments/         one .npz per repetition + index.csv
 previews/                   QA overlay videos (gitignored)
+clips/<name>/               one short video per repetition, for viewing (gitignored)
 src/config.py               labels, filename maps, keypoint indices, all thresholds
 src/extract.py              MediaPipe Holistic keypoint extraction
 src/segment.py              split recordings into repetitions
 src/preview.py              skeleton + active/idle + segment overlay video
+src/clips.py                cut the videos into one clip per repetition
 src/utils.py                video I/O (rotation handling), path parsing
 notebooks/  results/  tests/
 ```
@@ -75,12 +77,21 @@ python -m src.segment --input keypoints/raw/ --output keypoints/segments/
 
 # 3. QA: overlay video in previews/ (check segment count and boundaries)
 python -m src.preview --video data/recorded/earth/yes.mp4
+
+# 4. (optional) one short video per repetition in clips/<name>/, for viewing
+python -m src.clips
 ```
 
-Segmentation rule: a frame is active when a detected hand's wrist is above the same-side
-elbow; the mask is median-filtered, runs closer than 0.3 s are merged, runs shorter than
-0.4 s dropped, and each segment padded by 0.15 s. Dictionary clips keep only the longest
-segment. All thresholds live in `src/config.py`.
+Step 2 splits the keypoint data, not the video files; each segment records the frame range it
+came from in the original video. Step 4 uses those frame ranges to cut viewable clips.
+
+Segmentation rule: a frame is active when a wrist is above the same-side elbow (the hand
+model's wrist when the hand is detected, otherwise the pose model's wrist, so brief hand
+dropouts mid-sign don't split a repetition). The mask is median-filtered, runs closer than
+0.3 s are merged, runs shorter than 0.4 s dropped, and each segment padded by 0.15 s.
+Recordings drop a repetition that is still in progress on the first or last frame (cut off
+by starting/stopping the camera). Dictionary clips keep only the longest segment. All
+thresholds live in `src/config.py`.
 
 If a phone video comes out sideways, re-run extraction for it with `--force --rotate 90`
 (or `270`).

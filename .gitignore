@@ -237,8 +237,9 @@ data/**
 !data/**/
 !data/**/.gitkeep
 
-# QA overlay videos
+# QA overlay videos and per-repetition clips (regenerate with src.preview / src.clips)
 previews/
+clips/
 
 # Environments / notebooks / OS
 .venv/
