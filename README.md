@@ -1,0 +1,94 @@
+# ThSL pose recognition
+
+CMKL course assignment: recognize 6 Thai Sign Language (ThSL) words from video using
+pose estimation (MediaPipe keypoints → normalization → DTW template matching, with a
+small classifier for comparison).
+
+| label       | Thai     | English      |
+|-------------|----------|--------------|
+| `im_fine`   | สบายดี    | I'm fine     |
+| `hello`     | สวัสดี    | hello        |
+| `yes`       | ใช่       | yes          |
+| `no`        | ไม่ใช่     | no           |
+| `unwell`    | ไม่สบาย   | unwell       |
+| `thank_you` | ขอบคุณ    | thank you    |
+
+## Data
+
+- **Dictionary reference clips** from the Thai Sign Language dictionary at
+  <https://www.th-sl.com/> (600×600, 50 fps). Files: `fine.mp4`, `hello_1.mp4`,
+  `hello_2.mp4`, `no.mp4`, `thank.mp4`, `unwell.mp4`, `yes.mp4` (`hello` has two variants).
+  All credit for these videos goes to th-sl.com. **They are not redistributed in this repo**;
+  download them yourself into `data/dictionary/`.
+- **Self-recorded clips**: 2 signers × 6 words, one phone video (portrait) per word per signer,
+  each with ~10 repetitions separated by pauses with hands down. Put them at
+  `data/recorded/<signer>/<word>.mp4` (e.g. `data/recorded/earth/yes.mp4`).
+  Accepted word names: `fine`/`im_fine`, `hello`, `yes`, `no`, `unwell`, `thank`/`thank_you`
+  (`.mp4`/`.mov`, any case).
+
+No video files are committed (`.gitignore` blocks them). Extracted keypoints are.
+
+## Layout
+
+```
+data/dictionary/            th-sl.com clips (gitignored)
+data/recorded/<signer>/     own recordings (gitignored)
+keypoints/raw/              one .npz per video (mirrors data/ layout)
+keypoints/segments/         one .npz per repetition + index.csv
+previews/                   QA overlay videos (gitignored)
+src/config.py               labels, filename maps, keypoint indices, all thresholds
+src/extract.py              MediaPipe Holistic keypoint extraction
+src/segment.py              split recordings into repetitions
+src/preview.py              skeleton + active/idle + segment overlay video
+src/utils.py                video I/O (rotation handling), path parsing
+notebooks/  results/  tests/
+```
+
+### Keypoint format
+
+`kp` is `(T, 75, 3)` float32: 33 pose + 21 left-hand + 21 right-hand landmarks, `(x, y, z)` in
+normalized image coordinates (`x/width`, `y/height`). Missing landmarks are **NaN** (not 0).
+Left/right are the signer's own left/right. Also stored: `left_present`, `right_present`,
+`pose_present` `(T,)`, `pose_vis` `(T, 33)`, `fps`, `width`, `height`, `source`, `rotation`.
+Segment files add `start_frame`, `end_frame` (end exclusive).
+
+## Setup
+
+Python 3.10–3.12 (tested on 3.11). `mediapipe` is pinned to 0.10.21, which still has the
+legacy Solutions API (`mp.solutions.holistic`).
+
+```bash
+python -m venv .venv
+# Windows: .venv\Scripts\activate    macOS/Linux: source .venv/bin/activate
+pip install -r requirements.txt
+pytest
+```
+
+## Pipeline
+
+```bash
+# 1. keypoints for every video under data/ (skips done files; --force to redo)
+python -m src.extract --input data/ --output keypoints/raw/
+
+# 2. split into repetitions -> keypoints/segments/*.npz + index.csv
+python -m src.segment --input keypoints/raw/ --output keypoints/segments/
+
+# 3. QA: overlay video in previews/ (check segment count and boundaries)
+python -m src.preview --video data/recorded/earth/yes.mp4
+```
+
+Segmentation rule: a frame is active when a detected hand's wrist is above the same-side
+elbow; the mask is median-filtered, runs closer than 0.3 s are merged, runs shorter than
+0.4 s dropped, and each segment padded by 0.15 s. Dictionary clips keep only the longest
+segment. All thresholds live in `src/config.py`.
+
+If a phone video comes out sideways, re-run extraction for it with `--force --rotate 90`
+(or `270`).
+
+## Method
+
+TODO
+
+## Results
+
+TODO
