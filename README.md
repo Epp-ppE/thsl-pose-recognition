@@ -33,7 +33,8 @@ No video files are committed (`.gitignore` blocks them). Extracted keypoints are
 ```
 data/dictionary/            th-sl.com clips (gitignored)
 data/recorded/<name>/       own recordings, one folder per person (gitignored)
-keypoints/raw/              one .npz per video (mirrors data/ layout)
+keypoints/raw/              one .npz per video (mirrors data/ layout), MediaPipe "full" model
+keypoints/raw_lite/, raw_heavy/   same with the lite / heavy model (pose-version comparison)
 keypoints/segments/         one .npz per repetition + index.csv
 previews/                   QA overlay videos (gitignored)
 clips/<name>/               one short video per repetition, for viewing (gitignored)
@@ -45,6 +46,7 @@ src/clips.py                cut the videos into one clip per repetition
 src/features.py             normalization + feature sequences
 src/dtw.py                  DTW distance + 1-nearest-neighbour
 src/evaluate.py             test setups, accuracy, confusion matrices -> results/dtw/
+src/compare_pose.py         compare MediaPipe lite / full / heavy -> results/pose_versions/
 src/utils.py                video I/O (rotation handling), path parsing
 notebooks/  results/  tests/
 ```
@@ -149,4 +151,25 @@ DTW 1-NN accuracy (148 repetitions; chance = 16.7%):
 
 Details: `results/dtw/summary.csv`, `predictions.csv`, `confusion_*.png`.
 
-TODO: classifier comparison, MediaPipe lite/full/heavy comparison.
+### MediaPipe model size (lite / full / heavy)
+
+Same 148 repetitions (frame ranges fixed), only the keypoints differ
+(`python -m src.compare_pose`, results in `results/pose_versions/`):
+
+| | lite | full (used) | heavy |
+|---|---|---|---|
+| cross-person accuracy (body + handshape) | 94.3% | 94.3% | 97.9% |
+| hand detected during signing (left / right) | 87% / 79% | 87% / 81% | 87% / 81% |
+| recordings split into the right number of reps | 14/14 | 14/14 | 12/14 |
+| speed on this laptop | 24 fps | 19 fps | 7.5 fps |
+
+- The model size only changes MediaPipe's **body** model; the hand model is the same, so hand
+  detection doesn't improve and heavy doesn't fix hand dropouts.
+- Heavy's higher cross-person score is 5 repetitions out of 141, all in one direction
+  (P2 → Earth), and mostly because the fair rule picked a different handshape weight there
+  (1.0 instead of 3.0; at weight 1.0 full also gets 95.7%). With this little data that is
+  within noise.
+- Heavy split two of P2's "hello" videos into 11 instead of 10, and is 2.5× slower.
+- Conclusion: the full model is a reasonable choice; heavy gives no clear benefit here.
+
+TODO: classifier comparison.
