@@ -47,6 +47,7 @@ src/features.py             normalization + feature sequences
 src/dtw.py                  DTW distance + 1-nearest-neighbour
 src/evaluate.py             test setups, accuracy, confusion matrices -> results/dtw/
 src/compare_pose.py         compare MediaPipe lite / full / heavy -> results/pose_versions/
+src/demo.py                 result video: recognizing an unseen person's signs -> previews/demo_<name>.mp4
 src/utils.py                video I/O (rotation handling), path parsing
 notebooks/  results/  tests/
 ```
@@ -88,6 +89,9 @@ python -m src.clips
 
 # 5. DTW recognition + evaluation -> results/dtw/
 python -m src.evaluate
+
+# 6. result video: P2's signs recognized from Earth's examples only -> previews/demo_p2.mp4
+python -m src.demo              # or: --person earth
 ```
 
 Step 2 splits the keypoint data, not the video files; each segment records the frame range it
