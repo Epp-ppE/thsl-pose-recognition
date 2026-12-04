@@ -1,0 +1,65 @@
+setup,direction,handshape_weight,accuracy
+cross_person,p2->earth,0.0,0.9
+cross_person,p2->earth,0.25,0.9286
+cross_person,p2->earth,0.5,0.9571
+cross_person,p2->earth,0.75,0.9571
+cross_person,p2->earth,1.0,0.9571
+cross_person,p2->earth,1.5,0.9286
+cross_person,p2->earth,2.0,0.9
+cross_person,p2->earth,3.0,0.9
+cross_person,earth->p2,0.0,0.8873
+cross_person,earth->p2,0.25,0.9577
+cross_person,earth->p2,0.5,0.9859
+cross_person,earth->p2,0.75,1.0
+cross_person,earth->p2,1.0,1.0
+cross_person,earth->p2,1.5,1.0
+cross_person,earth->p2,2.0,1.0
+cross_person,earth->p2,3.0,1.0
+dict_only,dict->earth,0.0,0.7286
+dict_only,dict->earth,0.25,0.7857
+dict_only,dict->earth,0.5,0.8571
+dict_only,dict->earth,0.75,0.8714
+dict_only,dict->earth,1.0,0.8714
+dict_only,dict->earth,1.5,0.9
+dict_only,dict->earth,2.0,0.9
+dict_only,dict->earth,3.0,0.8857
+dict_only,dict->p2,0.0,0.7887
+dict_only,dict->p2,0.25,0.8169
+dict_only,dict->p2,0.5,0.8732
+dict_only,dict->p2,0.75,0.8732
+dict_only,dict->p2,1.0,0.8732
+dict_only,dict->p2,1.5,0.8873
+dict_only,dict->p2,2.0,0.8451
+dict_only,dict->p2,3.0,0.831
+person+dict,others+dict->earth,0.0,0.9143
+person+dict,others+dict->earth,0.25,0.9429
+person+dict,others+dict->earth,0.5,0.9571
+person+dict,others+dict->earth,0.75,0.9571
+person+dict,others+dict->earth,1.0,0.9571
+person+dict,others+dict->earth,1.5,0.9571
+person+dict,others+dict->earth,2.0,0.9429
+person+dict,others+dict->earth,3.0,0.9429
+person+dict,others+dict->p2,0.0,0.8873
+person+dict,others+dict->p2,0.25,0.9577
+person+dict,others+dict->p2,0.5,0.9859
+person+dict,others+dict->p2,0.75,1.0
+person+dict,others+dict->p2,1.0,1.0
+person+dict,others+dict->p2,1.5,1.0
+person+dict,others+dict->p2,2.0,1.0
+person+dict,others+dict->p2,3.0,1.0
+same_person,earth leave-one-out,0.0,0.9286
+same_person,earth leave-one-out,0.25,0.9714
+same_person,earth leave-one-out,0.5,1.0
+same_person,earth leave-one-out,0.75,1.0
+same_person,earth leave-one-out,1.0,1.0
+same_person,earth leave-one-out,1.5,1.0
+same_person,earth leave-one-out,2.0,0.9857
+same_person,earth leave-one-out,3.0,0.9857
+same_person,p2 leave-one-out,0.0,0.9437
+same_person,p2 leave-one-out,0.25,0.9718
+same_person,p2 leave-one-out,0.5,0.9718
+same_person,p2 leave-one-out,0.75,0.9718
+same_person,p2 leave-one-out,1.0,0.9718
+same_person,p2 leave-one-out,1.5,0.9859
+same_person,p2 leave-one-out,2.0,0.9859
+same_person,p2 leave-one-out,3.0,1.0

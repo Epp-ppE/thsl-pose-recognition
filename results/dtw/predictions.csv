@@ -1,0 +1,1129 @@
+variant,setup,direction,file,true,pred,nearest,distance
+body,cross_person,p2->earth,hello_earth_01.npz,hello,hello,hello_p2_10.npz,0.09354
+body,cross_person,p2->earth,hello_earth_02.npz,hello,hello,hello_p2_03.npz,0.08085
+body,cross_person,p2->earth,hello_earth_03.npz,hello,hello,hello_p2_05.npz,0.12921
+body,cross_person,p2->earth,hello_earth_04.npz,hello,hello,hello_p2_06.npz,0.12886
+body,cross_person,p2->earth,hello_earth_05.npz,hello,hello,hello_p2_10.npz,0.11056
+body,cross_person,p2->earth,hello_earth_06.npz,hello,hello,hello_p2_10.npz,0.08917
+body,cross_person,p2->earth,hello_earth_07.npz,hello,hello,hello_p2_09.npz,0.08281
+body,cross_person,p2->earth,hello_earth_08.npz,hello,hello,hello_p2_09.npz,0.09285
+body,cross_person,p2->earth,hello_earth_09.npz,hello,hello,hello_p2_03.npz,0.06994
+body,cross_person,p2->earth,hello_earth_10.npz,hello,hello,hello_p2_10.npz,0.08208
+body,cross_person,p2->earth,hello_earth_11.npz,hello,hello,hello_p2_11.npz,0.10832
+body,cross_person,p2->earth,hello_earth_12.npz,hello,hello,hello_p2_18.npz,0.15235
+body,cross_person,p2->earth,hello_earth_13.npz,hello,hello,hello_p2_11.npz,0.12523
+body,cross_person,p2->earth,hello_earth_14.npz,hello,unwell,unwell_p2_07.npz,0.18301
+body,cross_person,p2->earth,hello_earth_15.npz,hello,yes,yes_p2_03.npz,0.17963
+body,cross_person,p2->earth,hello_earth_16.npz,hello,hello,hello_p2_11.npz,0.11814
+body,cross_person,p2->earth,hello_earth_17.npz,hello,hello,hello_p2_13.npz,0.15043
+body,cross_person,p2->earth,hello_earth_18.npz,hello,hello,hello_p2_11.npz,0.14632
+body,cross_person,p2->earth,hello_earth_19.npz,hello,hello,hello_p2_12.npz,0.14689
+body,cross_person,p2->earth,hello_earth_20.npz,hello,hello,hello_p2_11.npz,0.13743
+body,cross_person,p2->earth,im_fine_earth_01.npz,im_fine,im_fine,im_fine_p2_06.npz,0.09156
+body,cross_person,p2->earth,im_fine_earth_02.npz,im_fine,im_fine,im_fine_p2_06.npz,0.09941
+body,cross_person,p2->earth,im_fine_earth_03.npz,im_fine,im_fine,im_fine_p2_06.npz,0.17783
+body,cross_person,p2->earth,im_fine_earth_04.npz,im_fine,im_fine,im_fine_p2_04.npz,0.1625
+body,cross_person,p2->earth,im_fine_earth_05.npz,im_fine,im_fine,im_fine_p2_06.npz,0.14098
+body,cross_person,p2->earth,im_fine_earth_06.npz,im_fine,im_fine,im_fine_p2_03.npz,0.09008
+body,cross_person,p2->earth,im_fine_earth_07.npz,im_fine,im_fine,im_fine_p2_08.npz,0.07742
+body,cross_person,p2->earth,im_fine_earth_08.npz,im_fine,im_fine,im_fine_p2_06.npz,0.09882
+body,cross_person,p2->earth,im_fine_earth_09.npz,im_fine,im_fine,im_fine_p2_06.npz,0.12063
+body,cross_person,p2->earth,im_fine_earth_10.npz,im_fine,im_fine,im_fine_p2_08.npz,0.08188
+body,cross_person,p2->earth,no_earth_01.npz,no,no,no_p2_02.npz,0.12134
+body,cross_person,p2->earth,no_earth_02.npz,no,no,no_p2_02.npz,0.13372
+body,cross_person,p2->earth,no_earth_03.npz,no,no,no_p2_02.npz,0.12367
+body,cross_person,p2->earth,no_earth_04.npz,no,yes,yes_p2_03.npz,0.13813
+body,cross_person,p2->earth,no_earth_05.npz,no,no,no_p2_08.npz,0.09362
+body,cross_person,p2->earth,no_earth_06.npz,no,no,no_p2_10.npz,0.12929
+body,cross_person,p2->earth,no_earth_07.npz,no,yes,yes_p2_04.npz,0.17818
+body,cross_person,p2->earth,no_earth_08.npz,no,yes,yes_p2_04.npz,0.11895
+body,cross_person,p2->earth,no_earth_09.npz,no,no,no_p2_02.npz,0.1301
+body,cross_person,p2->earth,no_earth_10.npz,no,no,no_p2_10.npz,0.13406
+body,cross_person,p2->earth,thank_you_earth_01.npz,thank_you,thank_you,thank_you_p2_05.npz,0.13913
+body,cross_person,p2->earth,thank_you_earth_02.npz,thank_you,thank_you,thank_you_p2_07.npz,0.0956
+body,cross_person,p2->earth,thank_you_earth_03.npz,thank_you,thank_you,thank_you_p2_10.npz,0.18244
+body,cross_person,p2->earth,thank_you_earth_04.npz,thank_you,thank_you,thank_you_p2_07.npz,0.13689
+body,cross_person,p2->earth,thank_you_earth_05.npz,thank_you,thank_you,thank_you_p2_07.npz,0.08432
+body,cross_person,p2->earth,thank_you_earth_06.npz,thank_you,thank_you,thank_you_p2_07.npz,0.11969
+body,cross_person,p2->earth,thank_you_earth_07.npz,thank_you,thank_you,thank_you_p2_07.npz,0.11416
+body,cross_person,p2->earth,thank_you_earth_08.npz,thank_you,thank_you,thank_you_p2_09.npz,0.08427
+body,cross_person,p2->earth,thank_you_earth_09.npz,thank_you,thank_you,thank_you_p2_09.npz,0.11035
+body,cross_person,p2->earth,thank_you_earth_10.npz,thank_you,thank_you,thank_you_p2_02.npz,0.12127
+body,cross_person,p2->earth,unwell_earth_01.npz,unwell,unwell,unwell_p2_09.npz,0.10767
+body,cross_person,p2->earth,unwell_earth_02.npz,unwell,unwell,unwell_p2_09.npz,0.12293
+body,cross_person,p2->earth,unwell_earth_03.npz,unwell,unwell,unwell_p2_09.npz,0.09578
+body,cross_person,p2->earth,unwell_earth_04.npz,unwell,unwell,unwell_p2_04.npz,0.11294
+body,cross_person,p2->earth,unwell_earth_05.npz,unwell,unwell,unwell_p2_09.npz,0.1294
+body,cross_person,p2->earth,unwell_earth_06.npz,unwell,unwell,unwell_p2_09.npz,0.10013
+body,cross_person,p2->earth,unwell_earth_07.npz,unwell,unwell,unwell_p2_09.npz,0.10011
+body,cross_person,p2->earth,unwell_earth_08.npz,unwell,unwell,unwell_p2_09.npz,0.11208
+body,cross_person,p2->earth,unwell_earth_09.npz,unwell,unwell,unwell_p2_08.npz,0.11692
+body,cross_person,p2->earth,unwell_earth_10.npz,unwell,unwell,unwell_p2_08.npz,0.13776
+body,cross_person,p2->earth,yes_earth_01.npz,yes,yes,yes_p2_06.npz,0.09917
+body,cross_person,p2->earth,yes_earth_02.npz,yes,no,no_p2_10.npz,0.11174
+body,cross_person,p2->earth,yes_earth_03.npz,yes,yes,yes_p2_02.npz,0.11717
+body,cross_person,p2->earth,yes_earth_04.npz,yes,yes,yes_p2_03.npz,0.12367
+body,cross_person,p2->earth,yes_earth_05.npz,yes,yes,yes_p2_04.npz,0.08879
+body,cross_person,p2->earth,yes_earth_06.npz,yes,yes,yes_p2_06.npz,0.10204
+body,cross_person,p2->earth,yes_earth_07.npz,yes,yes,yes_p2_07.npz,0.08261
+body,cross_person,p2->earth,yes_earth_08.npz,yes,yes,yes_p2_06.npz,0.08012
+body,cross_person,p2->earth,yes_earth_09.npz,yes,no,no_p2_10.npz,0.10721
+body,cross_person,p2->earth,yes_earth_10.npz,yes,yes,yes_p2_08.npz,0.10198
+body+handshape,cross_person,p2->earth,hello_earth_01.npz,hello,thank_you,thank_you_p2_08.npz,0.65218
+body+handshape,cross_person,p2->earth,hello_earth_02.npz,hello,hello,hello_p2_03.npz,0.83878
+body+handshape,cross_person,p2->earth,hello_earth_03.npz,hello,thank_you,thank_you_p2_10.npz,0.85802
+body+handshape,cross_person,p2->earth,hello_earth_04.npz,hello,hello,hello_p2_06.npz,0.77307
+body+handshape,cross_person,p2->earth,hello_earth_05.npz,hello,thank_you,thank_you_p2_09.npz,1.00422
+body+handshape,cross_person,p2->earth,hello_earth_06.npz,hello,hello,hello_p2_05.npz,0.85379
+body+handshape,cross_person,p2->earth,hello_earth_07.npz,hello,thank_you,thank_you_p2_07.npz,0.82281
+body+handshape,cross_person,p2->earth,hello_earth_08.npz,hello,hello,hello_p2_10.npz,1.07647
+body+handshape,cross_person,p2->earth,hello_earth_09.npz,hello,hello,hello_p2_03.npz,0.64833
+body+handshape,cross_person,p2->earth,hello_earth_10.npz,hello,hello,hello_p2_09.npz,0.65124
+body+handshape,cross_person,p2->earth,hello_earth_11.npz,hello,hello,hello_p2_11.npz,0.65712
+body+handshape,cross_person,p2->earth,hello_earth_12.npz,hello,hello,hello_p2_12.npz,0.75876
+body+handshape,cross_person,p2->earth,hello_earth_13.npz,hello,hello,hello_p2_14.npz,0.6764
+body+handshape,cross_person,p2->earth,hello_earth_14.npz,hello,hello,hello_p2_15.npz,0.75294
+body+handshape,cross_person,p2->earth,hello_earth_15.npz,hello,yes,yes_p2_03.npz,0.9117
+body+handshape,cross_person,p2->earth,hello_earth_16.npz,hello,hello,hello_p2_14.npz,0.71379
+body+handshape,cross_person,p2->earth,hello_earth_17.npz,hello,hello,hello_p2_12.npz,0.7726
+body+handshape,cross_person,p2->earth,hello_earth_18.npz,hello,hello,hello_p2_14.npz,0.7793
+body+handshape,cross_person,p2->earth,hello_earth_19.npz,hello,hello,hello_p2_12.npz,0.67723
+body+handshape,cross_person,p2->earth,hello_earth_20.npz,hello,hello,hello_p2_14.npz,0.72359
+body+handshape,cross_person,p2->earth,im_fine_earth_01.npz,im_fine,im_fine,im_fine_p2_05.npz,1.02855
+body+handshape,cross_person,p2->earth,im_fine_earth_02.npz,im_fine,im_fine,im_fine_p2_06.npz,0.93329
+body+handshape,cross_person,p2->earth,im_fine_earth_03.npz,im_fine,im_fine,im_fine_p2_05.npz,1.2103
+body+handshape,cross_person,p2->earth,im_fine_earth_04.npz,im_fine,im_fine,im_fine_p2_04.npz,1.00138
+body+handshape,cross_person,p2->earth,im_fine_earth_05.npz,im_fine,im_fine,im_fine_p2_05.npz,1.26928
+body+handshape,cross_person,p2->earth,im_fine_earth_06.npz,im_fine,im_fine,im_fine_p2_05.npz,0.93411
+body+handshape,cross_person,p2->earth,im_fine_earth_07.npz,im_fine,im_fine,im_fine_p2_06.npz,0.83614
+body+handshape,cross_person,p2->earth,im_fine_earth_08.npz,im_fine,hello,hello_p2_10.npz,1.26163
+body+handshape,cross_person,p2->earth,im_fine_earth_09.npz,im_fine,im_fine,im_fine_p2_05.npz,1.0026
+body+handshape,cross_person,p2->earth,im_fine_earth_10.npz,im_fine,im_fine,im_fine_p2_06.npz,0.81752
+body+handshape,cross_person,p2->earth,no_earth_01.npz,no,no,no_p2_02.npz,0.42745
+body+handshape,cross_person,p2->earth,no_earth_02.npz,no,no,no_p2_09.npz,0.56416
+body+handshape,cross_person,p2->earth,no_earth_03.npz,no,no,no_p2_02.npz,0.42868
+body+handshape,cross_person,p2->earth,no_earth_04.npz,no,no,no_p2_02.npz,0.54875
+body+handshape,cross_person,p2->earth,no_earth_05.npz,no,no,no_p2_02.npz,0.37011
+body+handshape,cross_person,p2->earth,no_earth_06.npz,no,no,no_p2_06.npz,0.51563
+body+handshape,cross_person,p2->earth,no_earth_07.npz,no,thank_you,thank_you_p2_07.npz,1.31096
+body+handshape,cross_person,p2->earth,no_earth_08.npz,no,no,no_p2_02.npz,0.40275
+body+handshape,cross_person,p2->earth,no_earth_09.npz,no,no,no_p2_02.npz,0.42003
+body+handshape,cross_person,p2->earth,no_earth_10.npz,no,no,no_p2_02.npz,0.4781
+body+handshape,cross_person,p2->earth,thank_you_earth_01.npz,thank_you,thank_you,thank_you_p2_02.npz,0.65348
+body+handshape,cross_person,p2->earth,thank_you_earth_02.npz,thank_you,thank_you,thank_you_p2_03.npz,0.47453
+body+handshape,cross_person,p2->earth,thank_you_earth_03.npz,thank_you,thank_you,thank_you_p2_03.npz,0.59718
+body+handshape,cross_person,p2->earth,thank_you_earth_04.npz,thank_you,thank_you,thank_you_p2_03.npz,0.6136
+body+handshape,cross_person,p2->earth,thank_you_earth_05.npz,thank_you,thank_you,thank_you_p2_03.npz,0.52608
+body+handshape,cross_person,p2->earth,thank_you_earth_06.npz,thank_you,thank_you,thank_you_p2_08.npz,0.48426
+body+handshape,cross_person,p2->earth,thank_you_earth_07.npz,thank_you,thank_you,thank_you_p2_03.npz,0.45656
+body+handshape,cross_person,p2->earth,thank_you_earth_08.npz,thank_you,thank_you,thank_you_p2_09.npz,0.44063
+body+handshape,cross_person,p2->earth,thank_you_earth_09.npz,thank_you,thank_you,thank_you_p2_02.npz,0.4477
+body+handshape,cross_person,p2->earth,thank_you_earth_10.npz,thank_you,thank_you,thank_you_p2_02.npz,0.4642
+body+handshape,cross_person,p2->earth,unwell_earth_01.npz,unwell,unwell,unwell_p2_02.npz,0.49679
+body+handshape,cross_person,p2->earth,unwell_earth_02.npz,unwell,unwell,unwell_p2_02.npz,0.47613
+body+handshape,cross_person,p2->earth,unwell_earth_03.npz,unwell,unwell,unwell_p2_02.npz,0.40091
+body+handshape,cross_person,p2->earth,unwell_earth_04.npz,unwell,unwell,unwell_p2_06.npz,0.69847
+body+handshape,cross_person,p2->earth,unwell_earth_05.npz,unwell,unwell,unwell_p2_08.npz,0.51535
+body+handshape,cross_person,p2->earth,unwell_earth_06.npz,unwell,unwell,unwell_p2_02.npz,0.56835
+body+handshape,cross_person,p2->earth,unwell_earth_07.npz,unwell,unwell,unwell_p2_08.npz,0.64167
+body+handshape,cross_person,p2->earth,unwell_earth_08.npz,unwell,unwell,unwell_p2_10.npz,0.44867
+body+handshape,cross_person,p2->earth,unwell_earth_09.npz,unwell,unwell,unwell_p2_08.npz,0.39809
+body+handshape,cross_person,p2->earth,unwell_earth_10.npz,unwell,unwell,unwell_p2_08.npz,0.49715
+body+handshape,cross_person,p2->earth,yes_earth_01.npz,yes,yes,yes_p2_02.npz,0.40425
+body+handshape,cross_person,p2->earth,yes_earth_02.npz,yes,yes,yes_p2_05.npz,0.42836
+body+handshape,cross_person,p2->earth,yes_earth_03.npz,yes,yes,yes_p2_02.npz,0.38082
+body+handshape,cross_person,p2->earth,yes_earth_04.npz,yes,yes,yes_p2_02.npz,0.41754
+body+handshape,cross_person,p2->earth,yes_earth_05.npz,yes,yes,yes_p2_01.npz,0.42116
+body+handshape,cross_person,p2->earth,yes_earth_06.npz,yes,yes,yes_p2_04.npz,0.39213
+body+handshape,cross_person,p2->earth,yes_earth_07.npz,yes,yes,yes_p2_04.npz,0.36773
+body+handshape,cross_person,p2->earth,yes_earth_08.npz,yes,yes,yes_p2_04.npz,0.36606
+body+handshape,cross_person,p2->earth,yes_earth_09.npz,yes,yes,yes_p2_05.npz,0.43761
+body+handshape,cross_person,p2->earth,yes_earth_10.npz,yes,yes,yes_p2_05.npz,0.38806
+body,cross_person,earth->p2,hello_p2_01.npz,hello,hello,hello_earth_09.npz,0.07614
+body,cross_person,earth->p2,hello_p2_02.npz,hello,hello,hello_earth_07.npz,0.0962
+body,cross_person,earth->p2,hello_p2_03.npz,hello,hello,hello_earth_09.npz,0.06994
+body,cross_person,earth->p2,hello_p2_04.npz,hello,hello,hello_earth_09.npz,0.08793
+body,cross_person,earth->p2,hello_p2_05.npz,hello,hello,hello_earth_03.npz,0.12921
+body,cross_person,earth->p2,hello_p2_06.npz,hello,hello,hello_earth_10.npz,0.09039
+body,cross_person,earth->p2,hello_p2_07.npz,hello,hello,hello_earth_09.npz,0.09146
+body,cross_person,earth->p2,hello_p2_08.npz,hello,hello,hello_earth_09.npz,0.10541
+body,cross_person,earth->p2,hello_p2_09.npz,hello,hello,hello_earth_07.npz,0.08281
+body,cross_person,earth->p2,hello_p2_10.npz,hello,hello,hello_earth_09.npz,0.07277
+body,cross_person,earth->p2,hello_p2_11.npz,hello,hello,hello_earth_11.npz,0.10832
+body,cross_person,earth->p2,hello_p2_12.npz,hello,hello,hello_earth_19.npz,0.14689
+body,cross_person,earth->p2,hello_p2_13.npz,hello,yes,yes_earth_10.npz,0.1212
+body,cross_person,earth->p2,hello_p2_14.npz,hello,hello,hello_earth_16.npz,0.1387
+body,cross_person,earth->p2,hello_p2_15.npz,hello,yes,yes_earth_09.npz,0.13112
+body,cross_person,earth->p2,hello_p2_16.npz,hello,yes,yes_earth_08.npz,0.15977
+body,cross_person,earth->p2,hello_p2_17.npz,hello,hello,hello_earth_11.npz,0.1217
+body,cross_person,earth->p2,hello_p2_18.npz,hello,hello,hello_earth_11.npz,0.12494
+body,cross_person,earth->p2,hello_p2_19.npz,hello,yes,yes_earth_08.npz,0.12278
+body,cross_person,earth->p2,hello_p2_20.npz,hello,hello,hello_earth_11.npz,0.11618
+body,cross_person,earth->p2,im_fine_p2_01.npz,im_fine,im_fine,im_fine_earth_06.npz,0.09879
+body,cross_person,earth->p2,im_fine_p2_02.npz,im_fine,im_fine,im_fine_earth_06.npz,0.11191
+body,cross_person,earth->p2,im_fine_p2_03.npz,im_fine,im_fine,im_fine_earth_06.npz,0.09008
+body,cross_person,earth->p2,im_fine_p2_04.npz,im_fine,im_fine,im_fine_earth_04.npz,0.1625
+body,cross_person,earth->p2,im_fine_p2_05.npz,im_fine,im_fine,im_fine_earth_10.npz,0.10426
+body,cross_person,earth->p2,im_fine_p2_06.npz,im_fine,im_fine,im_fine_earth_06.npz,0.09016
+body,cross_person,earth->p2,im_fine_p2_07.npz,im_fine,im_fine,im_fine_earth_10.npz,0.10114
+body,cross_person,earth->p2,im_fine_p2_08.npz,im_fine,im_fine,im_fine_earth_07.npz,0.07742
+body,cross_person,earth->p2,im_fine_p2_09.npz,im_fine,im_fine,im_fine_earth_07.npz,0.10645
+body,cross_person,earth->p2,im_fine_p2_10.npz,im_fine,im_fine,im_fine_earth_10.npz,0.11132
+body,cross_person,earth->p2,im_fine_p2_11.npz,im_fine,im_fine,im_fine_earth_10.npz,0.10049
+body,cross_person,earth->p2,no_p2_01.npz,no,yes,yes_earth_10.npz,0.10896
+body,cross_person,earth->p2,no_p2_02.npz,no,no,no_earth_05.npz,0.09787
+body,cross_person,earth->p2,no_p2_03.npz,no,no,no_earth_05.npz,0.11928
+body,cross_person,earth->p2,no_p2_04.npz,no,no,no_earth_05.npz,0.12522
+body,cross_person,earth->p2,no_p2_05.npz,no,no,no_earth_08.npz,0.15492
+body,cross_person,earth->p2,no_p2_06.npz,no,yes,yes_earth_09.npz,0.11803
+body,cross_person,earth->p2,no_p2_07.npz,no,no,no_earth_05.npz,0.11857
+body,cross_person,earth->p2,no_p2_08.npz,no,no,no_earth_05.npz,0.09362
+body,cross_person,earth->p2,no_p2_09.npz,no,yes,yes_earth_10.npz,0.10545
+body,cross_person,earth->p2,no_p2_10.npz,no,no,no_earth_05.npz,0.10268
+body,cross_person,earth->p2,thank_you_p2_01.npz,thank_you,thank_you,thank_you_earth_08.npz,0.13
+body,cross_person,earth->p2,thank_you_p2_02.npz,thank_you,thank_you,thank_you_earth_05.npz,0.09652
+body,cross_person,earth->p2,thank_you_p2_03.npz,thank_you,thank_you,thank_you_earth_02.npz,0.11053
+body,cross_person,earth->p2,thank_you_p2_04.npz,thank_you,thank_you,thank_you_earth_05.npz,0.09588
+body,cross_person,earth->p2,thank_you_p2_05.npz,thank_you,thank_you,thank_you_earth_01.npz,0.13913
+body,cross_person,earth->p2,thank_you_p2_06.npz,thank_you,thank_you,thank_you_earth_05.npz,0.10345
+body,cross_person,earth->p2,thank_you_p2_07.npz,thank_you,thank_you,thank_you_earth_05.npz,0.08432
+body,cross_person,earth->p2,thank_you_p2_08.npz,thank_you,thank_you,thank_you_earth_05.npz,0.10759
+body,cross_person,earth->p2,thank_you_p2_09.npz,thank_you,thank_you,thank_you_earth_08.npz,0.08427
+body,cross_person,earth->p2,thank_you_p2_10.npz,thank_you,thank_you,thank_you_earth_09.npz,0.15007
+body,cross_person,earth->p2,unwell_p2_01.npz,unwell,unwell,unwell_earth_03.npz,0.12019
+body,cross_person,earth->p2,unwell_p2_02.npz,unwell,unwell,unwell_earth_09.npz,0.13513
+body,cross_person,earth->p2,unwell_p2_03.npz,unwell,unwell,unwell_earth_04.npz,0.12192
+body,cross_person,earth->p2,unwell_p2_04.npz,unwell,unwell,unwell_earth_04.npz,0.11294
+body,cross_person,earth->p2,unwell_p2_05.npz,unwell,unwell,unwell_earth_05.npz,0.14217
+body,cross_person,earth->p2,unwell_p2_06.npz,unwell,unwell,unwell_earth_04.npz,0.16737
+body,cross_person,earth->p2,unwell_p2_07.npz,unwell,unwell,unwell_earth_09.npz,0.13369
+body,cross_person,earth->p2,unwell_p2_08.npz,unwell,unwell,unwell_earth_09.npz,0.11692
+body,cross_person,earth->p2,unwell_p2_09.npz,unwell,unwell,unwell_earth_03.npz,0.09578
+body,cross_person,earth->p2,unwell_p2_10.npz,unwell,yes,yes_earth_09.npz,0.13013
+body,cross_person,earth->p2,yes_p2_01.npz,yes,yes,yes_earth_07.npz,0.10281
+body,cross_person,earth->p2,yes_p2_02.npz,yes,yes,yes_earth_07.npz,0.10392
+body,cross_person,earth->p2,yes_p2_03.npz,yes,yes,yes_earth_07.npz,0.11707
+body,cross_person,earth->p2,yes_p2_04.npz,yes,yes,yes_earth_07.npz,0.0864
+body,cross_person,earth->p2,yes_p2_05.npz,yes,yes,yes_earth_10.npz,0.10235
+body,cross_person,earth->p2,yes_p2_06.npz,yes,yes,yes_earth_08.npz,0.08012
+body,cross_person,earth->p2,yes_p2_07.npz,yes,yes,yes_earth_08.npz,0.08072
+body,cross_person,earth->p2,yes_p2_08.npz,yes,yes,yes_earth_07.npz,0.09375
+body,cross_person,earth->p2,yes_p2_09.npz,yes,yes,yes_earth_08.npz,0.14449
+body,cross_person,earth->p2,yes_p2_10.npz,yes,yes,yes_earth_08.npz,0.08396
+body+handshape,cross_person,earth->p2,hello_p2_01.npz,hello,hello,hello_earth_09.npz,0.1417
+body+handshape,cross_person,earth->p2,hello_p2_02.npz,hello,hello,hello_earth_07.npz,0.19594
+body+handshape,cross_person,earth->p2,hello_p2_03.npz,hello,hello,hello_earth_09.npz,0.13908
+body+handshape,cross_person,earth->p2,hello_p2_04.npz,hello,hello,hello_earth_09.npz,0.19031
+body+handshape,cross_person,earth->p2,hello_p2_05.npz,hello,hello,hello_earth_06.npz,0.20029
+body+handshape,cross_person,earth->p2,hello_p2_06.npz,hello,hello,hello_earth_10.npz,0.17801
+body+handshape,cross_person,earth->p2,hello_p2_07.npz,hello,hello,hello_earth_09.npz,0.19223
+body+handshape,cross_person,earth->p2,hello_p2_08.npz,hello,hello,hello_earth_09.npz,0.19159
+body+handshape,cross_person,earth->p2,hello_p2_09.npz,hello,hello,hello_earth_10.npz,0.14581
+body+handshape,cross_person,earth->p2,hello_p2_10.npz,hello,hello,hello_earth_10.npz,0.14473
+body+handshape,cross_person,earth->p2,hello_p2_11.npz,hello,hello,hello_earth_11.npz,0.17084
+body+handshape,cross_person,earth->p2,hello_p2_12.npz,hello,hello,hello_earth_19.npz,0.18537
+body+handshape,cross_person,earth->p2,hello_p2_13.npz,hello,hello,hello_earth_11.npz,0.18236
+body+handshape,cross_person,earth->p2,hello_p2_14.npz,hello,hello,hello_earth_20.npz,0.19953
+body+handshape,cross_person,earth->p2,hello_p2_15.npz,hello,yes,yes_earth_09.npz,0.23595
+body+handshape,cross_person,earth->p2,hello_p2_16.npz,hello,hello,hello_earth_20.npz,0.23842
+body+handshape,cross_person,earth->p2,hello_p2_17.npz,hello,hello,hello_earth_11.npz,0.19895
+body+handshape,cross_person,earth->p2,hello_p2_18.npz,hello,hello,hello_earth_11.npz,0.19289
+body+handshape,cross_person,earth->p2,hello_p2_19.npz,hello,hello,hello_earth_11.npz,0.21217
+body+handshape,cross_person,earth->p2,hello_p2_20.npz,hello,hello,hello_earth_11.npz,0.19164
+body+handshape,cross_person,earth->p2,im_fine_p2_01.npz,im_fine,im_fine,im_fine_earth_07.npz,0.20841
+body+handshape,cross_person,earth->p2,im_fine_p2_02.npz,im_fine,im_fine,im_fine_earth_06.npz,0.22936
+body+handshape,cross_person,earth->p2,im_fine_p2_03.npz,im_fine,im_fine,im_fine_earth_10.npz,0.20176
+body+handshape,cross_person,earth->p2,im_fine_p2_04.npz,im_fine,im_fine,im_fine_earth_04.npz,0.23476
+body+handshape,cross_person,earth->p2,im_fine_p2_05.npz,im_fine,im_fine,im_fine_earth_10.npz,0.18704
+body+handshape,cross_person,earth->p2,im_fine_p2_06.npz,im_fine,im_fine,im_fine_earth_10.npz,0.18031
+body+handshape,cross_person,earth->p2,im_fine_p2_07.npz,im_fine,im_fine,im_fine_earth_07.npz,0.20342
+body+handshape,cross_person,earth->p2,im_fine_p2_08.npz,im_fine,im_fine,im_fine_earth_10.npz,0.17629
+body+handshape,cross_person,earth->p2,im_fine_p2_09.npz,im_fine,im_fine,im_fine_earth_06.npz,0.22298
+body+handshape,cross_person,earth->p2,im_fine_p2_10.npz,im_fine,im_fine,im_fine_earth_10.npz,0.23079
+body+handshape,cross_person,earth->p2,im_fine_p2_11.npz,im_fine,im_fine,im_fine_earth_10.npz,0.20601
+body+handshape,cross_person,earth->p2,no_p2_01.npz,no,no,no_earth_05.npz,0.1387
+body+handshape,cross_person,earth->p2,no_p2_02.npz,no,no,no_earth_05.npz,0.11606
+body+handshape,cross_person,earth->p2,no_p2_03.npz,no,no,no_earth_05.npz,0.15477
+body+handshape,cross_person,earth->p2,no_p2_04.npz,no,no,no_earth_05.npz,0.14705
+body+handshape,cross_person,earth->p2,no_p2_05.npz,no,no,no_earth_08.npz,0.18068
+body+handshape,cross_person,earth->p2,no_p2_06.npz,no,no,no_earth_06.npz,0.17051
+body+handshape,cross_person,earth->p2,no_p2_07.npz,no,no,no_earth_05.npz,0.16366
+body+handshape,cross_person,earth->p2,no_p2_08.npz,no,no,no_earth_05.npz,0.11951
+body+handshape,cross_person,earth->p2,no_p2_09.npz,no,no,no_earth_05.npz,0.13351
+body+handshape,cross_person,earth->p2,no_p2_10.npz,no,no,no_earth_05.npz,0.12737
+body+handshape,cross_person,earth->p2,thank_you_p2_01.npz,thank_you,thank_you,thank_you_earth_08.npz,0.15434
+body+handshape,cross_person,earth->p2,thank_you_p2_02.npz,thank_you,thank_you,thank_you_earth_09.npz,0.14431
+body+handshape,cross_person,earth->p2,thank_you_p2_03.npz,thank_you,thank_you,thank_you_earth_02.npz,0.13574
+body+handshape,cross_person,earth->p2,thank_you_p2_04.npz,thank_you,thank_you,thank_you_earth_05.npz,0.13296
+body+handshape,cross_person,earth->p2,thank_you_p2_05.npz,thank_you,thank_you,thank_you_earth_01.npz,0.21374
+body+handshape,cross_person,earth->p2,thank_you_p2_06.npz,thank_you,thank_you,thank_you_earth_08.npz,0.15247
+body+handshape,cross_person,earth->p2,thank_you_p2_07.npz,thank_you,thank_you,thank_you_earth_05.npz,0.12474
+body+handshape,cross_person,earth->p2,thank_you_p2_08.npz,thank_you,thank_you,thank_you_earth_05.npz,0.14897
+body+handshape,cross_person,earth->p2,thank_you_p2_09.npz,thank_you,thank_you,thank_you_earth_08.npz,0.1125
+body+handshape,cross_person,earth->p2,thank_you_p2_10.npz,thank_you,thank_you,thank_you_earth_09.npz,0.19802
+body+handshape,cross_person,earth->p2,unwell_p2_01.npz,unwell,unwell,unwell_earth_03.npz,0.13922
+body+handshape,cross_person,earth->p2,unwell_p2_02.npz,unwell,unwell,unwell_earth_09.npz,0.15376
+body+handshape,cross_person,earth->p2,unwell_p2_03.npz,unwell,unwell,unwell_earth_04.npz,0.17741
+body+handshape,cross_person,earth->p2,unwell_p2_04.npz,unwell,unwell,unwell_earth_04.npz,0.16343
+body+handshape,cross_person,earth->p2,unwell_p2_05.npz,unwell,unwell,unwell_earth_05.npz,0.18586
+body+handshape,cross_person,earth->p2,unwell_p2_06.npz,unwell,unwell,unwell_earth_03.npz,0.19784
+body+handshape,cross_person,earth->p2,unwell_p2_07.npz,unwell,unwell,unwell_earth_09.npz,0.15648
+body+handshape,cross_person,earth->p2,unwell_p2_08.npz,unwell,unwell,unwell_earth_09.npz,0.13365
+body+handshape,cross_person,earth->p2,unwell_p2_09.npz,unwell,unwell,unwell_earth_03.npz,0.1205
+body+handshape,cross_person,earth->p2,unwell_p2_10.npz,unwell,unwell,unwell_earth_09.npz,0.15035
+body+handshape,cross_person,earth->p2,yes_p2_01.npz,yes,yes,yes_earth_05.npz,0.12636
+body+handshape,cross_person,earth->p2,yes_p2_02.npz,yes,yes,yes_earth_05.npz,0.13566
+body+handshape,cross_person,earth->p2,yes_p2_03.npz,yes,yes,yes_earth_07.npz,0.15308
+body+handshape,cross_person,earth->p2,yes_p2_04.npz,yes,yes,yes_earth_07.npz,0.11056
+body+handshape,cross_person,earth->p2,yes_p2_05.npz,yes,yes,yes_earth_10.npz,0.1212
+body+handshape,cross_person,earth->p2,yes_p2_06.npz,yes,yes,yes_earth_08.npz,0.1116
+body+handshape,cross_person,earth->p2,yes_p2_07.npz,yes,yes,yes_earth_08.npz,0.11578
+body+handshape,cross_person,earth->p2,yes_p2_08.npz,yes,yes,yes_earth_08.npz,0.11808
+body+handshape,cross_person,earth->p2,yes_p2_09.npz,yes,yes,yes_earth_08.npz,0.17986
+body+handshape,cross_person,earth->p2,yes_p2_10.npz,yes,yes,yes_earth_08.npz,0.11168
+body,dict_only,dict->earth,hello_earth_01.npz,hello,hello,hello_dict_01.npz,0.05303
+body,dict_only,dict->earth,hello_earth_02.npz,hello,hello,hello_dict_01.npz,0.06078
+body,dict_only,dict->earth,hello_earth_03.npz,hello,hello,hello_dict_01.npz,0.13898
+body,dict_only,dict->earth,hello_earth_04.npz,hello,hello,hello_dict_01.npz,0.19015
+body,dict_only,dict->earth,hello_earth_05.npz,hello,hello,hello_dict_01.npz,0.12054
+body,dict_only,dict->earth,hello_earth_06.npz,hello,hello,hello_dict_01.npz,0.0911
+body,dict_only,dict->earth,hello_earth_07.npz,hello,hello,hello_dict_01.npz,0.06656
+body,dict_only,dict->earth,hello_earth_08.npz,hello,hello,hello_dict_01.npz,0.10391
+body,dict_only,dict->earth,hello_earth_09.npz,hello,hello,hello_dict_01.npz,0.07019
+body,dict_only,dict->earth,hello_earth_10.npz,hello,hello,hello_dict_01.npz,0.10874
+body,dict_only,dict->earth,hello_earth_11.npz,hello,unwell,unwell_dict_01.npz,0.21071
+body,dict_only,dict->earth,hello_earth_12.npz,hello,unwell,unwell_dict_01.npz,0.24044
+body,dict_only,dict->earth,hello_earth_13.npz,hello,unwell,unwell_dict_01.npz,0.25254
+body,dict_only,dict->earth,hello_earth_14.npz,hello,unwell,unwell_dict_01.npz,0.25332
+body,dict_only,dict->earth,hello_earth_15.npz,hello,unwell,unwell_dict_01.npz,0.33237
+body,dict_only,dict->earth,hello_earth_16.npz,hello,unwell,unwell_dict_01.npz,0.23324
+body,dict_only,dict->earth,hello_earth_17.npz,hello,unwell,unwell_dict_01.npz,0.22327
+body,dict_only,dict->earth,hello_earth_18.npz,hello,unwell,unwell_dict_01.npz,0.23983
+body,dict_only,dict->earth,hello_earth_19.npz,hello,unwell,unwell_dict_01.npz,0.23173
+body,dict_only,dict->earth,hello_earth_20.npz,hello,unwell,unwell_dict_01.npz,0.253
+body,dict_only,dict->earth,im_fine_earth_01.npz,im_fine,im_fine,im_fine_dict_01.npz,0.12419
+body,dict_only,dict->earth,im_fine_earth_02.npz,im_fine,im_fine,im_fine_dict_01.npz,0.14707
+body,dict_only,dict->earth,im_fine_earth_03.npz,im_fine,im_fine,im_fine_dict_01.npz,0.24257
+body,dict_only,dict->earth,im_fine_earth_04.npz,im_fine,im_fine,im_fine_dict_01.npz,0.19024
+body,dict_only,dict->earth,im_fine_earth_05.npz,im_fine,im_fine,im_fine_dict_01.npz,0.19964
+body,dict_only,dict->earth,im_fine_earth_06.npz,im_fine,im_fine,im_fine_dict_01.npz,0.11459
+body,dict_only,dict->earth,im_fine_earth_07.npz,im_fine,im_fine,im_fine_dict_01.npz,0.09952
+body,dict_only,dict->earth,im_fine_earth_08.npz,im_fine,im_fine,im_fine_dict_01.npz,0.11897
+body,dict_only,dict->earth,im_fine_earth_09.npz,im_fine,im_fine,im_fine_dict_01.npz,0.16596
+body,dict_only,dict->earth,im_fine_earth_10.npz,im_fine,im_fine,im_fine_dict_01.npz,0.09435
+body,dict_only,dict->earth,no_earth_01.npz,no,yes,yes_dict_01.npz,0.21739
+body,dict_only,dict->earth,no_earth_02.npz,no,yes,yes_dict_01.npz,0.2173
+body,dict_only,dict->earth,no_earth_03.npz,no,yes,yes_dict_01.npz,0.21781
+body,dict_only,dict->earth,no_earth_04.npz,no,yes,yes_dict_01.npz,0.29825
+body,dict_only,dict->earth,no_earth_05.npz,no,no,no_dict_01.npz,0.18592
+body,dict_only,dict->earth,no_earth_06.npz,no,hello,hello_dict_02.npz,0.22546
+body,dict_only,dict->earth,no_earth_07.npz,no,no,no_dict_01.npz,0.11785
+body,dict_only,dict->earth,no_earth_08.npz,no,yes,yes_dict_01.npz,0.2291
+body,dict_only,dict->earth,no_earth_09.npz,no,no,no_dict_01.npz,0.23453
+body,dict_only,dict->earth,no_earth_10.npz,no,no,no_dict_01.npz,0.21796
+body,dict_only,dict->earth,thank_you_earth_01.npz,thank_you,thank_you,thank_you_dict_01.npz,0.10595
+body,dict_only,dict->earth,thank_you_earth_02.npz,thank_you,thank_you,thank_you_dict_01.npz,0.10354
+body,dict_only,dict->earth,thank_you_earth_03.npz,thank_you,thank_you,thank_you_dict_01.npz,0.27464
+body,dict_only,dict->earth,thank_you_earth_04.npz,thank_you,thank_you,thank_you_dict_01.npz,0.17633
+body,dict_only,dict->earth,thank_you_earth_05.npz,thank_you,thank_you,thank_you_dict_01.npz,0.13631
+body,dict_only,dict->earth,thank_you_earth_06.npz,thank_you,thank_you,thank_you_dict_01.npz,0.1462
+body,dict_only,dict->earth,thank_you_earth_07.npz,thank_you,thank_you,thank_you_dict_01.npz,0.1418
+body,dict_only,dict->earth,thank_you_earth_08.npz,thank_you,thank_you,thank_you_dict_01.npz,0.1332
+body,dict_only,dict->earth,thank_you_earth_09.npz,thank_you,thank_you,thank_you_dict_01.npz,0.15299
+body,dict_only,dict->earth,thank_you_earth_10.npz,thank_you,thank_you,thank_you_dict_01.npz,0.18784
+body,dict_only,dict->earth,unwell_earth_01.npz,unwell,unwell,unwell_dict_01.npz,0.20141
+body,dict_only,dict->earth,unwell_earth_02.npz,unwell,unwell,unwell_dict_01.npz,0.20024
+body,dict_only,dict->earth,unwell_earth_03.npz,unwell,unwell,unwell_dict_01.npz,0.18579
+body,dict_only,dict->earth,unwell_earth_04.npz,unwell,unwell,unwell_dict_01.npz,0.21257
+body,dict_only,dict->earth,unwell_earth_05.npz,unwell,unwell,unwell_dict_01.npz,0.1911
+body,dict_only,dict->earth,unwell_earth_06.npz,unwell,unwell,unwell_dict_01.npz,0.2002
+body,dict_only,dict->earth,unwell_earth_07.npz,unwell,unwell,unwell_dict_01.npz,0.17329
+body,dict_only,dict->earth,unwell_earth_08.npz,unwell,unwell,unwell_dict_01.npz,0.20132
+body,dict_only,dict->earth,unwell_earth_09.npz,unwell,unwell,unwell_dict_01.npz,0.18998
+body,dict_only,dict->earth,unwell_earth_10.npz,unwell,unwell,unwell_dict_01.npz,0.20605
+body,dict_only,dict->earth,yes_earth_01.npz,yes,yes,yes_dict_01.npz,0.20952
+body,dict_only,dict->earth,yes_earth_02.npz,yes,unwell,unwell_dict_01.npz,0.21903
+body,dict_only,dict->earth,yes_earth_03.npz,yes,yes,yes_dict_01.npz,0.25688
+body,dict_only,dict->earth,yes_earth_04.npz,yes,yes,yes_dict_01.npz,0.33357
+body,dict_only,dict->earth,yes_earth_05.npz,yes,yes,yes_dict_01.npz,0.20317
+body,dict_only,dict->earth,yes_earth_06.npz,yes,yes,yes_dict_01.npz,0.2078
+body,dict_only,dict->earth,yes_earth_07.npz,yes,yes,yes_dict_01.npz,0.20033
+body,dict_only,dict->earth,yes_earth_08.npz,yes,yes,yes_dict_01.npz,0.18304
+body,dict_only,dict->earth,yes_earth_09.npz,yes,unwell,unwell_dict_01.npz,0.19963
+body,dict_only,dict->earth,yes_earth_10.npz,yes,unwell,unwell_dict_01.npz,0.19576
+body+handshape,dict_only,dict->earth,hello_earth_01.npz,hello,hello,hello_dict_01.npz,0.67745
+body+handshape,dict_only,dict->earth,hello_earth_02.npz,hello,hello,hello_dict_01.npz,0.80926
+body+handshape,dict_only,dict->earth,hello_earth_03.npz,hello,hello,hello_dict_01.npz,1.03964
+body+handshape,dict_only,dict->earth,hello_earth_04.npz,hello,hello,hello_dict_01.npz,1.30266
+body+handshape,dict_only,dict->earth,hello_earth_05.npz,hello,hello,hello_dict_01.npz,1.38297
+body+handshape,dict_only,dict->earth,hello_earth_06.npz,hello,hello,hello_dict_01.npz,1.0281
+body+handshape,dict_only,dict->earth,hello_earth_07.npz,hello,hello,hello_dict_01.npz,0.67023
+body+handshape,dict_only,dict->earth,hello_earth_08.npz,hello,hello,hello_dict_01.npz,0.83358
+body+handshape,dict_only,dict->earth,hello_earth_09.npz,hello,hello,hello_dict_01.npz,0.80163
+body+handshape,dict_only,dict->earth,hello_earth_10.npz,hello,thank_you,thank_you_dict_01.npz,0.85902
+body+handshape,dict_only,dict->earth,hello_earth_11.npz,hello,no,no_dict_01.npz,1.79539
+body+handshape,dict_only,dict->earth,hello_earth_12.npz,hello,hello,hello_dict_02.npz,1.79077
+body+handshape,dict_only,dict->earth,hello_earth_13.npz,hello,no,no_dict_01.npz,1.81333
+body+handshape,dict_only,dict->earth,hello_earth_14.npz,hello,unwell,unwell_dict_01.npz,1.7612
+body+handshape,dict_only,dict->earth,hello_earth_15.npz,hello,no,no_dict_01.npz,1.69535
+body+handshape,dict_only,dict->earth,hello_earth_16.npz,hello,no,no_dict_01.npz,1.78261
+body+handshape,dict_only,dict->earth,hello_earth_17.npz,hello,hello,hello_dict_02.npz,1.66235
+body+handshape,dict_only,dict->earth,hello_earth_18.npz,hello,no,no_dict_01.npz,1.67037
+body+handshape,dict_only,dict->earth,hello_earth_19.npz,hello,hello,hello_dict_02.npz,1.68104
+body+handshape,dict_only,dict->earth,hello_earth_20.npz,hello,no,no_dict_01.npz,1.78868
+body+handshape,dict_only,dict->earth,im_fine_earth_01.npz,im_fine,im_fine,im_fine_dict_01.npz,0.87141
+body+handshape,dict_only,dict->earth,im_fine_earth_02.npz,im_fine,im_fine,im_fine_dict_01.npz,0.97812
+body+handshape,dict_only,dict->earth,im_fine_earth_03.npz,im_fine,im_fine,im_fine_dict_01.npz,1.24617
+body+handshape,dict_only,dict->earth,im_fine_earth_04.npz,im_fine,im_fine,im_fine_dict_01.npz,1.5005
+body+handshape,dict_only,dict->earth,im_fine_earth_05.npz,im_fine,im_fine,im_fine_dict_01.npz,1.26386
+body+handshape,dict_only,dict->earth,im_fine_earth_06.npz,im_fine,im_fine,im_fine_dict_01.npz,0.90448
+body+handshape,dict_only,dict->earth,im_fine_earth_07.npz,im_fine,im_fine,im_fine_dict_01.npz,1.06873
+body+handshape,dict_only,dict->earth,im_fine_earth_08.npz,im_fine,im_fine,im_fine_dict_01.npz,1.1027
+body+handshape,dict_only,dict->earth,im_fine_earth_09.npz,im_fine,im_fine,im_fine_dict_01.npz,1.05713
+body+handshape,dict_only,dict->earth,im_fine_earth_10.npz,im_fine,im_fine,im_fine_dict_01.npz,1.1174
+body+handshape,dict_only,dict->earth,no_earth_01.npz,no,no,no_dict_01.npz,1.70408
+body+handshape,dict_only,dict->earth,no_earth_02.npz,no,no,no_dict_01.npz,1.66478
+body+handshape,dict_only,dict->earth,no_earth_03.npz,no,no,no_dict_01.npz,1.67409
+body+handshape,dict_only,dict->earth,no_earth_04.npz,no,no,no_dict_01.npz,1.76197
+body+handshape,dict_only,dict->earth,no_earth_05.npz,no,no,no_dict_01.npz,1.68695
+body+handshape,dict_only,dict->earth,no_earth_06.npz,no,no,no_dict_01.npz,1.66376
+body+handshape,dict_only,dict->earth,no_earth_07.npz,no,no,no_dict_01.npz,0.4661
+body+handshape,dict_only,dict->earth,no_earth_08.npz,no,no,no_dict_01.npz,1.66186
+body+handshape,dict_only,dict->earth,no_earth_09.npz,no,no,no_dict_01.npz,1.70865
+body+handshape,dict_only,dict->earth,no_earth_10.npz,no,no,no_dict_01.npz,1.78008
+body+handshape,dict_only,dict->earth,thank_you_earth_01.npz,thank_you,thank_you,thank_you_dict_01.npz,0.64704
+body+handshape,dict_only,dict->earth,thank_you_earth_02.npz,thank_you,thank_you,thank_you_dict_01.npz,0.63103
+body+handshape,dict_only,dict->earth,thank_you_earth_03.npz,thank_you,thank_you,thank_you_dict_01.npz,0.86742
+body+handshape,dict_only,dict->earth,thank_you_earth_04.npz,thank_you,thank_you,thank_you_dict_01.npz,0.69256
+body+handshape,dict_only,dict->earth,thank_you_earth_05.npz,thank_you,thank_you,thank_you_dict_01.npz,0.60938
+body+handshape,dict_only,dict->earth,thank_you_earth_06.npz,thank_you,thank_you,thank_you_dict_01.npz,0.7474
+body+handshape,dict_only,dict->earth,thank_you_earth_07.npz,thank_you,thank_you,thank_you_dict_01.npz,0.73107
+body+handshape,dict_only,dict->earth,thank_you_earth_08.npz,thank_you,thank_you,thank_you_dict_01.npz,0.66821
+body+handshape,dict_only,dict->earth,thank_you_earth_09.npz,thank_you,thank_you,thank_you_dict_01.npz,0.69674
+body+handshape,dict_only,dict->earth,thank_you_earth_10.npz,thank_you,thank_you,thank_you_dict_01.npz,0.81416
+body+handshape,dict_only,dict->earth,unwell_earth_01.npz,unwell,unwell,unwell_dict_01.npz,1.44568
+body+handshape,dict_only,dict->earth,unwell_earth_02.npz,unwell,unwell,unwell_dict_01.npz,1.56481
+body+handshape,dict_only,dict->earth,unwell_earth_03.npz,unwell,unwell,unwell_dict_01.npz,1.4503
+body+handshape,dict_only,dict->earth,unwell_earth_04.npz,unwell,unwell,unwell_dict_01.npz,1.32808
+body+handshape,dict_only,dict->earth,unwell_earth_05.npz,unwell,unwell,unwell_dict_01.npz,1.46601
+body+handshape,dict_only,dict->earth,unwell_earth_06.npz,unwell,unwell,unwell_dict_01.npz,1.26358
+body+handshape,dict_only,dict->earth,unwell_earth_07.npz,unwell,unwell,unwell_dict_01.npz,1.3954
+body+handshape,dict_only,dict->earth,unwell_earth_08.npz,unwell,unwell,unwell_dict_01.npz,1.40997
+body+handshape,dict_only,dict->earth,unwell_earth_09.npz,unwell,unwell,unwell_dict_01.npz,1.44794
+body+handshape,dict_only,dict->earth,unwell_earth_10.npz,unwell,unwell,unwell_dict_01.npz,1.54119
+body+handshape,dict_only,dict->earth,yes_earth_01.npz,yes,yes,yes_dict_01.npz,1.5767
+body+handshape,dict_only,dict->earth,yes_earth_02.npz,yes,yes,yes_dict_01.npz,1.52403
+body+handshape,dict_only,dict->earth,yes_earth_03.npz,yes,yes,yes_dict_01.npz,1.63297
+body+handshape,dict_only,dict->earth,yes_earth_04.npz,yes,yes,yes_dict_01.npz,1.56588
+body+handshape,dict_only,dict->earth,yes_earth_05.npz,yes,yes,yes_dict_01.npz,1.48585
+body+handshape,dict_only,dict->earth,yes_earth_06.npz,yes,yes,yes_dict_01.npz,1.68174
+body+handshape,dict_only,dict->earth,yes_earth_07.npz,yes,yes,yes_dict_01.npz,1.54137
+body+handshape,dict_only,dict->earth,yes_earth_08.npz,yes,yes,yes_dict_01.npz,1.4915
+body+handshape,dict_only,dict->earth,yes_earth_09.npz,yes,yes,yes_dict_01.npz,1.57258
+body+handshape,dict_only,dict->earth,yes_earth_10.npz,yes,yes,yes_dict_01.npz,1.50061
+body,dict_only,dict->p2,hello_p2_01.npz,hello,hello,hello_dict_01.npz,0.11264
+body,dict_only,dict->p2,hello_p2_02.npz,hello,hello,hello_dict_01.npz,0.10481
+body,dict_only,dict->p2,hello_p2_03.npz,hello,hello,hello_dict_01.npz,0.09943
+body,dict_only,dict->p2,hello_p2_04.npz,hello,hello,hello_dict_01.npz,0.10954
+body,dict_only,dict->p2,hello_p2_05.npz,hello,hello,hello_dict_01.npz,0.21267
+body,dict_only,dict->p2,hello_p2_06.npz,hello,hello,hello_dict_01.npz,0.16067
+body,dict_only,dict->p2,hello_p2_07.npz,hello,hello,hello_dict_01.npz,0.11342
+body,dict_only,dict->p2,hello_p2_08.npz,hello,hello,hello_dict_01.npz,0.12868
+body,dict_only,dict->p2,hello_p2_09.npz,hello,hello,hello_dict_01.npz,0.1113
+body,dict_only,dict->p2,hello_p2_10.npz,hello,hello,hello_dict_01.npz,0.10104
+body,dict_only,dict->p2,hello_p2_11.npz,hello,unwell,unwell_dict_01.npz,0.19287
+body,dict_only,dict->p2,hello_p2_12.npz,hello,unwell,unwell_dict_01.npz,0.25297
+body,dict_only,dict->p2,hello_p2_13.npz,hello,unwell,unwell_dict_01.npz,0.12862
+body,dict_only,dict->p2,hello_p2_14.npz,hello,unwell,unwell_dict_01.npz,0.23446
+body,dict_only,dict->p2,hello_p2_15.npz,hello,unwell,unwell_dict_01.npz,0.18127
+body,dict_only,dict->p2,hello_p2_16.npz,hello,unwell,unwell_dict_01.npz,0.2406
+body,dict_only,dict->p2,hello_p2_17.npz,hello,unwell,unwell_dict_01.npz,0.15338
+body,dict_only,dict->p2,hello_p2_18.npz,hello,unwell,unwell_dict_01.npz,0.16006
+body,dict_only,dict->p2,hello_p2_19.npz,hello,unwell,unwell_dict_01.npz,0.15231
+body,dict_only,dict->p2,hello_p2_20.npz,hello,unwell,unwell_dict_01.npz,0.14697
+body,dict_only,dict->p2,im_fine_p2_01.npz,im_fine,im_fine,im_fine_dict_01.npz,0.13165
+body,dict_only,dict->p2,im_fine_p2_02.npz,im_fine,im_fine,im_fine_dict_01.npz,0.1398
+body,dict_only,dict->p2,im_fine_p2_03.npz,im_fine,im_fine,im_fine_dict_01.npz,0.12373
+body,dict_only,dict->p2,im_fine_p2_04.npz,im_fine,im_fine,im_fine_dict_01.npz,0.30029
+body,dict_only,dict->p2,im_fine_p2_05.npz,im_fine,im_fine,im_fine_dict_01.npz,0.09064
+body,dict_only,dict->p2,im_fine_p2_06.npz,im_fine,im_fine,im_fine_dict_01.npz,0.12374
+body,dict_only,dict->p2,im_fine_p2_07.npz,im_fine,im_fine,im_fine_dict_01.npz,0.10807
+body,dict_only,dict->p2,im_fine_p2_08.npz,im_fine,im_fine,im_fine_dict_01.npz,0.125
+body,dict_only,dict->p2,im_fine_p2_09.npz,im_fine,im_fine,im_fine_dict_01.npz,0.11881
+body,dict_only,dict->p2,im_fine_p2_10.npz,im_fine,im_fine,im_fine_dict_01.npz,0.10606
+body,dict_only,dict->p2,im_fine_p2_11.npz,im_fine,im_fine,im_fine_dict_01.npz,0.09599
+body,dict_only,dict->p2,no_p2_01.npz,no,yes,yes_dict_01.npz,0.21471
+body,dict_only,dict->p2,no_p2_02.npz,no,yes,yes_dict_01.npz,0.19834
+body,dict_only,dict->p2,no_p2_03.npz,no,no,no_dict_01.npz,0.19754
+body,dict_only,dict->p2,no_p2_04.npz,no,no,no_dict_01.npz,0.21183
+body,dict_only,dict->p2,no_p2_05.npz,no,no,no_dict_01.npz,0.30087
+body,dict_only,dict->p2,no_p2_06.npz,no,unwell,unwell_dict_01.npz,0.24653
+body,dict_only,dict->p2,no_p2_07.npz,no,no,no_dict_01.npz,0.21124
+body,dict_only,dict->p2,no_p2_08.npz,no,no,no_dict_01.npz,0.19772
+body,dict_only,dict->p2,no_p2_09.npz,no,yes,yes_dict_01.npz,0.21671
+body,dict_only,dict->p2,no_p2_10.npz,no,no,no_dict_01.npz,0.19096
+body,dict_only,dict->p2,thank_you_p2_01.npz,thank_you,thank_you,thank_you_dict_01.npz,0.19548
+body,dict_only,dict->p2,thank_you_p2_02.npz,thank_you,thank_you,thank_you_dict_01.npz,0.20242
+body,dict_only,dict->p2,thank_you_p2_03.npz,thank_you,thank_you,thank_you_dict_01.npz,0.18015
+body,dict_only,dict->p2,thank_you_p2_04.npz,thank_you,thank_you,thank_you_dict_01.npz,0.19579
+body,dict_only,dict->p2,thank_you_p2_05.npz,thank_you,thank_you,thank_you_dict_01.npz,0.20946
+body,dict_only,dict->p2,thank_you_p2_06.npz,thank_you,thank_you,thank_you_dict_01.npz,0.17679
+body,dict_only,dict->p2,thank_you_p2_07.npz,thank_you,thank_you,thank_you_dict_01.npz,0.15673
+body,dict_only,dict->p2,thank_you_p2_08.npz,thank_you,thank_you,thank_you_dict_01.npz,0.19539
+body,dict_only,dict->p2,thank_you_p2_09.npz,thank_you,thank_you,thank_you_dict_01.npz,0.17474
+body,dict_only,dict->p2,thank_you_p2_10.npz,thank_you,thank_you,thank_you_dict_01.npz,0.19377
+body,dict_only,dict->p2,unwell_p2_01.npz,unwell,unwell,unwell_dict_01.npz,0.1862
+body,dict_only,dict->p2,unwell_p2_02.npz,unwell,unwell,unwell_dict_01.npz,0.18398
+body,dict_only,dict->p2,unwell_p2_03.npz,unwell,unwell,unwell_dict_01.npz,0.23575
+body,dict_only,dict->p2,unwell_p2_04.npz,unwell,unwell,unwell_dict_01.npz,0.22127
+body,dict_only,dict->p2,unwell_p2_05.npz,unwell,unwell,unwell_dict_01.npz,0.16157
+body,dict_only,dict->p2,unwell_p2_06.npz,unwell,unwell,unwell_dict_01.npz,0.28769
+body,dict_only,dict->p2,unwell_p2_07.npz,unwell,unwell,unwell_dict_01.npz,0.15712
+body,dict_only,dict->p2,unwell_p2_08.npz,unwell,unwell,unwell_dict_01.npz,0.14756
+body,dict_only,dict->p2,unwell_p2_09.npz,unwell,unwell,unwell_dict_01.npz,0.16172
+body,dict_only,dict->p2,unwell_p2_10.npz,unwell,unwell,unwell_dict_01.npz,0.15406
+body,dict_only,dict->p2,yes_p2_01.npz,yes,yes,yes_dict_01.npz,0.22183
+body,dict_only,dict->p2,yes_p2_02.npz,yes,yes,yes_dict_01.npz,0.23616
+body,dict_only,dict->p2,yes_p2_03.npz,yes,yes,yes_dict_01.npz,0.29592
+body,dict_only,dict->p2,yes_p2_04.npz,yes,yes,yes_dict_01.npz,0.17631
+body,dict_only,dict->p2,yes_p2_05.npz,yes,unwell,unwell_dict_01.npz,0.14914
+body,dict_only,dict->p2,yes_p2_06.npz,yes,yes,yes_dict_01.npz,0.1814
+body,dict_only,dict->p2,yes_p2_07.npz,yes,yes,yes_dict_01.npz,0.15329
+body,dict_only,dict->p2,yes_p2_08.npz,yes,yes,yes_dict_01.npz,0.19255
+body,dict_only,dict->p2,yes_p2_09.npz,yes,yes,yes_dict_01.npz,0.23251
+body,dict_only,dict->p2,yes_p2_10.npz,yes,yes,yes_dict_01.npz,0.15987
+body+handshape,dict_only,dict->p2,hello_p2_01.npz,hello,hello,hello_dict_01.npz,0.22767
+body+handshape,dict_only,dict->p2,hello_p2_02.npz,hello,hello,hello_dict_01.npz,0.21639
+body+handshape,dict_only,dict->p2,hello_p2_03.npz,hello,hello,hello_dict_01.npz,0.21228
+body+handshape,dict_only,dict->p2,hello_p2_04.npz,hello,hello,hello_dict_01.npz,0.23341
+body+handshape,dict_only,dict->p2,hello_p2_05.npz,hello,hello,hello_dict_01.npz,0.28703
+body+handshape,dict_only,dict->p2,hello_p2_06.npz,hello,hello,hello_dict_01.npz,0.24931
+body+handshape,dict_only,dict->p2,hello_p2_07.npz,hello,hello,hello_dict_01.npz,0.24089
+body+handshape,dict_only,dict->p2,hello_p2_08.npz,hello,hello,hello_dict_01.npz,0.23901
+body+handshape,dict_only,dict->p2,hello_p2_09.npz,hello,hello,hello_dict_01.npz,0.21576
+body+handshape,dict_only,dict->p2,hello_p2_10.npz,hello,hello,hello_dict_01.npz,0.19878
+body+handshape,dict_only,dict->p2,hello_p2_11.npz,hello,unwell,unwell_dict_01.npz,0.3631
+body+handshape,dict_only,dict->p2,hello_p2_12.npz,hello,yes,yes_dict_01.npz,0.4167
+body+handshape,dict_only,dict->p2,hello_p2_13.npz,hello,unwell,unwell_dict_01.npz,0.33181
+body+handshape,dict_only,dict->p2,hello_p2_14.npz,hello,hello,hello_dict_02.npz,0.4007
+body+handshape,dict_only,dict->p2,hello_p2_15.npz,hello,unwell,unwell_dict_01.npz,0.33328
+body+handshape,dict_only,dict->p2,hello_p2_16.npz,hello,yes,yes_dict_01.npz,0.40281
+body+handshape,dict_only,dict->p2,hello_p2_17.npz,hello,unwell,unwell_dict_01.npz,0.35294
+body+handshape,dict_only,dict->p2,hello_p2_18.npz,hello,unwell,unwell_dict_01.npz,0.33784
+body+handshape,dict_only,dict->p2,hello_p2_19.npz,hello,unwell,unwell_dict_01.npz,0.35013
+body+handshape,dict_only,dict->p2,hello_p2_20.npz,hello,unwell,unwell_dict_01.npz,0.32269
+body+handshape,dict_only,dict->p2,im_fine_p2_01.npz,im_fine,im_fine,im_fine_dict_01.npz,0.27366
+body+handshape,dict_only,dict->p2,im_fine_p2_02.npz,im_fine,im_fine,im_fine_dict_01.npz,0.26078
+body+handshape,dict_only,dict->p2,im_fine_p2_03.npz,im_fine,im_fine,im_fine_dict_01.npz,0.26685
+body+handshape,dict_only,dict->p2,im_fine_p2_04.npz,im_fine,im_fine,im_fine_dict_01.npz,0.41378
+body+handshape,dict_only,dict->p2,im_fine_p2_05.npz,im_fine,im_fine,im_fine_dict_01.npz,0.20474
+body+handshape,dict_only,dict->p2,im_fine_p2_06.npz,im_fine,im_fine,im_fine_dict_01.npz,0.22985
+body+handshape,dict_only,dict->p2,im_fine_p2_07.npz,im_fine,im_fine,im_fine_dict_01.npz,0.26983
+body+handshape,dict_only,dict->p2,im_fine_p2_08.npz,im_fine,im_fine,im_fine_dict_01.npz,0.31865
+body+handshape,dict_only,dict->p2,im_fine_p2_09.npz,im_fine,im_fine,im_fine_dict_01.npz,0.29732
+body+handshape,dict_only,dict->p2,im_fine_p2_10.npz,im_fine,im_fine,im_fine_dict_01.npz,0.32202
+body+handshape,dict_only,dict->p2,im_fine_p2_11.npz,im_fine,im_fine,im_fine_dict_01.npz,0.24612
+body+handshape,dict_only,dict->p2,no_p2_01.npz,no,no,no_dict_01.npz,0.3634
+body+handshape,dict_only,dict->p2,no_p2_02.npz,no,no,no_dict_01.npz,0.34958
+body+handshape,dict_only,dict->p2,no_p2_03.npz,no,no,no_dict_01.npz,0.37105
+body+handshape,dict_only,dict->p2,no_p2_04.npz,no,no,no_dict_01.npz,0.36672
+body+handshape,dict_only,dict->p2,no_p2_05.npz,no,no,no_dict_01.npz,0.42564
+body+handshape,dict_only,dict->p2,no_p2_06.npz,no,no,no_dict_01.npz,0.37378
+body+handshape,dict_only,dict->p2,no_p2_07.npz,no,no,no_dict_01.npz,0.34735
+body+handshape,dict_only,dict->p2,no_p2_08.npz,no,no,no_dict_01.npz,0.3504
+body+handshape,dict_only,dict->p2,no_p2_09.npz,no,no,no_dict_01.npz,0.36107
+body+handshape,dict_only,dict->p2,no_p2_10.npz,no,no,no_dict_01.npz,0.34728
+body+handshape,dict_only,dict->p2,thank_you_p2_01.npz,thank_you,thank_you,thank_you_dict_01.npz,0.23548
+body+handshape,dict_only,dict->p2,thank_you_p2_02.npz,thank_you,thank_you,thank_you_dict_01.npz,0.24194
+body+handshape,dict_only,dict->p2,thank_you_p2_03.npz,thank_you,thank_you,thank_you_dict_01.npz,0.21029
+body+handshape,dict_only,dict->p2,thank_you_p2_04.npz,thank_you,thank_you,thank_you_dict_01.npz,0.238
+body+handshape,dict_only,dict->p2,thank_you_p2_05.npz,thank_you,thank_you,thank_you_dict_01.npz,0.30559
+body+handshape,dict_only,dict->p2,thank_you_p2_06.npz,thank_you,thank_you,thank_you_dict_01.npz,0.21997
+body+handshape,dict_only,dict->p2,thank_you_p2_07.npz,thank_you,thank_you,thank_you_dict_01.npz,0.19698
+body+handshape,dict_only,dict->p2,thank_you_p2_08.npz,thank_you,thank_you,thank_you_dict_01.npz,0.23465
+body+handshape,dict_only,dict->p2,thank_you_p2_09.npz,thank_you,thank_you,thank_you_dict_01.npz,0.21759
+body+handshape,dict_only,dict->p2,thank_you_p2_10.npz,thank_you,thank_you,thank_you_dict_01.npz,0.25887
+body+handshape,dict_only,dict->p2,unwell_p2_01.npz,unwell,unwell,unwell_dict_01.npz,0.33973
+body+handshape,dict_only,dict->p2,unwell_p2_02.npz,unwell,unwell,unwell_dict_01.npz,0.31548
+body+handshape,dict_only,dict->p2,unwell_p2_03.npz,unwell,unwell,unwell_dict_01.npz,0.36239
+body+handshape,dict_only,dict->p2,unwell_p2_04.npz,unwell,unwell,unwell_dict_01.npz,0.35253
+body+handshape,dict_only,dict->p2,unwell_p2_05.npz,unwell,unwell,unwell_dict_01.npz,0.31431
+body+handshape,dict_only,dict->p2,unwell_p2_06.npz,unwell,unwell,unwell_dict_01.npz,0.39159
+body+handshape,dict_only,dict->p2,unwell_p2_07.npz,unwell,unwell,unwell_dict_01.npz,0.30089
+body+handshape,dict_only,dict->p2,unwell_p2_08.npz,unwell,unwell,unwell_dict_01.npz,0.29809
+body+handshape,dict_only,dict->p2,unwell_p2_09.npz,unwell,unwell,unwell_dict_01.npz,0.32154
+body+handshape,dict_only,dict->p2,unwell_p2_10.npz,unwell,unwell,unwell_dict_01.npz,0.2988
+body+handshape,dict_only,dict->p2,yes_p2_01.npz,yes,yes,yes_dict_01.npz,0.34791
+body+handshape,dict_only,dict->p2,yes_p2_02.npz,yes,yes,yes_dict_01.npz,0.3623
+body+handshape,dict_only,dict->p2,yes_p2_03.npz,yes,yes,yes_dict_01.npz,0.40469
+body+handshape,dict_only,dict->p2,yes_p2_04.npz,yes,yes,yes_dict_01.npz,0.31882
+body+handshape,dict_only,dict->p2,yes_p2_05.npz,yes,yes,yes_dict_01.npz,0.29791
+body+handshape,dict_only,dict->p2,yes_p2_06.npz,yes,yes,yes_dict_01.npz,0.31935
+body+handshape,dict_only,dict->p2,yes_p2_07.npz,yes,yes,yes_dict_01.npz,0.31725
+body+handshape,dict_only,dict->p2,yes_p2_08.npz,yes,yes,yes_dict_01.npz,0.31765
+body+handshape,dict_only,dict->p2,yes_p2_09.npz,yes,yes,yes_dict_01.npz,0.36712
+body+handshape,dict_only,dict->p2,yes_p2_10.npz,yes,yes,yes_dict_01.npz,0.30449
+body,person+dict,others+dict->earth,hello_earth_01.npz,hello,hello,hello_dict_01.npz,0.05303
+body,person+dict,others+dict->earth,hello_earth_02.npz,hello,hello,hello_dict_01.npz,0.06078
+body,person+dict,others+dict->earth,hello_earth_03.npz,hello,hello,hello_p2_05.npz,0.12921
+body,person+dict,others+dict->earth,hello_earth_04.npz,hello,hello,hello_p2_06.npz,0.12886
+body,person+dict,others+dict->earth,hello_earth_05.npz,hello,hello,hello_p2_10.npz,0.11056
+body,person+dict,others+dict->earth,hello_earth_06.npz,hello,hello,hello_p2_10.npz,0.08917
+body,person+dict,others+dict->earth,hello_earth_07.npz,hello,hello,hello_dict_01.npz,0.06656
+body,person+dict,others+dict->earth,hello_earth_08.npz,hello,hello,hello_p2_09.npz,0.09285
+body,person+dict,others+dict->earth,hello_earth_09.npz,hello,hello,hello_p2_03.npz,0.06994
+body,person+dict,others+dict->earth,hello_earth_10.npz,hello,hello,hello_p2_10.npz,0.08208
+body,person+dict,others+dict->earth,hello_earth_11.npz,hello,hello,hello_p2_11.npz,0.10832
+body,person+dict,others+dict->earth,hello_earth_12.npz,hello,hello,hello_p2_18.npz,0.15235
+body,person+dict,others+dict->earth,hello_earth_13.npz,hello,hello,hello_p2_11.npz,0.12523
+body,person+dict,others+dict->earth,hello_earth_14.npz,hello,unwell,unwell_p2_07.npz,0.18301
+body,person+dict,others+dict->earth,hello_earth_15.npz,hello,yes,yes_p2_03.npz,0.17963
+body,person+dict,others+dict->earth,hello_earth_16.npz,hello,hello,hello_p2_11.npz,0.11814
+body,person+dict,others+dict->earth,hello_earth_17.npz,hello,hello,hello_p2_13.npz,0.15043
+body,person+dict,others+dict->earth,hello_earth_18.npz,hello,hello,hello_p2_11.npz,0.14632
+body,person+dict,others+dict->earth,hello_earth_19.npz,hello,hello,hello_p2_12.npz,0.14689
+body,person+dict,others+dict->earth,hello_earth_20.npz,hello,hello,hello_p2_11.npz,0.13743
+body,person+dict,others+dict->earth,im_fine_earth_01.npz,im_fine,im_fine,im_fine_p2_06.npz,0.09156
+body,person+dict,others+dict->earth,im_fine_earth_02.npz,im_fine,im_fine,im_fine_p2_06.npz,0.09941
+body,person+dict,others+dict->earth,im_fine_earth_03.npz,im_fine,im_fine,im_fine_p2_06.npz,0.17783
+body,person+dict,others+dict->earth,im_fine_earth_04.npz,im_fine,im_fine,im_fine_p2_04.npz,0.1625
+body,person+dict,others+dict->earth,im_fine_earth_05.npz,im_fine,im_fine,im_fine_p2_06.npz,0.14098
+body,person+dict,others+dict->earth,im_fine_earth_06.npz,im_fine,im_fine,im_fine_p2_03.npz,0.09008
+body,person+dict,others+dict->earth,im_fine_earth_07.npz,im_fine,im_fine,im_fine_p2_08.npz,0.07742
+body,person+dict,others+dict->earth,im_fine_earth_08.npz,im_fine,im_fine,im_fine_p2_06.npz,0.09882
+body,person+dict,others+dict->earth,im_fine_earth_09.npz,im_fine,im_fine,im_fine_p2_06.npz,0.12063
+body,person+dict,others+dict->earth,im_fine_earth_10.npz,im_fine,im_fine,im_fine_p2_08.npz,0.08188
+body,person+dict,others+dict->earth,no_earth_01.npz,no,no,no_p2_02.npz,0.12134
+body,person+dict,others+dict->earth,no_earth_02.npz,no,no,no_p2_02.npz,0.13372
+body,person+dict,others+dict->earth,no_earth_03.npz,no,no,no_p2_02.npz,0.12367
+body,person+dict,others+dict->earth,no_earth_04.npz,no,yes,yes_p2_03.npz,0.13813
+body,person+dict,others+dict->earth,no_earth_05.npz,no,no,no_p2_08.npz,0.09362
+body,person+dict,others+dict->earth,no_earth_06.npz,no,no,no_p2_10.npz,0.12929
+body,person+dict,others+dict->earth,no_earth_07.npz,no,no,no_dict_01.npz,0.11785
+body,person+dict,others+dict->earth,no_earth_08.npz,no,yes,yes_p2_04.npz,0.11895
+body,person+dict,others+dict->earth,no_earth_09.npz,no,no,no_p2_02.npz,0.1301
+body,person+dict,others+dict->earth,no_earth_10.npz,no,no,no_p2_10.npz,0.13406
+body,person+dict,others+dict->earth,thank_you_earth_01.npz,thank_you,thank_you,thank_you_dict_01.npz,0.10595
+body,person+dict,others+dict->earth,thank_you_earth_02.npz,thank_you,thank_you,thank_you_p2_07.npz,0.0956
+body,person+dict,others+dict->earth,thank_you_earth_03.npz,thank_you,thank_you,thank_you_p2_10.npz,0.18244
+body,person+dict,others+dict->earth,thank_you_earth_04.npz,thank_you,thank_you,thank_you_p2_07.npz,0.13689
+body,person+dict,others+dict->earth,thank_you_earth_05.npz,thank_you,thank_you,thank_you_p2_07.npz,0.08432
+body,person+dict,others+dict->earth,thank_you_earth_06.npz,thank_you,thank_you,thank_you_p2_07.npz,0.11969
+body,person+dict,others+dict->earth,thank_you_earth_07.npz,thank_you,thank_you,thank_you_p2_07.npz,0.11416
+body,person+dict,others+dict->earth,thank_you_earth_08.npz,thank_you,thank_you,thank_you_p2_09.npz,0.08427
+body,person+dict,others+dict->earth,thank_you_earth_09.npz,thank_you,thank_you,thank_you_p2_09.npz,0.11035
+body,person+dict,others+dict->earth,thank_you_earth_10.npz,thank_you,thank_you,thank_you_p2_02.npz,0.12127
+body,person+dict,others+dict->earth,unwell_earth_01.npz,unwell,unwell,unwell_p2_09.npz,0.10767
+body,person+dict,others+dict->earth,unwell_earth_02.npz,unwell,unwell,unwell_p2_09.npz,0.12293
+body,person+dict,others+dict->earth,unwell_earth_03.npz,unwell,unwell,unwell_p2_09.npz,0.09578
+body,person+dict,others+dict->earth,unwell_earth_04.npz,unwell,unwell,unwell_p2_04.npz,0.11294
+body,person+dict,others+dict->earth,unwell_earth_05.npz,unwell,unwell,unwell_p2_09.npz,0.1294
+body,person+dict,others+dict->earth,unwell_earth_06.npz,unwell,unwell,unwell_p2_09.npz,0.10013
+body,person+dict,others+dict->earth,unwell_earth_07.npz,unwell,unwell,unwell_p2_09.npz,0.10011
+body,person+dict,others+dict->earth,unwell_earth_08.npz,unwell,unwell,unwell_p2_09.npz,0.11208
+body,person+dict,others+dict->earth,unwell_earth_09.npz,unwell,unwell,unwell_p2_08.npz,0.11692
+body,person+dict,others+dict->earth,unwell_earth_10.npz,unwell,unwell,unwell_p2_08.npz,0.13776
+body,person+dict,others+dict->earth,yes_earth_01.npz,yes,yes,yes_p2_06.npz,0.09917
+body,person+dict,others+dict->earth,yes_earth_02.npz,yes,no,no_p2_10.npz,0.11174
+body,person+dict,others+dict->earth,yes_earth_03.npz,yes,yes,yes_p2_02.npz,0.11717
+body,person+dict,others+dict->earth,yes_earth_04.npz,yes,yes,yes_p2_03.npz,0.12367
+body,person+dict,others+dict->earth,yes_earth_05.npz,yes,yes,yes_p2_04.npz,0.08879
+body,person+dict,others+dict->earth,yes_earth_06.npz,yes,yes,yes_p2_06.npz,0.10204
+body,person+dict,others+dict->earth,yes_earth_07.npz,yes,yes,yes_p2_07.npz,0.08261
+body,person+dict,others+dict->earth,yes_earth_08.npz,yes,yes,yes_p2_06.npz,0.08012
+body,person+dict,others+dict->earth,yes_earth_09.npz,yes,no,no_p2_10.npz,0.10721
+body,person+dict,others+dict->earth,yes_earth_10.npz,yes,yes,yes_p2_08.npz,0.10198
+body+handshape,person+dict,others+dict->earth,hello_earth_01.npz,hello,thank_you,thank_you_p2_08.npz,0.65218
+body+handshape,person+dict,others+dict->earth,hello_earth_02.npz,hello,hello,hello_dict_01.npz,0.80926
+body+handshape,person+dict,others+dict->earth,hello_earth_03.npz,hello,thank_you,thank_you_p2_10.npz,0.85802
+body+handshape,person+dict,others+dict->earth,hello_earth_04.npz,hello,hello,hello_p2_06.npz,0.77307
+body+handshape,person+dict,others+dict->earth,hello_earth_05.npz,hello,thank_you,thank_you_p2_09.npz,1.00422
+body+handshape,person+dict,others+dict->earth,hello_earth_06.npz,hello,hello,hello_p2_05.npz,0.85379
+body+handshape,person+dict,others+dict->earth,hello_earth_07.npz,hello,hello,hello_dict_01.npz,0.67023
+body+handshape,person+dict,others+dict->earth,hello_earth_08.npz,hello,hello,hello_dict_01.npz,0.83358
+body+handshape,person+dict,others+dict->earth,hello_earth_09.npz,hello,hello,hello_p2_03.npz,0.64833
+body+handshape,person+dict,others+dict->earth,hello_earth_10.npz,hello,hello,hello_p2_09.npz,0.65124
+body+handshape,person+dict,others+dict->earth,hello_earth_11.npz,hello,hello,hello_p2_11.npz,0.65712
+body+handshape,person+dict,others+dict->earth,hello_earth_12.npz,hello,hello,hello_p2_12.npz,0.75876
+body+handshape,person+dict,others+dict->earth,hello_earth_13.npz,hello,hello,hello_p2_14.npz,0.6764
+body+handshape,person+dict,others+dict->earth,hello_earth_14.npz,hello,hello,hello_p2_15.npz,0.75294
+body+handshape,person+dict,others+dict->earth,hello_earth_15.npz,hello,yes,yes_p2_03.npz,0.9117
+body+handshape,person+dict,others+dict->earth,hello_earth_16.npz,hello,hello,hello_p2_14.npz,0.71379
+body+handshape,person+dict,others+dict->earth,hello_earth_17.npz,hello,hello,hello_p2_12.npz,0.7726
+body+handshape,person+dict,others+dict->earth,hello_earth_18.npz,hello,hello,hello_p2_14.npz,0.7793
+body+handshape,person+dict,others+dict->earth,hello_earth_19.npz,hello,hello,hello_p2_12.npz,0.67723
+body+handshape,person+dict,others+dict->earth,hello_earth_20.npz,hello,hello,hello_p2_14.npz,0.72359
+body+handshape,person+dict,others+dict->earth,im_fine_earth_01.npz,im_fine,im_fine,im_fine_dict_01.npz,0.87141
+body+handshape,person+dict,others+dict->earth,im_fine_earth_02.npz,im_fine,im_fine,im_fine_p2_06.npz,0.93329
+body+handshape,person+dict,others+dict->earth,im_fine_earth_03.npz,im_fine,im_fine,im_fine_p2_05.npz,1.2103
+body+handshape,person+dict,others+dict->earth,im_fine_earth_04.npz,im_fine,im_fine,im_fine_p2_04.npz,1.00138
+body+handshape,person+dict,others+dict->earth,im_fine_earth_05.npz,im_fine,im_fine,im_fine_dict_01.npz,1.26386
+body+handshape,person+dict,others+dict->earth,im_fine_earth_06.npz,im_fine,im_fine,im_fine_dict_01.npz,0.90448
+body+handshape,person+dict,others+dict->earth,im_fine_earth_07.npz,im_fine,im_fine,im_fine_p2_06.npz,0.83614
+body+handshape,person+dict,others+dict->earth,im_fine_earth_08.npz,im_fine,im_fine,im_fine_dict_01.npz,1.1027
+body+handshape,person+dict,others+dict->earth,im_fine_earth_09.npz,im_fine,im_fine,im_fine_p2_05.npz,1.0026
+body+handshape,person+dict,others+dict->earth,im_fine_earth_10.npz,im_fine,im_fine,im_fine_p2_06.npz,0.81752
+body+handshape,person+dict,others+dict->earth,no_earth_01.npz,no,no,no_p2_02.npz,0.42745
+body+handshape,person+dict,others+dict->earth,no_earth_02.npz,no,no,no_p2_09.npz,0.56416
+body+handshape,person+dict,others+dict->earth,no_earth_03.npz,no,no,no_p2_02.npz,0.42868
+body+handshape,person+dict,others+dict->earth,no_earth_04.npz,no,no,no_p2_02.npz,0.54875
+body+handshape,person+dict,others+dict->earth,no_earth_05.npz,no,no,no_p2_02.npz,0.37011
+body+handshape,person+dict,others+dict->earth,no_earth_06.npz,no,no,no_p2_06.npz,0.51563
+body+handshape,person+dict,others+dict->earth,no_earth_07.npz,no,no,no_dict_01.npz,0.4661
+body+handshape,person+dict,others+dict->earth,no_earth_08.npz,no,no,no_p2_02.npz,0.40275
+body+handshape,person+dict,others+dict->earth,no_earth_09.npz,no,no,no_p2_02.npz,0.42003
+body+handshape,person+dict,others+dict->earth,no_earth_10.npz,no,no,no_p2_02.npz,0.4781
+body+handshape,person+dict,others+dict->earth,thank_you_earth_01.npz,thank_you,thank_you,thank_you_dict_01.npz,0.64704
+body+handshape,person+dict,others+dict->earth,thank_you_earth_02.npz,thank_you,thank_you,thank_you_p2_03.npz,0.47453
+body+handshape,person+dict,others+dict->earth,thank_you_earth_03.npz,thank_you,thank_you,thank_you_p2_03.npz,0.59718
+body+handshape,person+dict,others+dict->earth,thank_you_earth_04.npz,thank_you,thank_you,thank_you_p2_03.npz,0.6136
+body+handshape,person+dict,others+dict->earth,thank_you_earth_05.npz,thank_you,thank_you,thank_you_p2_03.npz,0.52608
+body+handshape,person+dict,others+dict->earth,thank_you_earth_06.npz,thank_you,thank_you,thank_you_p2_08.npz,0.48426
+body+handshape,person+dict,others+dict->earth,thank_you_earth_07.npz,thank_you,thank_you,thank_you_p2_03.npz,0.45656
+body+handshape,person+dict,others+dict->earth,thank_you_earth_08.npz,thank_you,thank_you,thank_you_p2_09.npz,0.44063
+body+handshape,person+dict,others+dict->earth,thank_you_earth_09.npz,thank_you,thank_you,thank_you_p2_02.npz,0.4477
+body+handshape,person+dict,others+dict->earth,thank_you_earth_10.npz,thank_you,thank_you,thank_you_p2_02.npz,0.4642
+body+handshape,person+dict,others+dict->earth,unwell_earth_01.npz,unwell,unwell,unwell_p2_02.npz,0.49679
+body+handshape,person+dict,others+dict->earth,unwell_earth_02.npz,unwell,unwell,unwell_p2_02.npz,0.47613
+body+handshape,person+dict,others+dict->earth,unwell_earth_03.npz,unwell,unwell,unwell_p2_02.npz,0.40091
+body+handshape,person+dict,others+dict->earth,unwell_earth_04.npz,unwell,unwell,unwell_p2_06.npz,0.69847
+body+handshape,person+dict,others+dict->earth,unwell_earth_05.npz,unwell,unwell,unwell_p2_08.npz,0.51535
+body+handshape,person+dict,others+dict->earth,unwell_earth_06.npz,unwell,unwell,unwell_p2_02.npz,0.56835
+body+handshape,person+dict,others+dict->earth,unwell_earth_07.npz,unwell,unwell,unwell_p2_08.npz,0.64167
+body+handshape,person+dict,others+dict->earth,unwell_earth_08.npz,unwell,unwell,unwell_p2_10.npz,0.44867
+body+handshape,person+dict,others+dict->earth,unwell_earth_09.npz,unwell,unwell,unwell_p2_08.npz,0.39809
+body+handshape,person+dict,others+dict->earth,unwell_earth_10.npz,unwell,unwell,unwell_p2_08.npz,0.49715
+body+handshape,person+dict,others+dict->earth,yes_earth_01.npz,yes,yes,yes_p2_02.npz,0.40425
+body+handshape,person+dict,others+dict->earth,yes_earth_02.npz,yes,yes,yes_p2_05.npz,0.42836
+body+handshape,person+dict,others+dict->earth,yes_earth_03.npz,yes,yes,yes_p2_02.npz,0.38082
+body+handshape,person+dict,others+dict->earth,yes_earth_04.npz,yes,yes,yes_p2_02.npz,0.41754
+body+handshape,person+dict,others+dict->earth,yes_earth_05.npz,yes,yes,yes_p2_01.npz,0.42116
+body+handshape,person+dict,others+dict->earth,yes_earth_06.npz,yes,yes,yes_p2_04.npz,0.39213
+body+handshape,person+dict,others+dict->earth,yes_earth_07.npz,yes,yes,yes_p2_04.npz,0.36773
+body+handshape,person+dict,others+dict->earth,yes_earth_08.npz,yes,yes,yes_p2_04.npz,0.36606
+body+handshape,person+dict,others+dict->earth,yes_earth_09.npz,yes,yes,yes_p2_05.npz,0.43761
+body+handshape,person+dict,others+dict->earth,yes_earth_10.npz,yes,yes,yes_p2_05.npz,0.38806
+body,person+dict,others+dict->p2,hello_p2_01.npz,hello,hello,hello_earth_09.npz,0.07614
+body,person+dict,others+dict->p2,hello_p2_02.npz,hello,hello,hello_earth_07.npz,0.0962
+body,person+dict,others+dict->p2,hello_p2_03.npz,hello,hello,hello_earth_09.npz,0.06994
+body,person+dict,others+dict->p2,hello_p2_04.npz,hello,hello,hello_earth_09.npz,0.08793
+body,person+dict,others+dict->p2,hello_p2_05.npz,hello,hello,hello_earth_03.npz,0.12921
+body,person+dict,others+dict->p2,hello_p2_06.npz,hello,hello,hello_earth_10.npz,0.09039
+body,person+dict,others+dict->p2,hello_p2_07.npz,hello,hello,hello_earth_09.npz,0.09146
+body,person+dict,others+dict->p2,hello_p2_08.npz,hello,hello,hello_earth_09.npz,0.10541
+body,person+dict,others+dict->p2,hello_p2_09.npz,hello,hello,hello_earth_07.npz,0.08281
+body,person+dict,others+dict->p2,hello_p2_10.npz,hello,hello,hello_earth_09.npz,0.07277
+body,person+dict,others+dict->p2,hello_p2_11.npz,hello,hello,hello_earth_11.npz,0.10832
+body,person+dict,others+dict->p2,hello_p2_12.npz,hello,hello,hello_earth_19.npz,0.14689
+body,person+dict,others+dict->p2,hello_p2_13.npz,hello,yes,yes_earth_10.npz,0.1212
+body,person+dict,others+dict->p2,hello_p2_14.npz,hello,hello,hello_earth_16.npz,0.1387
+body,person+dict,others+dict->p2,hello_p2_15.npz,hello,yes,yes_earth_09.npz,0.13112
+body,person+dict,others+dict->p2,hello_p2_16.npz,hello,yes,yes_earth_08.npz,0.15977
+body,person+dict,others+dict->p2,hello_p2_17.npz,hello,hello,hello_earth_11.npz,0.1217
+body,person+dict,others+dict->p2,hello_p2_18.npz,hello,hello,hello_earth_11.npz,0.12494
+body,person+dict,others+dict->p2,hello_p2_19.npz,hello,yes,yes_earth_08.npz,0.12278
+body,person+dict,others+dict->p2,hello_p2_20.npz,hello,hello,hello_earth_11.npz,0.11618
+body,person+dict,others+dict->p2,im_fine_p2_01.npz,im_fine,im_fine,im_fine_earth_06.npz,0.09879
+body,person+dict,others+dict->p2,im_fine_p2_02.npz,im_fine,im_fine,im_fine_earth_06.npz,0.11191
+body,person+dict,others+dict->p2,im_fine_p2_03.npz,im_fine,im_fine,im_fine_earth_06.npz,0.09008
+body,person+dict,others+dict->p2,im_fine_p2_04.npz,im_fine,im_fine,im_fine_earth_04.npz,0.1625
+body,person+dict,others+dict->p2,im_fine_p2_05.npz,im_fine,im_fine,im_fine_dict_01.npz,0.09064
+body,person+dict,others+dict->p2,im_fine_p2_06.npz,im_fine,im_fine,im_fine_earth_06.npz,0.09016
+body,person+dict,others+dict->p2,im_fine_p2_07.npz,im_fine,im_fine,im_fine_earth_10.npz,0.10114
+body,person+dict,others+dict->p2,im_fine_p2_08.npz,im_fine,im_fine,im_fine_earth_07.npz,0.07742
+body,person+dict,others+dict->p2,im_fine_p2_09.npz,im_fine,im_fine,im_fine_earth_07.npz,0.10645
+body,person+dict,others+dict->p2,im_fine_p2_10.npz,im_fine,im_fine,im_fine_dict_01.npz,0.10606
+body,person+dict,others+dict->p2,im_fine_p2_11.npz,im_fine,im_fine,im_fine_dict_01.npz,0.09599
+body,person+dict,others+dict->p2,no_p2_01.npz,no,yes,yes_earth_10.npz,0.10896
+body,person+dict,others+dict->p2,no_p2_02.npz,no,no,no_earth_05.npz,0.09787
+body,person+dict,others+dict->p2,no_p2_03.npz,no,no,no_earth_05.npz,0.11928
+body,person+dict,others+dict->p2,no_p2_04.npz,no,no,no_earth_05.npz,0.12522
+body,person+dict,others+dict->p2,no_p2_05.npz,no,no,no_earth_08.npz,0.15492
+body,person+dict,others+dict->p2,no_p2_06.npz,no,yes,yes_earth_09.npz,0.11803
+body,person+dict,others+dict->p2,no_p2_07.npz,no,no,no_earth_05.npz,0.11857
+body,person+dict,others+dict->p2,no_p2_08.npz,no,no,no_earth_05.npz,0.09362
+body,person+dict,others+dict->p2,no_p2_09.npz,no,yes,yes_earth_10.npz,0.10545
+body,person+dict,others+dict->p2,no_p2_10.npz,no,no,no_earth_05.npz,0.10268
+body,person+dict,others+dict->p2,thank_you_p2_01.npz,thank_you,thank_you,thank_you_earth_08.npz,0.13
+body,person+dict,others+dict->p2,thank_you_p2_02.npz,thank_you,thank_you,thank_you_earth_05.npz,0.09652
+body,person+dict,others+dict->p2,thank_you_p2_03.npz,thank_you,thank_you,thank_you_earth_02.npz,0.11053
+body,person+dict,others+dict->p2,thank_you_p2_04.npz,thank_you,thank_you,thank_you_earth_05.npz,0.09588
+body,person+dict,others+dict->p2,thank_you_p2_05.npz,thank_you,thank_you,thank_you_earth_01.npz,0.13913
+body,person+dict,others+dict->p2,thank_you_p2_06.npz,thank_you,thank_you,thank_you_earth_05.npz,0.10345
+body,person+dict,others+dict->p2,thank_you_p2_07.npz,thank_you,thank_you,thank_you_earth_05.npz,0.08432
+body,person+dict,others+dict->p2,thank_you_p2_08.npz,thank_you,thank_you,thank_you_earth_05.npz,0.10759
+body,person+dict,others+dict->p2,thank_you_p2_09.npz,thank_you,thank_you,thank_you_earth_08.npz,0.08427
+body,person+dict,others+dict->p2,thank_you_p2_10.npz,thank_you,thank_you,thank_you_earth_09.npz,0.15007
+body,person+dict,others+dict->p2,unwell_p2_01.npz,unwell,unwell,unwell_earth_03.npz,0.12019
+body,person+dict,others+dict->p2,unwell_p2_02.npz,unwell,unwell,unwell_earth_09.npz,0.13513
+body,person+dict,others+dict->p2,unwell_p2_03.npz,unwell,unwell,unwell_earth_04.npz,0.12192
+body,person+dict,others+dict->p2,unwell_p2_04.npz,unwell,unwell,unwell_earth_04.npz,0.11294
+body,person+dict,others+dict->p2,unwell_p2_05.npz,unwell,unwell,unwell_earth_05.npz,0.14217
+body,person+dict,others+dict->p2,unwell_p2_06.npz,unwell,unwell,unwell_earth_04.npz,0.16737
+body,person+dict,others+dict->p2,unwell_p2_07.npz,unwell,unwell,unwell_earth_09.npz,0.13369
+body,person+dict,others+dict->p2,unwell_p2_08.npz,unwell,unwell,unwell_earth_09.npz,0.11692
+body,person+dict,others+dict->p2,unwell_p2_09.npz,unwell,unwell,unwell_earth_03.npz,0.09578
+body,person+dict,others+dict->p2,unwell_p2_10.npz,unwell,yes,yes_earth_09.npz,0.13013
+body,person+dict,others+dict->p2,yes_p2_01.npz,yes,yes,yes_earth_07.npz,0.10281
+body,person+dict,others+dict->p2,yes_p2_02.npz,yes,yes,yes_earth_07.npz,0.10392
+body,person+dict,others+dict->p2,yes_p2_03.npz,yes,yes,yes_earth_07.npz,0.11707
+body,person+dict,others+dict->p2,yes_p2_04.npz,yes,yes,yes_earth_07.npz,0.0864
+body,person+dict,others+dict->p2,yes_p2_05.npz,yes,yes,yes_earth_10.npz,0.10235
+body,person+dict,others+dict->p2,yes_p2_06.npz,yes,yes,yes_earth_08.npz,0.08012
+body,person+dict,others+dict->p2,yes_p2_07.npz,yes,yes,yes_earth_08.npz,0.08072
+body,person+dict,others+dict->p2,yes_p2_08.npz,yes,yes,yes_earth_07.npz,0.09375
+body,person+dict,others+dict->p2,yes_p2_09.npz,yes,yes,yes_earth_08.npz,0.14449
+body,person+dict,others+dict->p2,yes_p2_10.npz,yes,yes,yes_earth_08.npz,0.08396
+body+handshape,person+dict,others+dict->p2,hello_p2_01.npz,hello,hello,hello_earth_09.npz,0.1417
+body+handshape,person+dict,others+dict->p2,hello_p2_02.npz,hello,hello,hello_earth_07.npz,0.19594
+body+handshape,person+dict,others+dict->p2,hello_p2_03.npz,hello,hello,hello_earth_09.npz,0.13908
+body+handshape,person+dict,others+dict->p2,hello_p2_04.npz,hello,hello,hello_earth_09.npz,0.19031
+body+handshape,person+dict,others+dict->p2,hello_p2_05.npz,hello,hello,hello_earth_06.npz,0.20029
+body+handshape,person+dict,others+dict->p2,hello_p2_06.npz,hello,hello,hello_earth_10.npz,0.17801
+body+handshape,person+dict,others+dict->p2,hello_p2_07.npz,hello,hello,hello_earth_09.npz,0.19223
+body+handshape,person+dict,others+dict->p2,hello_p2_08.npz,hello,hello,hello_earth_09.npz,0.19159
+body+handshape,person+dict,others+dict->p2,hello_p2_09.npz,hello,hello,hello_earth_10.npz,0.14581
+body+handshape,person+dict,others+dict->p2,hello_p2_10.npz,hello,hello,hello_earth_10.npz,0.14473
+body+handshape,person+dict,others+dict->p2,hello_p2_11.npz,hello,hello,hello_earth_11.npz,0.17084
+body+handshape,person+dict,others+dict->p2,hello_p2_12.npz,hello,hello,hello_earth_19.npz,0.18537
+body+handshape,person+dict,others+dict->p2,hello_p2_13.npz,hello,hello,hello_earth_11.npz,0.18236
+body+handshape,person+dict,others+dict->p2,hello_p2_14.npz,hello,hello,hello_earth_20.npz,0.19953
+body+handshape,person+dict,others+dict->p2,hello_p2_15.npz,hello,yes,yes_earth_09.npz,0.23595
+body+handshape,person+dict,others+dict->p2,hello_p2_16.npz,hello,hello,hello_earth_20.npz,0.23842
+body+handshape,person+dict,others+dict->p2,hello_p2_17.npz,hello,hello,hello_earth_11.npz,0.19895
+body+handshape,person+dict,others+dict->p2,hello_p2_18.npz,hello,hello,hello_earth_11.npz,0.19289
+body+handshape,person+dict,others+dict->p2,hello_p2_19.npz,hello,hello,hello_earth_11.npz,0.21217
+body+handshape,person+dict,others+dict->p2,hello_p2_20.npz,hello,hello,hello_earth_11.npz,0.19164
+body+handshape,person+dict,others+dict->p2,im_fine_p2_01.npz,im_fine,im_fine,im_fine_earth_07.npz,0.20841
+body+handshape,person+dict,others+dict->p2,im_fine_p2_02.npz,im_fine,im_fine,im_fine_earth_06.npz,0.22936
+body+handshape,person+dict,others+dict->p2,im_fine_p2_03.npz,im_fine,im_fine,im_fine_earth_10.npz,0.20176
+body+handshape,person+dict,others+dict->p2,im_fine_p2_04.npz,im_fine,im_fine,im_fine_earth_04.npz,0.23476
+body+handshape,person+dict,others+dict->p2,im_fine_p2_05.npz,im_fine,im_fine,im_fine_earth_10.npz,0.18704
+body+handshape,person+dict,others+dict->p2,im_fine_p2_06.npz,im_fine,im_fine,im_fine_earth_10.npz,0.18031
+body+handshape,person+dict,others+dict->p2,im_fine_p2_07.npz,im_fine,im_fine,im_fine_earth_07.npz,0.20342
+body+handshape,person+dict,others+dict->p2,im_fine_p2_08.npz,im_fine,im_fine,im_fine_earth_10.npz,0.17629
+body+handshape,person+dict,others+dict->p2,im_fine_p2_09.npz,im_fine,im_fine,im_fine_earth_06.npz,0.22298
+body+handshape,person+dict,others+dict->p2,im_fine_p2_10.npz,im_fine,im_fine,im_fine_earth_10.npz,0.23079
+body+handshape,person+dict,others+dict->p2,im_fine_p2_11.npz,im_fine,im_fine,im_fine_earth_10.npz,0.20601
+body+handshape,person+dict,others+dict->p2,no_p2_01.npz,no,no,no_earth_05.npz,0.1387
+body+handshape,person+dict,others+dict->p2,no_p2_02.npz,no,no,no_earth_05.npz,0.11606
+body+handshape,person+dict,others+dict->p2,no_p2_03.npz,no,no,no_earth_05.npz,0.15477
+body+handshape,person+dict,others+dict->p2,no_p2_04.npz,no,no,no_earth_05.npz,0.14705
+body+handshape,person+dict,others+dict->p2,no_p2_05.npz,no,no,no_earth_08.npz,0.18068
+body+handshape,person+dict,others+dict->p2,no_p2_06.npz,no,no,no_earth_06.npz,0.17051
+body+handshape,person+dict,others+dict->p2,no_p2_07.npz,no,no,no_earth_05.npz,0.16366
+body+handshape,person+dict,others+dict->p2,no_p2_08.npz,no,no,no_earth_05.npz,0.11951
+body+handshape,person+dict,others+dict->p2,no_p2_09.npz,no,no,no_earth_05.npz,0.13351
+body+handshape,person+dict,others+dict->p2,no_p2_10.npz,no,no,no_earth_05.npz,0.12737
+body+handshape,person+dict,others+dict->p2,thank_you_p2_01.npz,thank_you,thank_you,thank_you_earth_08.npz,0.15434
+body+handshape,person+dict,others+dict->p2,thank_you_p2_02.npz,thank_you,thank_you,thank_you_earth_09.npz,0.14431
+body+handshape,person+dict,others+dict->p2,thank_you_p2_03.npz,thank_you,thank_you,thank_you_earth_02.npz,0.13574
+body+handshape,person+dict,others+dict->p2,thank_you_p2_04.npz,thank_you,thank_you,thank_you_earth_05.npz,0.13296
+body+handshape,person+dict,others+dict->p2,thank_you_p2_05.npz,thank_you,thank_you,thank_you_earth_01.npz,0.21374
+body+handshape,person+dict,others+dict->p2,thank_you_p2_06.npz,thank_you,thank_you,thank_you_earth_08.npz,0.15247
+body+handshape,person+dict,others+dict->p2,thank_you_p2_07.npz,thank_you,thank_you,thank_you_earth_05.npz,0.12474
+body+handshape,person+dict,others+dict->p2,thank_you_p2_08.npz,thank_you,thank_you,thank_you_earth_05.npz,0.14897
+body+handshape,person+dict,others+dict->p2,thank_you_p2_09.npz,thank_you,thank_you,thank_you_earth_08.npz,0.1125
+body+handshape,person+dict,others+dict->p2,thank_you_p2_10.npz,thank_you,thank_you,thank_you_earth_09.npz,0.19802
+body+handshape,person+dict,others+dict->p2,unwell_p2_01.npz,unwell,unwell,unwell_earth_03.npz,0.13922
+body+handshape,person+dict,others+dict->p2,unwell_p2_02.npz,unwell,unwell,unwell_earth_09.npz,0.15376
+body+handshape,person+dict,others+dict->p2,unwell_p2_03.npz,unwell,unwell,unwell_earth_04.npz,0.17741
+body+handshape,person+dict,others+dict->p2,unwell_p2_04.npz,unwell,unwell,unwell_earth_04.npz,0.16343
+body+handshape,person+dict,others+dict->p2,unwell_p2_05.npz,unwell,unwell,unwell_earth_05.npz,0.18586
+body+handshape,person+dict,others+dict->p2,unwell_p2_06.npz,unwell,unwell,unwell_earth_03.npz,0.19784
+body+handshape,person+dict,others+dict->p2,unwell_p2_07.npz,unwell,unwell,unwell_earth_09.npz,0.15648
+body+handshape,person+dict,others+dict->p2,unwell_p2_08.npz,unwell,unwell,unwell_earth_09.npz,0.13365
+body+handshape,person+dict,others+dict->p2,unwell_p2_09.npz,unwell,unwell,unwell_earth_03.npz,0.1205
+body+handshape,person+dict,others+dict->p2,unwell_p2_10.npz,unwell,unwell,unwell_earth_09.npz,0.15035
+body+handshape,person+dict,others+dict->p2,yes_p2_01.npz,yes,yes,yes_earth_05.npz,0.12636
+body+handshape,person+dict,others+dict->p2,yes_p2_02.npz,yes,yes,yes_earth_05.npz,0.13566
+body+handshape,person+dict,others+dict->p2,yes_p2_03.npz,yes,yes,yes_earth_07.npz,0.15308
+body+handshape,person+dict,others+dict->p2,yes_p2_04.npz,yes,yes,yes_earth_07.npz,0.11056
+body+handshape,person+dict,others+dict->p2,yes_p2_05.npz,yes,yes,yes_earth_10.npz,0.1212
+body+handshape,person+dict,others+dict->p2,yes_p2_06.npz,yes,yes,yes_earth_08.npz,0.1116
+body+handshape,person+dict,others+dict->p2,yes_p2_07.npz,yes,yes,yes_earth_08.npz,0.11578
+body+handshape,person+dict,others+dict->p2,yes_p2_08.npz,yes,yes,yes_earth_08.npz,0.11808
+body+handshape,person+dict,others+dict->p2,yes_p2_09.npz,yes,yes,yes_earth_08.npz,0.17986
+body+handshape,person+dict,others+dict->p2,yes_p2_10.npz,yes,yes,yes_earth_08.npz,0.11168
+body,same_person,earth leave-one-out,hello_earth_01.npz,hello,hello,hello_earth_02.npz,0.0427
+body,same_person,earth leave-one-out,hello_earth_02.npz,hello,hello,hello_earth_09.npz,0.04199
+body,same_person,earth leave-one-out,hello_earth_03.npz,hello,hello,hello_earth_06.npz,0.0825
+body,same_person,earth leave-one-out,hello_earth_04.npz,hello,hello,hello_earth_10.npz,0.10775
+body,same_person,earth leave-one-out,hello_earth_05.npz,hello,hello,hello_earth_06.npz,0.068
+body,same_person,earth leave-one-out,hello_earth_06.npz,hello,hello,hello_earth_09.npz,0.06343
+body,same_person,earth leave-one-out,hello_earth_07.npz,hello,hello,hello_earth_01.npz,0.05219
+body,same_person,earth leave-one-out,hello_earth_08.npz,hello,hello,hello_earth_06.npz,0.07157
+body,same_person,earth leave-one-out,hello_earth_09.npz,hello,hello,hello_earth_02.npz,0.04199
+body,same_person,earth leave-one-out,hello_earth_10.npz,hello,hello,hello_earth_01.npz,0.08921
+body,same_person,earth leave-one-out,hello_earth_11.npz,hello,hello,hello_earth_16.npz,0.04924
+body,same_person,earth leave-one-out,hello_earth_12.npz,hello,hello,hello_earth_19.npz,0.06936
+body,same_person,earth leave-one-out,hello_earth_13.npz,hello,hello,hello_earth_11.npz,0.05982
+body,same_person,earth leave-one-out,hello_earth_14.npz,hello,unwell,unwell_earth_05.npz,0.16443
+body,same_person,earth leave-one-out,hello_earth_15.npz,hello,hello,hello_earth_19.npz,0.12437
+body,same_person,earth leave-one-out,hello_earth_16.npz,hello,hello,hello_earth_20.npz,0.04808
+body,same_person,earth leave-one-out,hello_earth_17.npz,hello,hello,hello_earth_16.npz,0.0888
+body,same_person,earth leave-one-out,hello_earth_18.npz,hello,hello,hello_earth_19.npz,0.05729
+body,same_person,earth leave-one-out,hello_earth_19.npz,hello,hello,hello_earth_18.npz,0.05729
+body,same_person,earth leave-one-out,hello_earth_20.npz,hello,hello,hello_earth_16.npz,0.04808
+body,same_person,earth leave-one-out,im_fine_earth_01.npz,im_fine,im_fine,im_fine_earth_02.npz,0.04333
+body,same_person,earth leave-one-out,im_fine_earth_02.npz,im_fine,im_fine,im_fine_earth_01.npz,0.04333
+body,same_person,earth leave-one-out,im_fine_earth_03.npz,im_fine,im_fine,im_fine_earth_05.npz,0.1003
+body,same_person,earth leave-one-out,im_fine_earth_04.npz,im_fine,im_fine,im_fine_earth_07.npz,0.11447
+body,same_person,earth leave-one-out,im_fine_earth_05.npz,im_fine,im_fine,im_fine_earth_03.npz,0.1003
+body,same_person,earth leave-one-out,im_fine_earth_06.npz,im_fine,im_fine,im_fine_earth_08.npz,0.07115
+body,same_person,earth leave-one-out,im_fine_earth_07.npz,im_fine,im_fine,im_fine_earth_10.npz,0.04721
+body,same_person,earth leave-one-out,im_fine_earth_08.npz,im_fine,im_fine,im_fine_earth_06.npz,0.07115
+body,same_person,earth leave-one-out,im_fine_earth_09.npz,im_fine,im_fine,im_fine_earth_06.npz,0.10246
+body,same_person,earth leave-one-out,im_fine_earth_10.npz,im_fine,im_fine,im_fine_earth_07.npz,0.04721
+body,same_person,earth leave-one-out,no_earth_01.npz,no,no,no_earth_03.npz,0.04878
+body,same_person,earth leave-one-out,no_earth_02.npz,no,no,no_earth_05.npz,0.056
+body,same_person,earth leave-one-out,no_earth_03.npz,no,no,no_earth_01.npz,0.04878
+body,same_person,earth leave-one-out,no_earth_04.npz,no,yes,yes_earth_04.npz,0.09854
+body,same_person,earth leave-one-out,no_earth_05.npz,no,no,no_earth_02.npz,0.056
+body,same_person,earth leave-one-out,no_earth_06.npz,no,yes,yes_earth_10.npz,0.08914
+body,same_person,earth leave-one-out,no_earth_07.npz,no,no,no_earth_05.npz,0.17143
+body,same_person,earth leave-one-out,no_earth_08.npz,no,no,no_earth_09.npz,0.05304
+body,same_person,earth leave-one-out,no_earth_09.npz,no,no,no_earth_03.npz,0.05207
+body,same_person,earth leave-one-out,no_earth_10.npz,no,no,no_earth_03.npz,0.06014
+body,same_person,earth leave-one-out,thank_you_earth_01.npz,thank_you,thank_you,thank_you_earth_02.npz,0.11414
+body,same_person,earth leave-one-out,thank_you_earth_02.npz,thank_you,thank_you,thank_you_earth_05.npz,0.05857
+body,same_person,earth leave-one-out,thank_you_earth_03.npz,thank_you,thank_you,thank_you_earth_09.npz,0.16351
+body,same_person,earth leave-one-out,thank_you_earth_04.npz,thank_you,thank_you,thank_you_earth_08.npz,0.12925
+body,same_person,earth leave-one-out,thank_you_earth_05.npz,thank_you,thank_you,thank_you_earth_02.npz,0.05857
+body,same_person,earth leave-one-out,thank_you_earth_06.npz,thank_you,thank_you,thank_you_earth_09.npz,0.06987
+body,same_person,earth leave-one-out,thank_you_earth_07.npz,thank_you,thank_you,thank_you_earth_02.npz,0.08004
+body,same_person,earth leave-one-out,thank_you_earth_08.npz,thank_you,thank_you,thank_you_earth_05.npz,0.06668
+body,same_person,earth leave-one-out,thank_you_earth_09.npz,thank_you,thank_you,thank_you_earth_10.npz,0.06242
+body,same_person,earth leave-one-out,thank_you_earth_10.npz,thank_you,thank_you,thank_you_earth_09.npz,0.06242
+body,same_person,earth leave-one-out,unwell_earth_01.npz,unwell,unwell,unwell_earth_03.npz,0.04737
+body,same_person,earth leave-one-out,unwell_earth_02.npz,unwell,unwell,unwell_earth_03.npz,0.04559
+body,same_person,earth leave-one-out,unwell_earth_03.npz,unwell,unwell,unwell_earth_06.npz,0.04345
+body,same_person,earth leave-one-out,unwell_earth_04.npz,unwell,unwell,unwell_earth_01.npz,0.06544
+body,same_person,earth leave-one-out,unwell_earth_05.npz,unwell,unwell,unwell_earth_08.npz,0.08313
+body,same_person,earth leave-one-out,unwell_earth_06.npz,unwell,unwell,unwell_earth_03.npz,0.04345
+body,same_person,earth leave-one-out,unwell_earth_07.npz,unwell,unwell,unwell_earth_03.npz,0.06444
+body,same_person,earth leave-one-out,unwell_earth_08.npz,unwell,unwell,unwell_earth_06.npz,0.05826
+body,same_person,earth leave-one-out,unwell_earth_09.npz,unwell,unwell,unwell_earth_10.npz,0.04569
+body,same_person,earth leave-one-out,unwell_earth_10.npz,unwell,unwell,unwell_earth_09.npz,0.04569
+body,same_person,earth leave-one-out,yes_earth_01.npz,yes,yes,yes_earth_05.npz,0.0421
+body,same_person,earth leave-one-out,yes_earth_02.npz,yes,yes,yes_earth_10.npz,0.05167
+body,same_person,earth leave-one-out,yes_earth_03.npz,yes,no,no_earth_08.npz,0.0974
+body,same_person,earth leave-one-out,yes_earth_04.npz,yes,no,no_earth_04.npz,0.09854
+body,same_person,earth leave-one-out,yes_earth_05.npz,yes,yes,yes_earth_01.npz,0.0421
+body,same_person,earth leave-one-out,yes_earth_06.npz,yes,yes,yes_earth_08.npz,0.04079
+body,same_person,earth leave-one-out,yes_earth_07.npz,yes,yes,yes_earth_05.npz,0.04271
+body,same_person,earth leave-one-out,yes_earth_08.npz,yes,yes,yes_earth_06.npz,0.04079
+body,same_person,earth leave-one-out,yes_earth_09.npz,yes,yes,yes_earth_02.npz,0.05409
+body,same_person,earth leave-one-out,yes_earth_10.npz,yes,yes,yes_earth_02.npz,0.05167
+body+handshape,same_person,earth leave-one-out,hello_earth_01.npz,hello,hello,hello_earth_07.npz,0.52886
+body+handshape,same_person,earth leave-one-out,hello_earth_02.npz,hello,hello,hello_earth_09.npz,0.4607
+body+handshape,same_person,earth leave-one-out,hello_earth_03.npz,hello,hello,hello_earth_06.npz,0.45295
+body+handshape,same_person,earth leave-one-out,hello_earth_04.npz,hello,hello,hello_earth_10.npz,0.90552
+body+handshape,same_person,earth leave-one-out,hello_earth_05.npz,hello,hello,hello_earth_03.npz,0.79569
+body+handshape,same_person,earth leave-one-out,hello_earth_06.npz,hello,hello,hello_earth_03.npz,0.45295
+body+handshape,same_person,earth leave-one-out,hello_earth_07.npz,hello,hello,hello_earth_01.npz,0.52886
+body+handshape,same_person,earth leave-one-out,hello_earth_08.npz,hello,hello,hello_earth_01.npz,0.72799
+body+handshape,same_person,earth leave-one-out,hello_earth_09.npz,hello,hello,hello_earth_02.npz,0.4607
+body+handshape,same_person,earth leave-one-out,hello_earth_10.npz,hello,hello,hello_earth_07.npz,0.60289
+body+handshape,same_person,earth leave-one-out,hello_earth_11.npz,hello,hello,hello_earth_13.npz,0.3122
+body+handshape,same_person,earth leave-one-out,hello_earth_12.npz,hello,hello,hello_earth_19.npz,0.44938
+body+handshape,same_person,earth leave-one-out,hello_earth_13.npz,hello,hello,hello_earth_11.npz,0.3122
+body+handshape,same_person,earth leave-one-out,hello_earth_14.npz,hello,hello,hello_earth_17.npz,0.75549
+body+handshape,same_person,earth leave-one-out,hello_earth_15.npz,hello,hello,hello_earth_18.npz,0.78648
+body+handshape,same_person,earth leave-one-out,hello_earth_16.npz,hello,hello,hello_earth_20.npz,0.31718
+body+handshape,same_person,earth leave-one-out,hello_earth_17.npz,hello,hello,hello_earth_19.npz,0.57168
+body+handshape,same_person,earth leave-one-out,hello_earth_18.npz,hello,hello,hello_earth_20.npz,0.44933
+body+handshape,same_person,earth leave-one-out,hello_earth_19.npz,hello,hello,hello_earth_12.npz,0.44938
+body+handshape,same_person,earth leave-one-out,hello_earth_20.npz,hello,hello,hello_earth_16.npz,0.31718
+body+handshape,same_person,earth leave-one-out,im_fine_earth_01.npz,im_fine,im_fine,im_fine_earth_02.npz,0.48039
+body+handshape,same_person,earth leave-one-out,im_fine_earth_02.npz,im_fine,im_fine,im_fine_earth_01.npz,0.48039
+body+handshape,same_person,earth leave-one-out,im_fine_earth_03.npz,im_fine,im_fine,im_fine_earth_09.npz,0.51625
+body+handshape,same_person,earth leave-one-out,im_fine_earth_04.npz,im_fine,im_fine,im_fine_earth_06.npz,1.00033
+body+handshape,same_person,earth leave-one-out,im_fine_earth_05.npz,im_fine,im_fine,im_fine_earth_09.npz,0.45767
+body+handshape,same_person,earth leave-one-out,im_fine_earth_06.npz,im_fine,im_fine,im_fine_earth_02.npz,0.57541
+body+handshape,same_person,earth leave-one-out,im_fine_earth_07.npz,im_fine,im_fine,im_fine_earth_10.npz,0.49901
+body+handshape,same_person,earth leave-one-out,im_fine_earth_08.npz,im_fine,im_fine,im_fine_earth_01.npz,0.5566
+body+handshape,same_person,earth leave-one-out,im_fine_earth_09.npz,im_fine,im_fine,im_fine_earth_05.npz,0.45767
+body+handshape,same_person,earth leave-one-out,im_fine_earth_10.npz,im_fine,im_fine,im_fine_earth_07.npz,0.49901
+body+handshape,same_person,earth leave-one-out,no_earth_01.npz,no,no,no_earth_05.npz,0.32268
+body+handshape,same_person,earth leave-one-out,no_earth_02.npz,no,no,no_earth_05.npz,0.39142
+body+handshape,same_person,earth leave-one-out,no_earth_03.npz,no,no,no_earth_09.npz,0.26617
+body+handshape,same_person,earth leave-one-out,no_earth_04.npz,no,no,no_earth_08.npz,0.41487
+body+handshape,same_person,earth leave-one-out,no_earth_05.npz,no,no,no_earth_01.npz,0.32268
+body+handshape,same_person,earth leave-one-out,no_earth_06.npz,no,no,no_earth_05.npz,0.36402
+body+handshape,same_person,earth leave-one-out,no_earth_07.npz,no,thank_you,thank_you_earth_07.npz,1.34934
+body+handshape,same_person,earth leave-one-out,no_earth_08.npz,no,no,no_earth_09.npz,0.34648
+body+handshape,same_person,earth leave-one-out,no_earth_09.npz,no,no,no_earth_03.npz,0.26617
+body+handshape,same_person,earth leave-one-out,no_earth_10.npz,no,no,no_earth_05.npz,0.336
+body+handshape,same_person,earth leave-one-out,thank_you_earth_01.npz,thank_you,thank_you,thank_you_earth_09.npz,0.59798
+body+handshape,same_person,earth leave-one-out,thank_you_earth_02.npz,thank_you,thank_you,thank_you_earth_05.npz,0.36988
+body+handshape,same_person,earth leave-one-out,thank_you_earth_03.npz,thank_you,thank_you,thank_you_earth_09.npz,0.55959
+body+handshape,same_person,earth leave-one-out,thank_you_earth_04.npz,thank_you,thank_you,thank_you_earth_02.npz,0.53418
+body+handshape,same_person,earth leave-one-out,thank_you_earth_05.npz,thank_you,thank_you,thank_you_earth_02.npz,0.36988
+body+handshape,same_person,earth leave-one-out,thank_you_earth_06.npz,thank_you,thank_you,thank_you_earth_10.npz,0.37505
+body+handshape,same_person,earth leave-one-out,thank_you_earth_07.npz,thank_you,thank_you,thank_you_earth_02.npz,0.47142
+body+handshape,same_person,earth leave-one-out,thank_you_earth_08.npz,thank_you,thank_you,thank_you_earth_09.npz,0.5439
+body+handshape,same_person,earth leave-one-out,thank_you_earth_09.npz,thank_you,thank_you,thank_you_earth_10.npz,0.34132
+body+handshape,same_person,earth leave-one-out,thank_you_earth_10.npz,thank_you,thank_you,thank_you_earth_09.npz,0.34132
+body+handshape,same_person,earth leave-one-out,unwell_earth_01.npz,unwell,unwell,unwell_earth_03.npz,0.2725
+body+handshape,same_person,earth leave-one-out,unwell_earth_02.npz,unwell,unwell,unwell_earth_03.npz,0.19113
+body+handshape,same_person,earth leave-one-out,unwell_earth_03.npz,unwell,unwell,unwell_earth_02.npz,0.19113
+body+handshape,same_person,earth leave-one-out,unwell_earth_04.npz,unwell,unwell,unwell_earth_01.npz,0.54014
+body+handshape,same_person,earth leave-one-out,unwell_earth_05.npz,unwell,unwell,unwell_earth_08.npz,0.43255
+body+handshape,same_person,earth leave-one-out,unwell_earth_06.npz,unwell,unwell,unwell_earth_03.npz,0.3422
+body+handshape,same_person,earth leave-one-out,unwell_earth_07.npz,unwell,unwell,unwell_earth_05.npz,0.46358
+body+handshape,same_person,earth leave-one-out,unwell_earth_08.npz,unwell,unwell,unwell_earth_09.npz,0.3356
+body+handshape,same_person,earth leave-one-out,unwell_earth_09.npz,unwell,unwell,unwell_earth_10.npz,0.33537
+body+handshape,same_person,earth leave-one-out,unwell_earth_10.npz,unwell,unwell,unwell_earth_09.npz,0.33537
+body+handshape,same_person,earth leave-one-out,yes_earth_01.npz,yes,yes,yes_earth_05.npz,0.33061
+body+handshape,same_person,earth leave-one-out,yes_earth_02.npz,yes,yes,yes_earth_10.npz,0.22491
+body+handshape,same_person,earth leave-one-out,yes_earth_03.npz,yes,yes,yes_earth_01.npz,0.36579
+body+handshape,same_person,earth leave-one-out,yes_earth_04.npz,yes,yes,yes_earth_03.npz,0.36873
+body+handshape,same_person,earth leave-one-out,yes_earth_05.npz,yes,yes,yes_earth_10.npz,0.30035
+body+handshape,same_person,earth leave-one-out,yes_earth_06.npz,yes,yes,yes_earth_08.npz,0.3497
+body+handshape,same_person,earth leave-one-out,yes_earth_07.npz,yes,yes,yes_earth_08.npz,0.27989
+body+handshape,same_person,earth leave-one-out,yes_earth_08.npz,yes,yes,yes_earth_07.npz,0.27989
+body+handshape,same_person,earth leave-one-out,yes_earth_09.npz,yes,yes,yes_earth_10.npz,0.37637
+body+handshape,same_person,earth leave-one-out,yes_earth_10.npz,yes,yes,yes_earth_02.npz,0.22491
+body,same_person,p2 leave-one-out,hello_p2_01.npz,hello,hello,hello_p2_03.npz,0.06158
+body,same_person,p2 leave-one-out,hello_p2_02.npz,hello,hello,hello_p2_09.npz,0.07679
+body,same_person,p2 leave-one-out,hello_p2_03.npz,hello,hello,hello_p2_01.npz,0.06158
+body,same_person,p2 leave-one-out,hello_p2_04.npz,hello,hello,hello_p2_07.npz,0.07407
+body,same_person,p2 leave-one-out,hello_p2_05.npz,hello,hello,hello_p2_02.npz,0.18104
+body,same_person,p2 leave-one-out,hello_p2_06.npz,hello,hello,hello_p2_10.npz,0.10086
+body,same_person,p2 leave-one-out,hello_p2_07.npz,hello,hello,hello_p2_04.npz,0.07407
+body,same_person,p2 leave-one-out,hello_p2_08.npz,hello,hello,hello_p2_02.npz,0.08513
+body,same_person,p2 leave-one-out,hello_p2_09.npz,hello,hello,hello_p2_10.npz,0.07197
+body,same_person,p2 leave-one-out,hello_p2_10.npz,hello,hello,hello_p2_09.npz,0.07197
+body,same_person,p2 leave-one-out,hello_p2_11.npz,hello,hello,hello_p2_19.npz,0.07993
+body,same_person,p2 leave-one-out,hello_p2_12.npz,hello,hello,hello_p2_14.npz,0.10914
+body,same_person,p2 leave-one-out,hello_p2_13.npz,hello,hello,hello_p2_17.npz,0.05651
+body,same_person,p2 leave-one-out,hello_p2_14.npz,hello,hello,hello_p2_11.npz,0.08681
+body,same_person,p2 leave-one-out,hello_p2_15.npz,hello,unwell,unwell_p2_07.npz,0.11694
+body,same_person,p2 leave-one-out,hello_p2_16.npz,hello,hello,hello_p2_18.npz,0.08998
+body,same_person,p2 leave-one-out,hello_p2_17.npz,hello,hello,hello_p2_19.npz,0.0485
+body,same_person,p2 leave-one-out,hello_p2_18.npz,hello,hello,hello_p2_20.npz,0.042
+body,same_person,p2 leave-one-out,hello_p2_19.npz,hello,hello,hello_p2_20.npz,0.03374
+body,same_person,p2 leave-one-out,hello_p2_20.npz,hello,hello,hello_p2_19.npz,0.03374
+body,same_person,p2 leave-one-out,im_fine_p2_01.npz,im_fine,im_fine,im_fine_p2_07.npz,0.09002
+body,same_person,p2 leave-one-out,im_fine_p2_02.npz,im_fine,im_fine,im_fine_p2_11.npz,0.10212
+body,same_person,p2 leave-one-out,im_fine_p2_03.npz,im_fine,im_fine,im_fine_p2_11.npz,0.07794
+body,same_person,p2 leave-one-out,im_fine_p2_04.npz,im_fine,hello,hello_p2_06.npz,0.22168
+body,same_person,p2 leave-one-out,im_fine_p2_05.npz,im_fine,im_fine,im_fine_p2_11.npz,0.06446
+body,same_person,p2 leave-one-out,im_fine_p2_06.npz,im_fine,im_fine,im_fine_p2_11.npz,0.08548
+body,same_person,p2 leave-one-out,im_fine_p2_07.npz,im_fine,im_fine,im_fine_p2_09.npz,0.0848
+body,same_person,p2 leave-one-out,im_fine_p2_08.npz,im_fine,im_fine,im_fine_p2_01.npz,0.10167
+body,same_person,p2 leave-one-out,im_fine_p2_09.npz,im_fine,im_fine,im_fine_p2_07.npz,0.0848
+body,same_person,p2 leave-one-out,im_fine_p2_10.npz,im_fine,im_fine,im_fine_p2_05.npz,0.0702
+body,same_person,p2 leave-one-out,im_fine_p2_11.npz,im_fine,im_fine,im_fine_p2_05.npz,0.06446
+body,same_person,p2 leave-one-out,no_p2_01.npz,no,no,no_p2_02.npz,0.06182
+body,same_person,p2 leave-one-out,no_p2_02.npz,no,no,no_p2_01.npz,0.06182
+body,same_person,p2 leave-one-out,no_p2_03.npz,no,no,no_p2_07.npz,0.07278
+body,same_person,p2 leave-one-out,no_p2_04.npz,no,no,no_p2_08.npz,0.06511
+body,same_person,p2 leave-one-out,no_p2_05.npz,no,no,no_p2_07.npz,0.13042
+body,same_person,p2 leave-one-out,no_p2_06.npz,no,no,no_p2_10.npz,0.10702
+body,same_person,p2 leave-one-out,no_p2_07.npz,no,no,no_p2_08.npz,0.06476
+body,same_person,p2 leave-one-out,no_p2_08.npz,no,no,no_p2_07.npz,0.06476
+body,same_person,p2 leave-one-out,no_p2_09.npz,no,no,no_p2_10.npz,0.06645
+body,same_person,p2 leave-one-out,no_p2_10.npz,no,no,no_p2_09.npz,0.06645
+body,same_person,p2 leave-one-out,thank_you_p2_01.npz,thank_you,thank_you,thank_you_p2_09.npz,0.12809
+body,same_person,p2 leave-one-out,thank_you_p2_02.npz,thank_you,thank_you,thank_you_p2_04.npz,0.07928
+body,same_person,p2 leave-one-out,thank_you_p2_03.npz,thank_you,thank_you,thank_you_p2_04.npz,0.06862
+body,same_person,p2 leave-one-out,thank_you_p2_04.npz,thank_you,thank_you,thank_you_p2_03.npz,0.06862
+body,same_person,p2 leave-one-out,thank_you_p2_05.npz,thank_you,hello,hello_p2_10.npz,0.18848
+body,same_person,p2 leave-one-out,thank_you_p2_06.npz,thank_you,thank_you,thank_you_p2_09.npz,0.06424
+body,same_person,p2 leave-one-out,thank_you_p2_07.npz,thank_you,thank_you,thank_you_p2_06.npz,0.07792
+body,same_person,p2 leave-one-out,thank_you_p2_08.npz,thank_you,thank_you,thank_you_p2_09.npz,0.08331
+body,same_person,p2 leave-one-out,thank_you_p2_09.npz,thank_you,thank_you,thank_you_p2_06.npz,0.06424
+body,same_person,p2 leave-one-out,thank_you_p2_10.npz,thank_you,thank_you,thank_you_p2_03.npz,0.17456
+body,same_person,p2 leave-one-out,unwell_p2_01.npz,unwell,unwell,unwell_p2_09.npz,0.07534
+body,same_person,p2 leave-one-out,unwell_p2_02.npz,unwell,unwell,unwell_p2_08.npz,0.07968
+body,same_person,p2 leave-one-out,unwell_p2_03.npz,unwell,unwell,unwell_p2_04.npz,0.10108
+body,same_person,p2 leave-one-out,unwell_p2_04.npz,unwell,unwell,unwell_p2_03.npz,0.10108
+body,same_person,p2 leave-one-out,unwell_p2_05.npz,unwell,unwell,unwell_p2_07.npz,0.06263
+body,same_person,p2 leave-one-out,unwell_p2_06.npz,unwell,yes,yes_p2_03.npz,0.12517
+body,same_person,p2 leave-one-out,unwell_p2_07.npz,unwell,unwell,unwell_p2_05.npz,0.06263
+body,same_person,p2 leave-one-out,unwell_p2_08.npz,unwell,unwell,unwell_p2_02.npz,0.07968
+body,same_person,p2 leave-one-out,unwell_p2_09.npz,unwell,unwell,unwell_p2_01.npz,0.07534
+body,same_person,p2 leave-one-out,unwell_p2_10.npz,unwell,unwell,unwell_p2_07.npz,0.06748
+body,same_person,p2 leave-one-out,yes_p2_01.npz,yes,yes,yes_p2_02.npz,0.03573
+body,same_person,p2 leave-one-out,yes_p2_02.npz,yes,yes,yes_p2_01.npz,0.03573
+body,same_person,p2 leave-one-out,yes_p2_03.npz,yes,yes,yes_p2_02.npz,0.08368
+body,same_person,p2 leave-one-out,yes_p2_04.npz,yes,yes,yes_p2_10.npz,0.04915
+body,same_person,p2 leave-one-out,yes_p2_05.npz,yes,yes,yes_p2_10.npz,0.07086
+body,same_person,p2 leave-one-out,yes_p2_06.npz,yes,yes,yes_p2_10.npz,0.05407
+body,same_person,p2 leave-one-out,yes_p2_07.npz,yes,yes,yes_p2_10.npz,0.04204
+body,same_person,p2 leave-one-out,yes_p2_08.npz,yes,yes,yes_p2_04.npz,0.0516
+body,same_person,p2 leave-one-out,yes_p2_09.npz,yes,yes,yes_p2_06.npz,0.0915
+body,same_person,p2 leave-one-out,yes_p2_10.npz,yes,yes,yes_p2_07.npz,0.04204
+body+handshape,same_person,p2 leave-one-out,hello_p2_01.npz,hello,hello,hello_p2_03.npz,0.11472
+body+handshape,same_person,p2 leave-one-out,hello_p2_02.npz,hello,hello,hello_p2_07.npz,0.15639
+body+handshape,same_person,p2 leave-one-out,hello_p2_03.npz,hello,hello,hello_p2_01.npz,0.11472
+body+handshape,same_person,p2 leave-one-out,hello_p2_04.npz,hello,hello,hello_p2_07.npz,0.15936
+body+handshape,same_person,p2 leave-one-out,hello_p2_05.npz,hello,hello,hello_p2_10.npz,0.27229
+body+handshape,same_person,p2 leave-one-out,hello_p2_06.npz,hello,hello,hello_p2_10.npz,0.1705
+body+handshape,same_person,p2 leave-one-out,hello_p2_07.npz,hello,hello,hello_p2_03.npz,0.15464
+body+handshape,same_person,p2 leave-one-out,hello_p2_08.npz,hello,hello,hello_p2_02.npz,0.17024
+body+handshape,same_person,p2 leave-one-out,hello_p2_09.npz,hello,hello,hello_p2_10.npz,0.13906
+body+handshape,same_person,p2 leave-one-out,hello_p2_10.npz,hello,hello,hello_p2_09.npz,0.13906
+body+handshape,same_person,p2 leave-one-out,hello_p2_11.npz,hello,hello,hello_p2_13.npz,0.13206
+body+handshape,same_person,p2 leave-one-out,hello_p2_12.npz,hello,hello,hello_p2_14.npz,0.17642
+body+handshape,same_person,p2 leave-one-out,hello_p2_13.npz,hello,hello,hello_p2_17.npz,0.09985
+body+handshape,same_person,p2 leave-one-out,hello_p2_14.npz,hello,hello,hello_p2_19.npz,0.13474
+body+handshape,same_person,p2 leave-one-out,hello_p2_15.npz,hello,hello,hello_p2_19.npz,0.15525
+body+handshape,same_person,p2 leave-one-out,hello_p2_16.npz,hello,hello,hello_p2_18.npz,0.12627
+body+handshape,same_person,p2 leave-one-out,hello_p2_17.npz,hello,hello,hello_p2_19.npz,0.08091
+body+handshape,same_person,p2 leave-one-out,hello_p2_18.npz,hello,hello,hello_p2_20.npz,0.07385
+body+handshape,same_person,p2 leave-one-out,hello_p2_19.npz,hello,hello,hello_p2_18.npz,0.07883
+body+handshape,same_person,p2 leave-one-out,hello_p2_20.npz,hello,hello,hello_p2_18.npz,0.07385
+body+handshape,same_person,p2 leave-one-out,im_fine_p2_01.npz,im_fine,im_fine,im_fine_p2_03.npz,0.16288
+body+handshape,same_person,p2 leave-one-out,im_fine_p2_02.npz,im_fine,im_fine,im_fine_p2_05.npz,0.22874
+body+handshape,same_person,p2 leave-one-out,im_fine_p2_03.npz,im_fine,im_fine,im_fine_p2_06.npz,0.14994
+body+handshape,same_person,p2 leave-one-out,im_fine_p2_04.npz,im_fine,hello,hello_p2_06.npz,0.33912
+body+handshape,same_person,p2 leave-one-out,im_fine_p2_05.npz,im_fine,im_fine,im_fine_p2_11.npz,0.13943
+body+handshape,same_person,p2 leave-one-out,im_fine_p2_06.npz,im_fine,im_fine,im_fine_p2_11.npz,0.14964
+body+handshape,same_person,p2 leave-one-out,im_fine_p2_07.npz,im_fine,im_fine,im_fine_p2_09.npz,0.18351
+body+handshape,same_person,p2 leave-one-out,im_fine_p2_08.npz,im_fine,im_fine,im_fine_p2_01.npz,0.19087
+body+handshape,same_person,p2 leave-one-out,im_fine_p2_09.npz,im_fine,im_fine,im_fine_p2_07.npz,0.18351
+body+handshape,same_person,p2 leave-one-out,im_fine_p2_10.npz,im_fine,im_fine,im_fine_p2_05.npz,0.20199
+body+handshape,same_person,p2 leave-one-out,im_fine_p2_11.npz,im_fine,im_fine,im_fine_p2_05.npz,0.13943
+body+handshape,same_person,p2 leave-one-out,no_p2_01.npz,no,no,no_p2_02.npz,0.08654
+body+handshape,same_person,p2 leave-one-out,no_p2_02.npz,no,no,no_p2_01.npz,0.08654
+body+handshape,same_person,p2 leave-one-out,no_p2_03.npz,no,no,no_p2_07.npz,0.12118
+body+handshape,same_person,p2 leave-one-out,no_p2_04.npz,no,no,no_p2_08.npz,0.09455
+body+handshape,same_person,p2 leave-one-out,no_p2_05.npz,no,no,no_p2_08.npz,0.15281
+body+handshape,same_person,p2 leave-one-out,no_p2_06.npz,no,no,no_p2_10.npz,0.14065
+body+handshape,same_person,p2 leave-one-out,no_p2_07.npz,no,no,no_p2_08.npz,0.11192
+body+handshape,same_person,p2 leave-one-out,no_p2_08.npz,no,no,no_p2_04.npz,0.09455
+body+handshape,same_person,p2 leave-one-out,no_p2_09.npz,no,no,no_p2_10.npz,0.08702
+body+handshape,same_person,p2 leave-one-out,no_p2_10.npz,no,no,no_p2_09.npz,0.08702
+body+handshape,same_person,p2 leave-one-out,thank_you_p2_01.npz,thank_you,thank_you,thank_you_p2_09.npz,0.14435
+body+handshape,same_person,p2 leave-one-out,thank_you_p2_02.npz,thank_you,thank_you,thank_you_p2_08.npz,0.11397
+body+handshape,same_person,p2 leave-one-out,thank_you_p2_03.npz,thank_you,thank_you,thank_you_p2_04.npz,0.09857
+body+handshape,same_person,p2 leave-one-out,thank_you_p2_04.npz,thank_you,thank_you,thank_you_p2_03.npz,0.09857
+body+handshape,same_person,p2 leave-one-out,thank_you_p2_05.npz,thank_you,hello,hello_p2_10.npz,0.25419
+body+handshape,same_person,p2 leave-one-out,thank_you_p2_06.npz,thank_you,thank_you,thank_you_p2_07.npz,0.11254
+body+handshape,same_person,p2 leave-one-out,thank_you_p2_07.npz,thank_you,thank_you,thank_you_p2_03.npz,0.11123
+body+handshape,same_person,p2 leave-one-out,thank_you_p2_08.npz,thank_you,thank_you,thank_you_p2_02.npz,0.11397
+body+handshape,same_person,p2 leave-one-out,thank_you_p2_09.npz,thank_you,thank_you,thank_you_p2_08.npz,0.12363
+body+handshape,same_person,p2 leave-one-out,thank_you_p2_10.npz,thank_you,thank_you,thank_you_p2_03.npz,0.22758
+body+handshape,same_person,p2 leave-one-out,unwell_p2_01.npz,unwell,unwell,unwell_p2_09.npz,0.09535
+body+handshape,same_person,p2 leave-one-out,unwell_p2_02.npz,unwell,unwell,unwell_p2_08.npz,0.10288
+body+handshape,same_person,p2 leave-one-out,unwell_p2_03.npz,unwell,unwell,unwell_p2_04.npz,0.12492
+body+handshape,same_person,p2 leave-one-out,unwell_p2_04.npz,unwell,unwell,unwell_p2_03.npz,0.12492
+body+handshape,same_person,p2 leave-one-out,unwell_p2_05.npz,unwell,unwell,unwell_p2_07.npz,0.09753
+body+handshape,same_person,p2 leave-one-out,unwell_p2_06.npz,unwell,unwell,unwell_p2_02.npz,0.16483
+body+handshape,same_person,p2 leave-one-out,unwell_p2_07.npz,unwell,unwell,unwell_p2_10.npz,0.08395
+body+handshape,same_person,p2 leave-one-out,unwell_p2_08.npz,unwell,unwell,unwell_p2_09.npz,0.09842
+body+handshape,same_person,p2 leave-one-out,unwell_p2_09.npz,unwell,unwell,unwell_p2_01.npz,0.09535
+body+handshape,same_person,p2 leave-one-out,unwell_p2_10.npz,unwell,unwell,unwell_p2_07.npz,0.08395
+body+handshape,same_person,p2 leave-one-out,yes_p2_01.npz,yes,yes,yes_p2_02.npz,0.06438
+body+handshape,same_person,p2 leave-one-out,yes_p2_02.npz,yes,yes,yes_p2_01.npz,0.06438
+body+handshape,same_person,p2 leave-one-out,yes_p2_03.npz,yes,yes,yes_p2_02.npz,0.10427
+body+handshape,same_person,p2 leave-one-out,yes_p2_04.npz,yes,yes,yes_p2_08.npz,0.07819
+body+handshape,same_person,p2 leave-one-out,yes_p2_05.npz,yes,yes,yes_p2_10.npz,0.10165
+body+handshape,same_person,p2 leave-one-out,yes_p2_06.npz,yes,yes,yes_p2_08.npz,0.07843
+body+handshape,same_person,p2 leave-one-out,yes_p2_07.npz,yes,yes,yes_p2_10.npz,0.06982
+body+handshape,same_person,p2 leave-one-out,yes_p2_08.npz,yes,yes,yes_p2_04.npz,0.07819
+body+handshape,same_person,p2 leave-one-out,yes_p2_09.npz,yes,yes,yes_p2_06.npz,0.12841
+body+handshape,same_person,p2 leave-one-out,yes_p2_10.npz,yes,yes,yes_p2_07.npz,0.06982
