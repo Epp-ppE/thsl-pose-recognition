@@ -20,9 +20,9 @@ small classifier for comparison).
   `hello_2.mp4`, `no.mp4`, `thank.mp4`, `unwell.mp4`, `yes.mp4` (`hello` has two variants).
   All credit for these videos goes to th-sl.com. **They are not redistributed in this repo**;
   download them yourself into `data/dictionary/`.
-- **Self-recorded clips**: 2 signers × 6 words, one phone video (portrait) per word per signer,
+- **Self-recorded clips**: two people × 6 words, one phone video (portrait) per word per person,
   each with ~10 repetitions separated by pauses with hands down. Put them at
-  `data/recorded/<signer>/<word>.mp4` (e.g. `data/recorded/earth/yes.mp4`).
+  `data/recorded/<name>/<word>.mp4`, one folder per person (e.g. `data/recorded/earth/yes.mp4`).
   Accepted word names: `fine`/`im_fine`, `hello`, `yes`, `no`, `unwell`, `thank`/`thank_you`
   (`.mp4`/`.mov`, any case).
 
@@ -32,7 +32,7 @@ No video files are committed (`.gitignore` blocks them). Extracted keypoints are
 
 ```
 data/dictionary/            th-sl.com clips (gitignored)
-data/recorded/<signer>/     own recordings (gitignored)
+data/recorded/<name>/       own recordings, one folder per person (gitignored)
 keypoints/raw/              one .npz per video (mirrors data/ layout)
 keypoints/segments/         one .npz per repetition + index.csv
 previews/                   QA overlay videos (gitignored)
@@ -48,7 +48,7 @@ notebooks/  results/  tests/
 
 `kp` is `(T, 75, 3)` float32: 33 pose + 21 left-hand + 21 right-hand landmarks, `(x, y, z)` in
 normalized image coordinates (`x/width`, `y/height`). Missing landmarks are **NaN** (not 0).
-Left/right are the signer's own left/right. Also stored: `left_present`, `right_present`,
+Left/right mean the person's own left and right hand. Also stored: `left_present`, `right_present`,
 `pose_present` `(T,)`, `pose_vis` `(T, 33)`, `fps`, `width`, `height`, `source`, `rotation`.
 Segment files add `start_frame`, `end_frame` (end exclusive).
 
