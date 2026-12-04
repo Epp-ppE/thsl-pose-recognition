@@ -115,6 +115,23 @@ PAD_S = 0.15                 # pad each kept segment on both sides (clamped)
 DROP_EDGE_TRUNCATED = True   # recordings: drop a run still active on the first/last frame (cut off)
 EXPECTED_REPS = (8, 12)      # warn if a recording yields a count outside this range
 
+# ---------------------------------------------------------------- features / normalization
+TARGET_FPS = 30.0            # resample every sequence to this rate (dictionary clips are 50 fps)
+# pose points kept: nose, shoulders, elbows, wrists (legs/face dropped)
+FEATURE_POSE_POINTS = [0, 11, 12, 13, 14, 15, 16]
+FEATURE_USE_HANDS = True     # add all 21 points of each hand
+FEATURE_USE_Z = False        # MediaPipe z is noisy; x, y only by default
+# Handshape block: each hand's points relative to its own wrist, divided by hand size
+# (wrist -> middle-finger knuckle), times a weight. In body coordinates finger
+# movements are tiny next to arm movements, so without this block DTW mostly
+# ignores handshape (e.g. "yes" vs "no"). The weight is picked per test from
+# HAND_SHAPE_WEIGHT_GRID using only people not in the test set (see src/evaluate.py).
+HAND_SHAPE_WEIGHT = 1.0
+HAND_SHAPE_WEIGHT_GRID = [0.0, 0.25, 0.5, 0.75, 1.0, 1.5, 2.0, 3.0]
+
+# ---------------------------------------------------------------- DTW
+DTW_WINDOW_RATIO = 0.5       # Sakoe-Chiba band as a fraction of the longer sequence (None = no band)
+
 # ---------------------------------------------------------------- preview
 # Fonts tried in order for PIL text (first one that loads wins). Thai-capable first.
 FONT_CANDIDATES = [
